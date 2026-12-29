@@ -19,7 +19,6 @@ import {
   BookOpen,
   Minus,
   Plus,
-  Menu,
   List,
 } from "lucide-react";
 import { type Detail, directory } from "./catalog";
@@ -206,19 +205,20 @@ export default function Reader() {
           <button
             className="mobile"
             aria-label="Contents"
+            aria-haspopup="dialog"
             onClick={() => show("Contents")}
           >
-            <Menu />
+            <PanelLeftOpen />
           </button>
-          {hidden && (
-            <button
-              className="expand"
-              aria-label="Expand contents"
-              onClick={() => hide(false)}
-            >
-              <PanelLeftOpen />
-            </button>
-          )}
+          <button
+            className="expand"
+            aria-controls="contents"
+            aria-expanded={!hidden}
+            aria-label={hidden ? "Expand contents" : "Collapse contents"}
+            onClick={() => hide((value) => !value)}
+          >
+            {hidden ? <PanelLeftOpen /> : <PanelLeftClose />}
+          </button>
           <Logo />
           <strong>Break Dawn</strong>
         </div>
@@ -245,15 +245,12 @@ export default function Reader() {
           </button>
         </div>
       </header>
-      <aside inert={hidden}>
+      <aside id="contents" inert={hidden}>
         <div className="flex items-center justify-between">
           <h2>
             <List size={20} />
             Contents
           </h2>
-          <button aria-label="Collapse contents" onClick={() => hide(true)}>
-            <PanelLeftClose size={19} />
-          </button>
         </div>
         {contents}
       </aside>
@@ -331,6 +328,7 @@ export default function Reader() {
                 open={open}
                 save={save}
                 saved={marks.includes(id)}
+                active={analysis === id}
               />
             );
           })}
@@ -381,6 +379,7 @@ export default function Reader() {
       )}
       <dialog
         ref={dialog}
+        data-contents={panel === "Contents" || undefined}
         {...dialogExit}
         className={panel === "Search" ? "search-panel" : undefined}
         onCancel={(e) => {
@@ -418,7 +417,7 @@ export default function Reader() {
                       : panel.mode}
               </h2>
               <button aria-label="Close" onClick={() => show(null)}>
-                <X />
+                {panel === "Contents" ? <PanelLeftClose /> : <X />}
               </button>
             </div>
             {panel === "Contents" && contents}
