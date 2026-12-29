@@ -199,18 +199,7 @@ export default function Reader() {
   );
   const results = useMemo(() => searchBook(book, query), [query]);
   return (
-    <div
-      data-theme={theme}
-      className={hidden ? "collapsed" : ""}
-      onClickCapture={(e) => {
-        if (
-          analysis &&
-          e.target instanceof Element &&
-          !e.target.closest(".commentary, .breakdown")
-        )
-          closeBreakdown();
-      }}
-    >
+    <div data-theme={theme} className={hidden ? "collapsed" : ""}>
       <header className="flex items-center justify-between">
         <div className="flex items-center gap-3">
           <button
@@ -340,7 +329,6 @@ export default function Reader() {
                 save={save}
                 saved={marks.includes(id)}
                 active={analysis === id}
-                closeBreakdown={closeBreakdown}
               />
             );
           })}

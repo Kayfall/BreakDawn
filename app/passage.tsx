@@ -8,7 +8,6 @@ export default memo(function Passage({
   first,
   saved,
   active,
-  closeBreakdown,
   open,
   save,
 }: {
@@ -17,7 +16,6 @@ export default memo(function Passage({
   first: boolean;
   saved: boolean;
   active: boolean;
-  closeBreakdown: () => void;
   open: (d: Detail) => void;
   save: (id: string) => void;
 }) {
@@ -76,9 +74,7 @@ export default memo(function Passage({
           className="breakdown"
           aria-label={`Breakdown for paragraph ${n}`}
           aria-expanded={active}
-          onClick={() =>
-            active ? closeBreakdown() : open({ mode: "Breakdown", key: id })
-          }
+          onClick={() => !active && open({ mode: "Breakdown", key: id })}
         >
           <ListTree size={18} aria-hidden="true" />
           <span aria-hidden="true" className="breakdown-label">
