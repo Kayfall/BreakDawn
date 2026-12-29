@@ -1,4 +1,5 @@
 "use client";
+import { useExit } from "./use-exit";
 import { useState, useEffect, useRef } from "react";
 import {
   ArrowLeft,
@@ -18,13 +19,18 @@ export default function Directory({ people }: { people: boolean }) {
   const [theme, tint] = useState("Paper"),
     [query, setQuery] = useState(""),
     [tag, setTag] = useState(""),
-    [selected, select] = useState<Item>();
+    [requested, select] = useState<Item>();
+  const [selected, exit] = useExit(requested);
   const dialog = useRef<HTMLDialogElement>(null);
   useEffect(() => {
     try {
       tint(localStorage.theme || "Paper");
     } catch {}
   }, []);
+  useEffect(() => {
+    if (selected) dialog.current?.showModal();
+    else dialog.current?.close();
+  }, [selected]);
   const title = people ? "People" : "Terms";
   const rank = rankLabels(query);
   const items = sorted
@@ -96,7 +102,6 @@ export default function Directory({ people }: { people: boolean }) {
               key={item.key}
               onClick={() => {
                 select(item);
-                dialog.current?.showModal();
               }}
             >
               <ArrowUpRight className="float-right" size={17} />
@@ -114,15 +119,20 @@ export default function Directory({ people }: { people: boolean }) {
       </div>
       <dialog
         ref={dialog}
+        {...exit}
+        onCancel={(e) => {
+          e.preventDefault();
+          select(undefined);
+        }}
         aria-label={people ? "Person profile" : "Term definition"}
         onClick={(e) => {
-          if (e.target === dialog.current) dialog.current?.close();
+          if (e.target === dialog.current) select(undefined);
         }}
       >
         <div className="drawer">
           <div className="flex items-center justify-between">
             <h2>{people ? "Person profile" : "Term definition"}</h2>
-            <button aria-label="Close" onClick={() => dialog.current?.close()}>
+            <button aria-label="Close" onClick={() => select(undefined)}>
               <X />
             </button>
           </div>

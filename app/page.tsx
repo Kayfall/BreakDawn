@@ -16,6 +16,7 @@ import {
   List,
 } from "lucide-react";
 import { type Detail, directory } from "./catalog";
+import { useExit } from "./use-exit";
 import Resize from "./resize";
 import { searchBook, excerpt } from "./search";
 import Passage from "./passage";
@@ -47,7 +48,7 @@ function Logo() {
 export default function Reader() {
   const [chapter, setChapter] = useState(1),
     [hidden, hide] = useState(false),
-    [panel, show] = useState<Panel>(null),
+    [requestedPanel, show] = useState<Panel>(null),
     [query, search] = useState(""),
     [marks, setMarks] = useState<string[]>([]),
     [size, resize] = useState(21),
@@ -55,6 +56,8 @@ export default function Reader() {
   const dialog = useRef<HTMLDialogElement>(null);
   const current = book[chapter];
   const [analysis, setAnalysis] = useState("");
+  const [panel, dialogExit] = useExit(requestedPanel);
+  const [visibleAnalysis, breakdownExit] = useExit(analysis);
   const open = useCallback((detail: Detail) => {
     if (detail.mode === "Breakdown") setAnalysis(detail.key);
     else show(detail);
@@ -158,6 +161,15 @@ export default function Reader() {
           >
             <Menu />
           </button>
+          {hidden && (
+            <button
+              className="expand"
+              aria-label="Expand contents"
+              onClick={() => hide(false)}
+            >
+              <PanelLeftOpen />
+            </button>
+          )}
           <Logo />
           <strong>Break Dawn</strong>
         </div>
@@ -184,30 +196,19 @@ export default function Reader() {
           </button>
         </div>
       </header>
-      {!hidden && (
-        <aside>
-          <div className="flex items-center justify-between">
-            <h2>
-              <List size={20} />
-              Contents
-            </h2>
-            <button aria-label="Collapse contents" onClick={() => hide(true)}>
-              <PanelLeftClose size={19} />
-            </button>
-          </div>
-          {contents}
-        </aside>
-      )}
-      <main className={analysis ? "split" : ""} data-active={analysis}>
-        {hidden && (
-          <button
-            className="expand"
-            aria-label="Expand contents"
-            onClick={() => hide(false)}
-          >
-            <PanelLeftOpen />
+      <aside inert={hidden}>
+        <div className="flex items-center justify-between">
+          <h2>
+            <List size={20} />
+            Contents
+          </h2>
+          <button aria-label="Collapse contents" onClick={() => hide(true)}>
+            <PanelLeftClose size={19} />
           </button>
-        )}
+        </div>
+        {contents}
+      </aside>
+      <main className={analysis ? "split" : ""} data-active={analysis}>
         <div className="banner">
           <div className="inner">
             <small>
@@ -306,8 +307,9 @@ export default function Reader() {
           </footer>
         </article>
       </main>
-      {analysis && (
+      {visibleAnalysis && (
         <section
+          {...breakdownExit}
           className="commentary"
           aria-label="Breakdown"
           aria-live="polite"
@@ -328,16 +330,22 @@ export default function Reader() {
                 <X />
               </button>
             </div>
-            <h3>Paragraph {analysis.split("-")[1]}</h3>
-            <blockquote>{current.title}</blockquote>
-            <div className="entry">{entry("Breakdown", analysis)}</div>
+            <h3>Paragraph {visibleAnalysis.split("-")[1]}</h3>
+            <blockquote>
+              {book[Number(visibleAnalysis.split("-")[0])].title}
+            </blockquote>
+            <div className="entry">{entry("Breakdown", visibleAnalysis)}</div>
           </div>
         </section>
       )}
       <dialog
         ref={dialog}
+        {...dialogExit}
         className={panel === "Search" ? "search-panel" : undefined}
-        onCancel={() => show(null)}
+        onCancel={(e) => {
+          e.preventDefault();
+          show(null);
+        }}
         onClick={(e) => {
           if (e.target === dialog.current) show(null);
         }}
@@ -347,6 +355,18 @@ export default function Reader() {
         {panel && (
           <div className="drawer">
             <div className="flex justify-between items-center">
+              {panel !== "Contents" && (
+                <button
+                  className="drawer-contents"
+                  aria-label="Open table of contents"
+                  onClick={() => {
+                    dialog.current?.scrollTo(0, 0);
+                    show("Contents");
+                  }}
+                >
+                  <PanelLeftOpen size={20} />
+                </button>
+              )}
               <h2 id="panelTitle">
                 {typeof panel === "string"
                   ? panel
