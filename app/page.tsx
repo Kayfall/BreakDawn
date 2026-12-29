@@ -220,7 +220,10 @@ export default function Reader() {
             {hidden ? <PanelLeftOpen /> : <PanelLeftClose />}
           </button>
           <Logo />
-          <strong>Break Dawn</strong>
+          <div className="brand">
+            <strong>Break Dawn</strong>
+            <small>A breakdown of The Dawn-Breakers</small>
+          </div>
         </div>
         <div className="tools flex items-center">
           <button
