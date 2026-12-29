@@ -60,6 +60,18 @@ header {
   z-index: 3;
   padding: 0 3% 0 2%;
 }
+.brand {
+  display: grid;
+  gap: 2px;
+}
+.brand small {
+  color: var(--muted);
+  font: 400 13px/1.2 var(--serif);
+  text-wrap: balance;
+}
+.brand strong {
+  line-height: 1.1;
+}
 strong {
   font: 550 26px var(--serif);
   letter-spacing: -1px;
@@ -436,6 +448,9 @@ input,
   }
   header > div:first-child > svg {
     display: none;
+  }
+  .brand small {
+    font-size: 11px;
   }
   strong {
     font-size: 19px;
