@@ -72,3 +72,29 @@ for (const item of directory)
 console.log(
   "Verified all directory entries occur in the text and annotation preserves the source.",
 );
+const { searchBook, rankLabels, excerpt } = createRequire(import.meta.url)(
+  "./.next/check/app/search.js",
+);
+const sample = [
+  {
+    paragraphs: [
+      "With Nabíl.",
+      "With Nabill.",
+      "Bahá’u’lláh, Quddús and Mullá Ḥusayn.",
+    ],
+  },
+];
+assert.equal(searchBook(sample, "nabill")[0].id, "0-2");
+for (const [query, label] of [
+  ["nabil", "Nabíl"],
+  ["baħaullah", "Bahá’u’lláh"],
+  ["quddsu", "Quddús"],
+  ["mulla husayn", "Mullá Ḥusayn"],
+]) {
+  const { id, at, length } = searchBook(sample, query)[0];
+  const text = sample[0].paragraphs[Number(id.split("-")[1]) - 1];
+  const { from, to } = excerpt(text, at, length);
+  assert.equal(text.slice(from, to), label);
+  assert(Number.isFinite(rankLabels(query)([label])));
+}
+console.log("Checked tolerant search, ranking and highlights.");
