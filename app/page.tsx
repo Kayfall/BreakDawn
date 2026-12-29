@@ -15,7 +15,8 @@ import {
   Menu,
   List,
 } from "lucide-react";
-import Passage, { type Detail } from "./passage";
+import { type Detail, directory } from "./catalog";
+import Passage from "./passage";
 import { book, roman, fold, entry } from "./study";
 
 type Panel =
@@ -51,6 +52,26 @@ export default function Reader() {
     [theme, tint] = useState("Paper");
   const dialog = useRef<HTMLDialogElement>(null);
   const current = book[chapter];
+  const [analysis, setAnalysis] = useState("");
+  const open = useCallback((detail: Detail) => {
+    if (detail.mode === "Breakdown") setAnalysis(detail.key);
+    else show(detail);
+  }, []);
+  useEffect(() => {
+    if (!analysis) return;
+    const el = document.getElementById(analysis);
+    el?.scrollIntoView({ block: "start" });
+    const close = (e: KeyboardEvent) => {
+      if (e.key === "Escape" && !dialog.current?.open) setAnalysis("");
+    };
+    window.addEventListener("keydown", close);
+    return () => window.removeEventListener("keydown", close);
+  }, [analysis]);
+  const profile =
+    panel && typeof panel === "object" && panel.mode === "Profile"
+      ? directory.find((item) => item.key === panel.key)
+      : undefined;
+
   const [target, setTarget] = useState(0);
   const limit = 32;
   const offset = Math.floor(Math.max(0, target - 1) / limit) * limit;
@@ -71,6 +92,7 @@ export default function Reader() {
     const navigate = () => {
       const [c, p] = location.hash.slice(1).split("-").map(Number);
       const index = location.hash && book[c] ? c : 1;
+      setAnalysis("");
       setChapter(index);
       show(null);
       setTarget(p > 0 && p <= book[index].paragraphs.length ? p : 0);
@@ -185,7 +207,7 @@ export default function Reader() {
           {contents}
         </aside>
       )}
-      <main>
+      <main className={analysis ? "split" : ""} data-active={analysis}>
         {hidden && (
           <button
             className="expand"
@@ -221,12 +243,16 @@ export default function Reader() {
         >
           <div className="legend flex items-center gap-6">
             <span>
-              <UserRound />
-              People
+              <a href="/people">
+                <UserRound />
+                People
+              </a>
             </span>
             <span>
-              <BookOpen />
-              Terms
+              <a href="/terms">
+                <BookOpen />
+                Terms
+              </a>
             </span>
             <button
               className="ml-auto"
@@ -261,7 +287,7 @@ export default function Reader() {
                 id={id}
                 text={p}
                 first={i === 0 && !!roman[chapter]}
-                open={show}
+                open={open}
                 save={save}
                 saved={marks.includes(id)}
               />
@@ -289,6 +315,31 @@ export default function Reader() {
           </footer>
         </article>
       </main>
+      {analysis && (
+        <section
+          className="commentary drawer"
+          aria-label="Breakdown"
+          aria-live="polite"
+        >
+          <div className="flex items-center justify-between">
+            <h2>Breakdown</h2>
+            <button
+              aria-label="Close breakdown"
+              onClick={() => {
+                setAnalysis("");
+                requestAnimationFrame(() =>
+                  document.getElementById(analysis)?.scrollIntoView(),
+                );
+              }}
+            >
+              <X />
+            </button>
+          </div>
+          <h3>Paragraph {analysis.split("-")[1]}</h3>
+          <blockquote>{current.title}</blockquote>
+          <div className="entry">{entry("Breakdown", analysis)}</div>
+        </section>
+      )}
       <dialog
         ref={dialog}
         onCancel={() => show(null)}
@@ -364,14 +415,6 @@ export default function Reader() {
                 />
                 {query.trim() && (
                   <>
-                    <button
-                      className="chip"
-                      onClick={() =>
-                        show({ mode: "Definition", key: query.trim() })
-                      }
-                    >
-                      Look up “{query}”
-                    </button>
                     <div className="my-4">
                       {results.length === 100 ? "First 100" : results.length}{" "}
                       matching paragraphs
@@ -407,25 +450,21 @@ export default function Reader() {
             )}
             {typeof panel === "object" && (
               <>
-                <h3>
-                  {panel.mode === "Breakdown"
-                    ? "Paragraph " + panel.key.split("-")[1]
-                    : panel.key}
-                </h3>
-                {panel.mode === "Breakdown" && (
-                  <blockquote>{current.title}</blockquote>
+                {panel.mode === "Profile" && (
+                  <a className="chip" href="/people">
+                    All people →
+                  </a>
                 )}
-                {["Profile", "Definition"].includes(panel.mode) && (
-                  <div className="flex gap-2">
-                    {(["Profile", "Definition"] as const).map((mode) => (
-                      <button
-                        className="chip"
-                        key={mode}
-                        aria-pressed={panel.mode === mode}
-                        onClick={() => show({ ...panel, mode })}
-                      >
-                        {mode}
-                      </button>
+                {panel.mode === "Definition" && (
+                  <a className="chip" href="/terms">
+                    All terms →
+                  </a>
+                )}
+                <h3>{panel.key}</h3>
+                {profile && (
+                  <div className="tags">
+                    {profile.tags.map((t) => (
+                      <span key={t}>{t}</span>
                     ))}
                   </div>
                 )}

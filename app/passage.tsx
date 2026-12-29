@@ -1,7 +1,7 @@
 import { memo } from "react";
 import { ListTree, Bookmark } from "lucide-react";
-import { classify, tokens, type Mode } from "./study";
-export type Detail = { mode: Mode; key: string };
+import { hasBreakdown } from "./study";
+import { annotate, type Detail } from "./catalog";
 export default memo(function Passage({
   text,
   id,
@@ -31,53 +31,51 @@ export default memo(function Passage({
         </button>
       </div>
       <p className={first ? "initial" : ""}>
-        {text.split(tokens).map((s, i) => {
-          if (i % 2 === 0) return s;
-          const kind = classify(s);
-          const lookup = () =>
-            open({
-              mode:
-                kind === "person"
-                  ? "Profile"
-                  : kind === "note"
-                    ? "Footnote"
-                    : "Definition",
-              key: kind === "note" ? s : s.replace(/’s$/, ""),
-            });
-          if (kind === "note")
+        {annotate(text,id).map(({ text: label, detail }, i) => {
+          const display =
+            first && i === 0
+              ? label.replace(
+                  /^[A-Z]+\b/,
+                  (w) => w[0] + w.slice(1).toLowerCase(),
+                )
+              : label;
+          if (!detail) return display;
+          if (detail.mode === "Footnote")
             return (
               <sup key={i}>
-                <button onClick={lookup}>{s.slice(1, -1)}</button>
+                <button onClick={() => open(detail)}>
+                  {label.slice(1, -1)}
+                </button>
               </sup>
             );
           return (
             <span
               key={i}
               role="button"
-              tabIndex={kind ? 0 : -1}
+              tabIndex={0}
               onKeyDown={(e) => {
                 if (e.key === "Enter" || e.key === " ") {
                   e.preventDefault();
-                  lookup();
+                  open(detail);
                 }
               }}
-              className={kind}
-              onClick={lookup}
+              className={detail.mode === "Profile" ? "person" : "term"}
+              onClick={() => open(detail)}
             >
-              {first && i === 1 && /^[A-Z]+$/.test(s)
-                ? s[0] + s.slice(1).toLowerCase()
-                : s}
+              {display}
             </span>
           );
         })}
       </p>
-      <button
-        className="breakdown"
-        onClick={() => open({ mode: "Breakdown", key: id })}
-      >
-        <ListTree size={16} />
-        Breakdown
-      </button>
+      {hasBreakdown(id, text) && (
+        <button
+          className="breakdown"
+          onClick={() => open({ mode: "Breakdown", key: id })}
+        >
+          <ListTree size={16} />
+          Breakdown
+        </button>
+      )}
     </section>
   );
 });
