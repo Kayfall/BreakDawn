@@ -71,10 +71,12 @@ export default memo(function Passage({
         <button
           className="breakdown"
           aria-label={`Breakdown for paragraph ${n}`}
-          title="Breakdown"
           onClick={() => open({ mode: "Breakdown", key: id })}
         >
           <ListTree size={18} aria-hidden="true" />
+          <span aria-hidden="true" className="breakdown-label">
+            Breakdown
+          </span>
         </button>
       )}
     </section>

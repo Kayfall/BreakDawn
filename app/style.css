@@ -301,7 +301,31 @@ sup {
   background: var(--side);
   color: var(--gold);
 }
+.breakdown-label {
+  position: absolute;
+  right: calc(100% + 8px);
+  top: 50%;
+  transform: translateY(-50%);
+  background: var(--ink);
+  color: var(--paper);
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-size: 13px;
+  pointer-events: none;
+  visibility: hidden;
+  z-index: 2;
+}
+.breakdown:is(:hover, :focus-visible) .breakdown-label {
+  visibility: visible;
+}
+@media (min-width: 621px) and (max-width: 1100px) {
+  .breakdown-label {
+    right: auto;
+    left: calc(100% + 8px);
+  }
+}
 .breakdown {
+  position: relative;
   width: 36px;
   height: 36px;
   padding: 0;
@@ -539,14 +563,6 @@ main.split {
   animation: slide 0.23s ease-out;
 }
 @media (min-width: 621px) and (max-width: 1450px) {
-  .split .passage {
-    grid-template-columns: 22px 1fr;
-    gap: 12px;
-  }
-  .split .breakdown {
-    grid-column: 2;
-    justify-self: start;
-  }
   .split h1 {
     font-size: 30px;
     max-width: 95%;
@@ -690,12 +706,21 @@ aside[inert] {
   visibility: hidden;
 }
 main {
-  transition: margin-left 0.23s ease;
+  transition:
+    margin-left 0.23s ease,
+    margin-right 0.23s ease;
+}
+html[data-resizing] main {
+  transition: none;
 }
 dialog[open][data-closing],
 .commentary[data-closing] {
   animation: slide-out 0.23s ease-in forwards;
   pointer-events: none;
+}
+.commentary,
+.commentary[data-closing] {
+  animation-timing-function: ease;
 }
 dialog[open]::backdrop {
   animation: shade 0.23s ease-out;
