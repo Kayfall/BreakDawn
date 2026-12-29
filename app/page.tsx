@@ -1,5 +1,12 @@
 "use client";
-import { useEffect, useState, useRef, useCallback, useMemo } from "react";
+import {
+  useLayoutEffect,
+  useEffect,
+  useState,
+  useRef,
+  useCallback,
+  useMemo,
+} from "react";
 import {
   Bookmark,
   Search,
@@ -58,20 +65,62 @@ export default function Reader() {
   const [analysis, setAnalysis] = useState("");
   const [panel, dialogExit] = useExit(requestedPanel);
   const [visibleAnalysis, breakdownExit] = useExit(analysis);
-  const open = useCallback((detail: Detail) => {
-    if (detail.mode === "Breakdown") setAnalysis(detail.key);
-    else show(detail);
+  const anchor = useRef<{ id: string; top: number } | null>(null);
+  const rememberPassage = useCallback((id: string) => {
+    const el = document.getElementById(id);
+    if (!el || matchMedia("(max-width:760px)").matches) return;
+    const rect = el.getBoundingClientRect();
+    if (rect.bottom > 0 && rect.top < window.innerHeight)
+      anchor.current = { id, top: rect.top };
   }, []);
+  const open = useCallback(
+    (detail: Detail) => {
+      if (detail.mode === "Breakdown") {
+        rememberPassage(detail.key);
+        setAnalysis(detail.key);
+      } else show(detail);
+    },
+    [rememberPassage],
+  );
+  const closeBreakdown = useCallback(() => {
+    rememberPassage(analysis);
+    setAnalysis("");
+    if (matchMedia("(max-width:760px)").matches)
+      requestAnimationFrame(() =>
+        document.getElementById(analysis)?.scrollIntoView(),
+      );
+  }, [analysis, rememberPassage]);
+  // Keep the selected paragraph steady as earlier lines wrap during the slide.
+  useLayoutEffect(() => {
+    const saved = anchor.current;
+    anchor.current = null;
+    if (!saved) {
+      if (analysis)
+        document.getElementById(analysis)?.scrollIntoView({ block: "start" });
+      return;
+    }
+    const passage = document.getElementById(saved.id);
+    const reader = passage?.closest("main");
+    if (!passage || !reader) return;
+    const align = () =>
+      window.scrollBy(0, passage.getBoundingClientRect().top - saved.top);
+    align();
+    const observer = new ResizeObserver(align);
+    observer.observe(reader);
+    const timer = window.setTimeout(() => observer.disconnect(), 300);
+    return () => {
+      observer.disconnect();
+      window.clearTimeout(timer);
+    };
+  }, [analysis]);
   useEffect(() => {
     if (!analysis) return;
-    const el = document.getElementById(analysis);
-    el?.scrollIntoView({ block: "start" });
     const close = (e: KeyboardEvent) => {
-      if (e.key === "Escape" && !dialog.current?.open) setAnalysis("");
+      if (e.key === "Escape" && !dialog.current?.open) closeBreakdown();
     };
     window.addEventListener("keydown", close);
     return () => window.removeEventListener("keydown", close);
-  }, [analysis]);
+  }, [analysis, closeBreakdown]);
   const profile =
     panel && typeof panel === "object" && panel.mode === "Profile"
       ? directory.find((item) => item.key === panel.key)
@@ -318,15 +367,7 @@ export default function Reader() {
           <div className="drawer">
             <div className="flex items-center justify-between">
               <h2>Breakdown</h2>
-              <button
-                aria-label="Close breakdown"
-                onClick={() => {
-                  setAnalysis("");
-                  requestAnimationFrame(() =>
-                    document.getElementById(analysis)?.scrollIntoView(),
-                  );
-                }}
-              >
+              <button aria-label="Close breakdown" onClick={closeBreakdown}>
                 <X />
               </button>
             </div>
