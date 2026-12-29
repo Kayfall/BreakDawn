@@ -9,6 +9,11 @@ export default function Resize({ name }: { name: "Breakdown" | "Search" }) {
     stacked: false,
   });
   const drag = useRef<number | null>(null);
+  function stopDrag() {
+    if (drag.current === null) return;
+    drag.current = null;
+    document.documentElement.removeAttribute("data-resizing");
+  }
   function update(value?: number) {
     const el = handle.current!;
     const root = el.closest<HTMLElement>("[data-theme]")!;
@@ -18,7 +23,8 @@ export default function Resize({ name }: { name: "Breakdown" | "Search" }) {
       ? window.innerHeight
       : document.documentElement.clientWidth;
     const rail =
-      root.querySelector("aside")?.getBoundingClientRect().width ?? 0;
+      root.querySelector("aside:not([inert])")?.getBoundingClientRect().width ??
+      0;
     const min = Math.min(stacked ? 130 : 280, Math.round(size * 0.75));
     const max = Math.max(
       min,
@@ -72,6 +78,7 @@ export default function Resize({ name }: { name: "Breakdown" | "Search" }) {
     return () => {
       window.removeEventListener("resize", sync);
       observer.disconnect();
+      stopDrag();
     };
   }, []);
   const { stacked, min, max, value } = range;
@@ -100,7 +107,10 @@ export default function Resize({ name }: { name: "Breakdown" | "Search" }) {
         e.preventDefault();
       }}
       onPointerDown={(e) => {
-        if (e.button !== 0) return;
+        if (e.button !== 0 || !e.isPrimary) return;
+        e.preventDefault();
+        window.getSelection()?.removeAllRanges();
+        document.documentElement.dataset.resizing = stacked ? "row" : "column";
         e.currentTarget.setPointerCapture(e.pointerId);
         drag.current = point(e) + value;
       }}
@@ -111,9 +121,9 @@ export default function Resize({ name }: { name: "Breakdown" | "Search" }) {
         )
           update(drag.current - point(e));
       }}
-      onLostPointerCapture={() => {
-        drag.current = null;
-      }}
+      onPointerUp={stopDrag}
+      onPointerCancel={stopDrag}
+      onLostPointerCapture={stopDrag}
     />
   );
 }

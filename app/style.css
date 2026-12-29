@@ -146,13 +146,10 @@ main {
   margin-left: var(--rail);
 }
 .collapsed main {
-  margin: 0;
+  margin-left: 0;
 }
 .expand {
-  position: absolute;
-  margin: 12px;
-  color: #614623;
-  z-index: 1;
+  color: var(--ink);
 }
 .mobile {
   display: none;
@@ -555,6 +552,7 @@ main.split {
   }
 }
 @media (max-width: 1150px) {
+  [data-theme]:has(.split) .expand,
   [data-theme]:has(.split) aside {
     display: none;
   }
@@ -653,5 +651,95 @@ mark {
   .commentary .resize-edge::before {
     width: 44px;
     height: 4px;
+  }
+}
+html[data-resizing] * {
+  -webkit-user-select: none !important;
+  user-select: none !important;
+}
+html[data-resizing="column"] * {
+  cursor: col-resize !important;
+}
+html[data-resizing="row"] * {
+  cursor: row-resize !important;
+}
+.expand,
+.mobile,
+.drawer-contents {
+  padding: 8px;
+  margin: -4px;
+}
+.drawer-contents {
+  margin-right: 8px;
+}
+#panelTitle {
+  flex: 1;
+}
+aside {
+  transition:
+    transform 0.23s ease,
+    visibility 0.23s;
+  z-index: 2;
+}
+aside[inert] {
+  transform: translateX(-100%);
+  visibility: hidden;
+}
+main {
+  transition: margin-left 0.23s ease;
+}
+dialog[open][data-closing],
+.commentary[data-closing] {
+  animation: slide-out 0.23s ease-in forwards;
+  pointer-events: none;
+}
+dialog[open]::backdrop {
+  animation: shade 0.23s ease-out;
+}
+dialog[data-closing]::backdrop {
+  animation: unshade 0.23s ease-in forwards;
+}
+@keyframes shade {
+  from {
+    background: transparent;
+  }
+}
+@keyframes unshade {
+  to {
+    background: transparent;
+  }
+}
+@keyframes slide-out {
+  to {
+    transform: translateX(100%);
+  }
+}
+@media (max-width: 760px) {
+  .commentary {
+    animation-name: rise;
+  }
+  .commentary[data-closing] {
+    animation-name: lower;
+  }
+}
+@keyframes rise {
+  from {
+    transform: translateY(100%);
+  }
+}
+@keyframes lower {
+  to {
+    transform: translateY(100%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  aside,
+  main {
+    transition: none;
+  }
+  dialog[open],
+  dialog[open]::backdrop,
+  .commentary {
+    animation: none !important;
   }
 }
