@@ -70,10 +70,11 @@ export default memo(function Passage({
       {hasBreakdown(id, text) && (
         <button
           className="breakdown"
+          aria-label={`Breakdown for paragraph ${n}`}
+          title="Breakdown"
           onClick={() => open({ mode: "Breakdown", key: id })}
         >
-          <ListTree size={16} />
-          Breakdown
+          <ListTree size={18} aria-hidden="true" />
         </button>
       )}
     </section>
