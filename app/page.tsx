@@ -1,0 +1,442 @@
+"use client";
+import { useEffect, useState, useRef, useCallback, useMemo } from "react";
+import {
+  Bookmark,
+  Search,
+  PanelLeftClose,
+  PanelLeftOpen,
+  X,
+  ChevronRight,
+  ChevronLeft,
+  UserRound,
+  BookOpen,
+  Minus,
+  Plus,
+  Menu,
+  List,
+} from "lucide-react";
+import Passage, { type Detail } from "./passage";
+import { book, roman, fold, entry } from "./study";
+
+type Panel =
+  "Search" | "Bookmarks" | "Reading settings" | "Contents" | Detail | null;
+function Logo() {
+  return (
+    <svg
+      viewBox="0 0 60 50"
+      width="49"
+      fill="none"
+      stroke="#a46c28"
+      strokeWidth="1.6"
+      aria-hidden
+    >
+      {Array.from({ length: 17 }, (_, i) => (
+        <path
+          key={i}
+          transform={"rotate(" + (i - 8) * 10 + " 30 30)"}
+          d={"M30 17V" + (i % 2 ? 9 : 3)}
+        />
+      ))}
+      <path d="M20 29a10 10 0 0 1 20 0M4 29Q18 27 30 35Q42 27 56 29L56 40Q41 38 30 45Q19 38 4 40ZM30 35V45M1 33V43Q17 42 30 47Q43 42 59 43V33M8 33Q19 32 27 37M52 33Q41 32 33 37" />
+    </svg>
+  );
+}
+export default function Reader() {
+  const [chapter, setChapter] = useState(1),
+    [hidden, hide] = useState(false),
+    [panel, show] = useState<Panel>(null),
+    [query, search] = useState(""),
+    [marks, setMarks] = useState<string[]>([]),
+    [size, resize] = useState(21),
+    [theme, tint] = useState("Paper");
+  const dialog = useRef<HTMLDialogElement>(null);
+  const current = book[chapter];
+  const [target, setTarget] = useState(0);
+  const limit = 32;
+  const offset = Math.floor(Math.max(0, target - 1) / limit) * limit;
+  useEffect(() => {
+    const frame = requestAnimationFrame(() => {
+      const el = document.getElementById(chapter + "-" + target);
+      if (el) {
+        el.scrollIntoView();
+        el.classList.add("selected");
+      } else window.scrollTo(0, 0);
+    });
+    return () => {
+      cancelAnimationFrame(frame);
+      document.querySelector(".selected")?.classList.remove("selected");
+    };
+  }, [chapter, target]);
+  useEffect(() => {
+    const navigate = () => {
+      const [c, p] = location.hash.slice(1).split("-").map(Number);
+      const index = location.hash && book[c] ? c : 1;
+      setChapter(index);
+      show(null);
+      setTarget(p > 0 && p <= book[index].paragraphs.length ? p : 0);
+    };
+    navigate();
+    window.addEventListener("hashchange", navigate);
+    try {
+      setMarks(JSON.parse(localStorage.marks || "[]"));
+      resize(Number(localStorage.size) || 21);
+      tint(localStorage.theme || "Paper");
+    } catch {}
+    return () => window.removeEventListener("hashchange", navigate);
+  }, []);
+  useEffect(() => {
+    if (panel) dialog.current?.showModal();
+    else dialog.current?.close();
+  }, [panel]);
+  const save = useCallback(
+    (id: string) =>
+      setMarks((prev) => {
+        const next = prev.includes(id)
+          ? prev.filter((x) => x !== id)
+          : [id, ...prev];
+        try {
+          localStorage.marks = JSON.stringify(next);
+        } catch {}
+        return next;
+      }),
+    [],
+  );
+  const go = (id: string) => {
+    show(null);
+    if (location.hash === "#" + id) {
+      if (id.includes("-")) document.getElementById(id)?.scrollIntoView();
+      else window.scrollTo(0, 0);
+    } else location.hash = id;
+  };
+  const contents = (
+    <nav aria-label="Table of contents">
+      {book.map(({ title }, i) => (
+        <button
+          key={i}
+          onClick={() => go(String(i))}
+          aria-current={chapter === i ? "page" : undefined}
+        >
+          <span>{roman[i] || "·"}</span>
+          {title}
+        </button>
+      ))}
+    </nav>
+  );
+  const results = useMemo(() => {
+    if (!query.trim()) return [];
+    const hits: string[] = [];
+    const needle = fold(query.trim());
+    for (const [c, b] of book.entries())
+      for (const [i, p] of b.paragraphs.entries())
+        if (fold(p).includes(needle)) {
+          hits.push(c + "-" + (i + 1));
+          if (hits.length === 100) return hits;
+        }
+    return hits;
+  }, [query]);
+  return (
+    <div data-theme={theme} className={hidden ? "collapsed" : ""}>
+      <header className="flex items-center justify-between">
+        <div className="flex items-center gap-3">
+          <button
+            className="mobile"
+            aria-label="Contents"
+            onClick={() => show("Contents")}
+          >
+            <Menu />
+          </button>
+          <Logo />
+          <strong>The Dawn-Breakers</strong>
+        </div>
+        <div className="tools flex items-center">
+          <button
+            aria-label="Search"
+            onClick={() => {
+              search("");
+              show("Search");
+            }}
+          >
+            <Search />
+            <span>Search</span>
+          </button>
+          <button aria-label="Bookmarks" onClick={() => show("Bookmarks")}>
+            <Bookmark />
+            <span>Bookmarks</span>
+          </button>
+          <button
+            aria-label="Reading settings"
+            onClick={() => show("Reading settings")}
+          >
+            Aa
+          </button>
+        </div>
+      </header>
+      {!hidden && (
+        <aside>
+          <div className="flex items-center justify-between">
+            <h2>
+              <List size={20} />
+              Contents
+            </h2>
+            <button aria-label="Collapse contents" onClick={() => hide(true)}>
+              <PanelLeftClose size={19} />
+            </button>
+          </div>
+          {contents}
+        </aside>
+      )}
+      <main>
+        {hidden && (
+          <button
+            className="expand"
+            aria-label="Expand contents"
+            onClick={() => hide(false)}
+          >
+            <PanelLeftOpen />
+          </button>
+        )}
+        <div className="banner">
+          <div className="inner">
+            <small>
+              {roman[chapter]
+                ? "Chapter " + roman[chapter]
+                : "The Dawn-Breakers"}
+              <i />
+            </small>
+            <h1>
+              {chapter === 1 ? (
+                <>
+                  The Mission of
+                  <br /> Shaykh Aḥmad-i-Aḥsá’í
+                </>
+              ) : (
+                current.title
+              )}
+            </h1>
+          </div>
+        </div>
+        <article
+          className="inner"
+          style={{ "--size": size + "px" } as React.CSSProperties}
+        >
+          <div className="legend flex items-center gap-6">
+            <span>
+              <UserRound />
+              People
+            </span>
+            <span>
+              <BookOpen />
+              Terms
+            </span>
+            <button
+              className="ml-auto"
+              aria-label="Previous chapter"
+              disabled={!chapter}
+              onClick={() => go(String(chapter - 1))}
+            >
+              <ChevronLeft />
+            </button>
+            <button
+              aria-label="Next chapter"
+              disabled={!book[chapter + 1]}
+              onClick={() => go(String(chapter + 1))}
+            >
+              <ChevronRight />
+            </button>
+          </div>
+          {offset > 0 && (
+            <button
+              className="next"
+              onClick={() => go(chapter + "-" + (offset - limit + 1))}
+            >
+              <ChevronLeft /> Previous paragraphs
+            </button>
+          )}
+          {current.paragraphs.slice(offset, offset + limit).map((p, local) => {
+            const i = offset + local;
+            const id = chapter + "-" + (i + 1);
+            return (
+              <Passage
+                key={id}
+                id={id}
+                text={p}
+                first={i === 0 && !!roman[chapter]}
+                open={show}
+                save={save}
+                saved={marks.includes(id)}
+              />
+            );
+          })}
+          {offset + limit < current.paragraphs.length ? (
+            <button
+              className="next"
+              onClick={() => go(chapter + "-" + (offset + limit + 1))}
+            >
+              Continue reading · Paragraph {offset + limit + 1}
+              <ChevronRight />
+            </button>
+          ) : (
+            book[chapter + 1] && (
+              <button className="next" onClick={() => go(String(chapter + 1))}>
+                {book[chapter + 1].title}
+                <ChevronRight />
+              </button>
+            )
+          )}
+          <footer>
+            © Bahá’í International Community · The Dawn-Breakers · eBook version
+            2, 2024
+          </footer>
+        </article>
+      </main>
+      <dialog
+        ref={dialog}
+        onCancel={() => show(null)}
+        onClick={(e) => {
+          if (e.target === dialog.current) show(null);
+        }}
+        aria-labelledby="panelTitle"
+      >
+        {panel && (
+          <div className="drawer">
+            <div className="flex justify-between items-center">
+              <h2 id="panelTitle">
+                {typeof panel === "string"
+                  ? panel
+                  : panel.mode === "Profile"
+                    ? "Person profile"
+                    : panel.mode === "Definition"
+                      ? "Term definition"
+                      : panel.mode}
+              </h2>
+              <button aria-label="Close" onClick={() => show(null)}>
+                <X />
+              </button>
+            </div>
+            {panel === "Contents" && contents}
+            {panel === "Reading settings" && (
+              <>
+                <h3>Text size</h3>
+                <div className="flex items-center gap-5">
+                  {[-1, 1].map((d) => (
+                    <button
+                      className="chip"
+                      aria-label={d < 0 ? "Decrease" : "Increase"}
+                      key={d}
+                      disabled={size + d < 16 || size + d > 30}
+                      onClick={() => {
+                        resize(size + d);
+                        localStorage.size = size + d;
+                      }}
+                    >
+                      {d < 0 ? <Minus /> : <Plus />}
+                    </button>
+                  ))}
+                  {size}px
+                </div>
+                <h3>Page color</h3>
+                <div className="flex gap-2">
+                  {["Paper", "White", "Night"].map((t) => (
+                    <button
+                      className="chip"
+                      key={t}
+                      aria-pressed={theme === t}
+                      onClick={() => {
+                        tint(t);
+                        localStorage.theme = t;
+                      }}
+                    >
+                      {t}
+                    </button>
+                  ))}
+                </div>
+              </>
+            )}
+            {panel === "Search" && (
+              <>
+                <input
+                  autoFocus
+                  aria-label="Search book"
+                  type="search"
+                  placeholder="Search the book…"
+                  value={query}
+                  onChange={(e) => search(e.target.value)}
+                />
+                {query.trim() && (
+                  <>
+                    <button
+                      className="chip"
+                      onClick={() =>
+                        show({ mode: "Definition", key: query.trim() })
+                      }
+                    >
+                      Look up “{query}”
+                    </button>
+                    <div className="my-4">
+                      {results.length === 100 ? "First 100" : results.length}{" "}
+                      matching paragraphs
+                    </div>
+                  </>
+                )}
+              </>
+            )}
+            {(panel === "Bookmarks" || panel === "Search") && (
+              <>
+                {panel === "Bookmarks" &&
+                  !marks.length &&
+                  "Use the bookmark beside a paragraph to save your place."}
+                {(panel === "Bookmarks" ? marks : results).map((id) => {
+                  const [c, n] = id.split("-").map(Number),
+                    p = book[c].paragraphs[n - 1];
+                  const start =
+                    panel === "Search"
+                      ? Math.max(0, fold(p).indexOf(fold(query.trim())) - 45)
+                      : 0;
+                  return (
+                    <button key={id} className="hit" onClick={() => go(id)}>
+                      <b>
+                        {book[c].title} · ¶ {n}
+                      </b>
+                      {start > 0 && "…"}
+                      {p.slice(start, start + 145)}
+                      {p.length > start + 145 && "…"}
+                    </button>
+                  );
+                })}
+              </>
+            )}
+            {typeof panel === "object" && (
+              <>
+                <h3>
+                  {panel.mode === "Breakdown"
+                    ? "Paragraph " + panel.key.split("-")[1]
+                    : panel.key}
+                </h3>
+                {panel.mode === "Breakdown" && (
+                  <blockquote>{current.title}</blockquote>
+                )}
+                {["Profile", "Definition"].includes(panel.mode) && (
+                  <div className="flex gap-2">
+                    {(["Profile", "Definition"] as const).map((mode) => (
+                      <button
+                        className="chip"
+                        key={mode}
+                        aria-pressed={panel.mode === mode}
+                        onClick={() => show({ ...panel, mode })}
+                      >
+                        {mode}
+                      </button>
+                    ))}
+                  </div>
+                )}
+                <div className="entry">
+                  {entry(panel.mode, panel.key) || "WIP"}
+                </div>
+              </>
+            )}
+          </div>
+        )}
+      </dialog>
+    </div>
+  );
+}
