@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "The Dawn-Breakers study reader",
   "scripts": {
-    "test": "node verify.mjs && tsc --noEmit",
+    "test": "tsc app/catalog.ts --outDir .next/check --resolveJsonModule --esModuleInterop --target es2022 --module commonjs --skipLibCheck && node verify.mjs && tsc --noEmit",
     "dev": "next dev",
     "build": "next build",
     "start": "next start"

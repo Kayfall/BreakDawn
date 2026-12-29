@@ -36,14 +36,17 @@ Edit [content/study.json](content/study.json). Leave the source text in [content
 ```
 
 - Replace WIP with your own plain text. Use `\n` for a new line. HTML is displayed as text.
-- Use the exact name or term shown in the drawer, including accents and capitalization. Add separate entries for variant spellings. Identical display names currently share an entry.
+- Use the canonical name or term shown in the drawer, including accents and capitalization. Every alias reads from the same entry.
 - The first number in a breakdown key is the section index. Introduction is 0, chapters are 1–26, Epilogue is 27, appendix is 28, works consulted is 29, administrative divisions is 30, glossary is 31 and footnotes is 32. The second number is the paragraph number starting at 1. Visit /#3-41 to check chapter III, paragraph 41. Inserting paragraphs changes later keys and saved links.
-- Extend the people and terms arrays for highlighted phrases. The matcher in app/study.ts also recognizes common titles, transliteration marks and glossary headwords. Use ordinary words and spaces for new phrases. Test overlapping names. People open Profile and terms open Definition. Both views are available in the same drawer. Click an unmarked word or use Search → Look up to open it. Search ignores accents and apostrophes and lists up to 100 matching paragraphs.
+- Edit [content/catalog.json](content/catalog.json) to manage the searchable grids at /people and /terms. Keys are canonical display names. Add other names and spellings to the aliases array. The reader matches the longest listed phrase, ignoring case, diacritics, apostrophes and possessive endings. Unlisted words are plain text. Search still finds ordinary text and lists up to 100 matching paragraphs.
+- Each person has a tags array. Adding a tag automatically adds a filter. Tags and identities are editorial drafts based on the narrative, titles and numbered lists. Check the Needs review group, shared names, and historical roles before relying on the index. Numbers in parentheses distinguish namesakes by place and printed list number.
+- [content/mentions.json](content/mentions.json) handles specific people in individual paragraphs. Map a paragraph ID to an exact source label and a profile key. This overrides the first occurrence of the label. Set local to true on profiles that should only match through these overrides. Run npm test after edits to check name matching.
+- Breakdown is available for narrative paragraphs through the epilogue. The pane sits alongside the reader or below it on phones. Adjust the frontMatter set and hasBreakdown in app/study.ts to change exclusions.
 - The text was extracted from the supplied 2024 eBook version 2 PDF using its outline and layout. PDF line wraps, tables, paragraph boundaries, spellings and automatic name classifications need editorial review. The generated Contents replaces the printed contents. Original source notes appear via superscript numbers and are distinct from study material. The banner is an original illustrative landscape, not a historical plate.
 
 ## Project map and checks
 
-app/layout.tsx loads fonts and metadata. app/page.tsx manages navigation, settings, search, bookmarks and dialogs. app/passage.tsx renders interactive words and paragraph controls. app/style.css contains the responsive layout and color themes. After edits, check chapter navigation, drawer switching, Escape, a footnote, a saved paragraph after reload, and a search result beyond paragraph 32 on a narrow and wide screen.
+app/layout.tsx loads fonts and metadata. app/page.tsx manages navigation, settings, search, bookmarks and dialogs. app/passage.tsx renders annotated text and paragraph controls. app/catalog.ts matches people and terms. app/directory.tsx renders both indexes. app/style.css contains the responsive layout and color themes. After edits, check chapter navigation, drawer switching, Escape, a footnote, a saved paragraph after reload, and a search result beyond paragraph 32 on a narrow and wide screen.
 
 ## GitHub and Vercel
 

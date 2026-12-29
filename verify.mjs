@@ -19,3 +19,56 @@ for (const records of [study.profiles, study.definitions, study.breakdowns]) {
     assert.equal(typeof value, "string");
 }
 console.log("Checked sections, notes and study entries.");
+
+import { createRequire } from "node:module";
+import mentions from "./content/mentions.json" with { type: "json" };
+const { annotate, directory } = createRequire(import.meta.url)(
+  "./.next/check/app/catalog.js",
+);
+for (const item of directory) {
+  if (item.mode === "Profile") assert(item.tags.length, item.key);
+  if (item.local) continue;
+  for (const label of [item.key, ...item.aliases]) {
+    const parts = annotate(label);
+    assert.equal(parts.length, 1, label);
+    assert.deepEqual(
+      parts[0].detail,
+      { mode: item.mode, key: item.key },
+      label,
+    );
+  }
+}
+for (const [id, { label, key }] of Object.entries(mentions)) {
+  const [c, n] = id.split("-").map(Number);
+  assert(
+    directory.some((item) => item.key === key),
+    key,
+  );
+  assert(
+    annotate(book[c].paragraphs[n - 1], id).some(
+      (p) => p.text === label && p.detail?.key === key,
+    ),
+    id,
+  );
+}
+assert.deepEqual(annotate("And the story began."), [
+  { text: "And the story began." },
+]);
+assert.equal(annotate("NABÍL’S")[0].detail.key, "Nabíl");
+assert.equal(annotate("Mírzá Husayn-‘Alí")[0].detail.key, "Bahá’u’lláh");
+assert.equal(annotate("Shí’ahs")[0].detail.key, "Shí’ah");
+console.log("Checked directory aliases and paragraph-specific names.");
+const seen = new Set();
+book.forEach(({ paragraphs }, section) =>
+  paragraphs.forEach((text, i) => {
+    const id = section + "-" + (i + 1);
+    const parts = annotate(text, id);
+    assert.equal(parts.map((part) => part.text).join(""), text, id);
+    for (const part of parts) if (part.detail) seen.add(part.detail.key);
+  }),
+);
+for (const item of directory)
+  assert(seen.has(item.key), "Unlinked entry: " + item.key);
+console.log(
+  "Verified all directory entries occur in the text and annotation preserves the source.",
+);

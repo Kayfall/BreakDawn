@@ -1,0 +1,4847 @@
+{
+  "people": {
+    "Báb": {
+      "aliases": [
+        "Siyyid ‘Alí-Muhammad",
+        "‘Alí-Muhammad",
+        "Primal Point",
+        "Siyyid-i-Báb",
+        "Siyyid ‘Alí-Muhammad Báb"
+      ],
+      "tags": [
+        "Central Figures",
+        "Martyrs"
+      ]
+    },
+    "Bahá’u’lláh": {
+      "aliases": [
+        "Mírzá Husayn-‘Alí",
+        "Blessed Beauty",
+        "Husayn-‘Alí"
+      ],
+      "tags": [
+        "Central Figures"
+      ]
+    },
+    "‘Abdu’l-Bahá": {
+      "aliases": [
+        "‘Abbás Effendi"
+      ],
+      "tags": [
+        "Central Figures"
+      ]
+    },
+    "Shoghi Effendi": {
+      "aliases": [],
+      "tags": [
+        "Followers"
+      ]
+    },
+    "Bahíyyih Khánum": {
+      "aliases": [
+        "Greatest Holy Leaf"
+      ],
+      "tags": [
+        "Followers"
+      ]
+    },
+    "Nabíl": {
+      "aliases": [
+        "Muhammad-i-Zarandí",
+        "Nabíl-i-A‘zam",
+        "Mullá Muhammad-i-Zarandí"
+      ],
+      "tags": [
+        "Followers",
+        "Writers and historians"
+      ]
+    },
+    "Shaykh Ahmad-i-Ahsá’í": {
+      "aliases": [
+        "Shaykh Ahmad",
+        "Ahmad-i-Ahsá’í",
+        "Ahmad-ibn-i-Zaynu’d-Dín-ibn-i-Ibráhím-ibn-i-Sakhr-ibn-i-Ibráhím-ibn-i-Záhir-ibn-i-Ramadan-ibn-i-Rashíd-ibn-i-Dahím-ibn-i-Shimrukh-ibn-i-Súlih",
+        "Shaykh Ahmad-ibn-i-Zaynu’d-Dín-ibn-i-Ibráhím-ibn-i-Sakhr-ibn-i-Ibráhím-ibn-i-Záhir-ibn-i-Ramadan-ibn-i-Rashíd-ibn-i-Dahím-ibn-i-Shimrukh-ibn-i-Súlih"
+      ],
+      "tags": [
+        "Precursors"
+      ]
+    },
+    "Siyyid Kázim-i-Rashtí": {
+      "aliases": [
+        "Siyyid Kázim",
+        "Kázim-i-Rashtí"
+      ],
+      "tags": [
+        "Precursors"
+      ]
+    },
+    "Mullá Husayn": {
+      "aliases": [
+        "Mullá Husayn-i-Bushrú’í",
+        "Bábu’l-Báb",
+        "Husayn-i-Bushrú’í",
+        "Jináb-i-Babu’l-Báb"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Quddús": {
+      "aliases": [
+        "Jináb-i-Quddús",
+        "Mullá Muhammad-‘Alíy-i-Bárfurúshí",
+        "Mullá Muhammad-‘Alíy-i-Barfurúshí",
+        "Mullá Muhammad-‘Alí Barfurúshí"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Táhirih": {
+      "aliases": [
+        "Qurratu’l-‘Ayn",
+        "Jináb-i-Táhirih",
+        "Zarrín-Táj"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Vahíd": {
+      "aliases": [
+        "Siyyid Yahyay-i-Darábí",
+        "Siyyid Yahyá",
+        "Yahyay-i-Darábí",
+        "Áqá Siyyid Yahya"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Hujjat": {
+      "aliases": [
+        "Mullá Muhammad-‘Alíy-i-Zanjání",
+        "Jináb-i-Hujjat"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Anís": {
+      "aliases": [
+        "Mírzá Muhammad-‘Alíy-i-Zunúzí"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mullá ‘Alíy-i-Bastamí": {
+      "aliases": [
+        "Mullá ‘Alí",
+        "‘Alíy-i-Bastamí"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Siyyid Husayn-i-Yazdí": {
+      "aliases": [
+        "Husayn-i-Yazdí",
+        "Siyyid Husayn",
+        "Áqá Siyyid Husayn"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mírzá Siyyid ‘Alí": {
+      "aliases": [
+        "Khál-i-A‘zam",
+        "Haji Mírzá Siyyid ‘Alí"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mullá Yúsúf-i-Ardibílí": {
+      "aliases": [
+        "Mullá Yúsúf",
+        "Yúsúf-i-Ardibílí",
+        "Yusif-i-Ardibílí",
+        "Mullá Yusif-i-Ardibílí"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Zaynab": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Hájí Mírzá Jání": {
+      "aliases": [
+        "Mírzá Jání",
+        "Jání",
+        "Janiy-i-Buzurg",
+        "Mírzá Janiy-i-Buzurg"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mullá ‘Abdu’l-Karím-i-Qazvíní": {
+      "aliases": [
+        "Mullá ‘Abdu’l-Karím"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mullá Sadiq-i-Khurásání": {
+      "aliases": [
+        "Mullá Sadiq",
+        "Ismu’lláhu’l-Asdaq",
+        "Muhammad-Sadiq-i-Khurásání",
+        "Mullá Muhammad-Sadiq-i-Khurásání",
+        "Muhammad-Sadiq-i-Muqaddas",
+        "Mullá Muhammad-Sadiq-i-Muqaddas",
+        "Sadiq-i-Muqaddas",
+        "Mullá Sadiq-i-Muqaddas"
+      ],
+      "tags": [
+        "Followers"
+      ]
+    },
+    "Shaykh Hasan-i-Zunúzí": {
+      "aliases": [
+        "Hasan-i-Zunúzí"
+      ],
+      "tags": [
+        "Followers"
+      ]
+    },
+    "Siyyid Javád-i-Karbilá’í": {
+      "aliases": [
+        "Siyyid Javád",
+        "Áqá Siyyid Javád-i-Karbilá’í"
+      ],
+      "tags": [
+        "Followers"
+      ]
+    },
+    "Mírzá Músá": {
+      "aliases": [
+        "Áqáy-i-Kalím"
+      ],
+      "tags": [
+        "Followers"
+      ]
+    },
+    "Mírzá Ahmad-i-Azghandí": {
+      "aliases": [],
+      "tags": [
+        "Followers"
+      ]
+    },
+    "Navváb": {
+      "aliases": [
+        "Ásíyih Khánum"
+      ],
+      "tags": [
+        "Followers"
+      ]
+    },
+    "Mullá Jalíl-i-Urúmí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mullá Báqir-i-Tabrízí": {
+      "aliases": [
+        "Mullá Báqir"
+      ],
+      "tags": [
+        "Followers"
+      ]
+    },
+    "Mullá Hasan-i-Bajistání": {
+      "aliases": [],
+      "tags": [
+        "Followers"
+      ]
+    },
+    "Muhammad Sháh": {
+      "aliases": [
+        "Muhammad Sháh-i-Qájár"
+      ],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Fath-‘Alí Sháh": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Násiri’d-Dín Sháh": {
+      "aliases": [
+        "Nasiri’d-Dín",
+        "Prince Nasiri’d-Dín Mírzá"
+      ],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Hájí Mírzá Aqásí": {
+      "aliases": [
+        "Mírzá Aqásí",
+        "Aqásí"
+      ],
+      "tags": [
+        "State officials",
+        "Enemies of the faith"
+      ]
+    },
+    "Mírzá Taqí Khán": {
+      "aliases": [
+        "Mírzá Muhammad-Taqí Khán",
+        "Amír-Nizám",
+        "Amír-Kabír",
+        "Mírzá Taqí Khán Amír-Nizám",
+        "Amír-i-Kabir",
+        "Mírzá Muhammad-Taqí Khán Amír-i-Kabir",
+        "Mírzá Taqí Khán Amír-i-Kabir",
+        "Khán-i-Faráhání",
+        "Mírzá Taqí Khán-i-Faráhání"
+      ],
+      "tags": [
+        "State officials",
+        "Enemies of the faith"
+      ]
+    },
+    "Mírzá Áqá Khán-i-Núrí": {
+      "aliases": [
+        "Mírzá Áqá Khán",
+        "Áqá Khán-i-Núrí"
+      ],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Prince Mihdí-Qulí Mírzá": {
+      "aliases": [
+        "Mihdí-Qulí Mírzá",
+        "Mihdí-Qulí"
+      ],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Manúchihr Khán": {
+      "aliases": [
+        "Mu’tamíd",
+        "Mu’tamidu’d-Dawlih"
+      ],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Sám Khán": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Gurgín Khán": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Hájí Mírzá Karím Khán": {
+      "aliases": [
+        "Mírzá Karím Khán",
+        "Karím Khán",
+        "Mírzá Muhammad Karím Khán"
+      ],
+      "tags": [
+        "Enemies of the faith"
+      ]
+    },
+    "Mullá Muhammad-i-Mamaqání": {
+      "aliases": [],
+      "tags": [
+        "Enemies of the faith"
+      ]
+    },
+    "Mírzá Yahyá": {
+      "aliases": [
+        "Subh-i-Azal"
+      ],
+      "tags": [
+        "Enemies of the faith"
+      ]
+    },
+    "Muhammad": {
+      "aliases": [
+        "Prophet Muhammad"
+      ],
+      "tags": [
+        "Historical figures"
+      ]
+    },
+    "Jesus Christ": {
+      "aliases": [
+        "Jesus",
+        "Christ"
+      ],
+      "tags": [
+        "Historical figures"
+      ]
+    },
+    "Moses": {
+      "aliases": [],
+      "tags": [
+        "Historical figures"
+      ]
+    },
+    "Abraham": {
+      "aliases": [],
+      "tags": [
+        "Historical figures"
+      ]
+    },
+    "Fátimih": {
+      "aliases": [],
+      "tags": [
+        "Historical figures"
+      ]
+    },
+    "Imám ‘Alí": {
+      "aliases": [
+        "‘Alí"
+      ],
+      "tags": [
+        "Historical figures"
+      ]
+    },
+    "Imám Husayn": {
+      "aliases": [],
+      "tags": [
+        "Historical figures"
+      ]
+    },
+    "Imám Hasan": {
+      "aliases": [],
+      "tags": [
+        "Historical figures"
+      ]
+    },
+    "Gabriel": {
+      "aliases": [],
+      "tags": [
+        "Historical figures"
+      ]
+    },
+    "Shaykh Tabarsí": {
+      "aliases": [
+        "Ahmad-ibn-i-Ábí-Tálib-i-Tabarsí",
+        "Shaykh Ahmad-ibn-i-Ábí-Tálib-i-Tabarsí",
+        "Tabarsí"
+      ],
+      "tags": [
+        "Historical figures"
+      ]
+    },
+    "Lord Curzon": {
+      "aliases": [
+        "Curzon"
+      ],
+      "tags": [
+        "Writers and historians"
+      ]
+    },
+    "Sir J. Malcolm": {
+      "aliases": [
+        "Sir John Malcolm"
+      ],
+      "tags": [
+        "Writers and historians"
+      ]
+    },
+    "E. G. Browne": {
+      "aliases": [
+        "Browne",
+        "Professor Browne"
+      ],
+      "tags": [
+        "Writers and historians"
+      ]
+    },
+    "A. L. M. Nicolas": {
+      "aliases": [
+        "Nicolas"
+      ],
+      "tags": [
+        "Writers and historians"
+      ]
+    },
+    "Comte de Gobineau": {
+      "aliases": [
+        "Gobineau"
+      ],
+      "tags": [
+        "Writers and historians"
+      ]
+    },
+    "Mírzá Abu’l-Fadl": {
+      "aliases": [],
+      "tags": [
+        "Writers and historians"
+      ]
+    },
+    "Cheyne": {
+      "aliases": [],
+      "tags": [
+        "Writers and historians"
+      ]
+    },
+    "Sir Francis Younghusband": {
+      "aliases": [],
+      "tags": [
+        "Writers and historians"
+      ]
+    },
+    "Siyyid Abu’l-Qásim-i-’Alaqih-Band-i-Isfahaní": {
+      "aliases": [
+        "Abu’l-Qásim-i-’Alaqih-Band-i-Isfahaní"
+      ],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mírzá Muhammad-Taqíy-i-Juvayníy-i-Sabzívarí": {
+      "aliases": [
+        "Muhammad-Taqíy-i-Juvayníy-i-Sabzívarí"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Muhammad-Báqir-i-Khurásániy-i-Qa’iní": {
+      "aliases": [
+        "Muhammad-Báqir-i-Khurásániy-i-Qa’iní"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Muhammad-Husayn-i-Hakamiy-i-Kirmání": {
+      "aliases": [
+        "Muhammad-Husayn-i-Hakamiy-i-Kirmání"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Muhammad-i-Mahvalatiy-i-Dugh-Abádí": {
+      "aliases": [
+        "Muhammad-i-Mahvalatiy-i-Dugh-Abádí"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mírzá Muhammad-‘Alíy-i-Tabíb-i-Zanjání": {
+      "aliases": [
+        "Muhammad-‘Alíy-i-Tabíb-i-Zanjání",
+        "‘Alíy-i-Tabíb-i-Zanjání",
+        "Mírzá Muhammad ‘Alíy-i-Tabíb-i-Zanjání",
+        "Muhammad-‘Alíy-Tabíb-i-Zanjání",
+        "Mírzá Muhammad-‘Alíy-Tabíb-i-Zanjání",
+        "Muhammad-‘Alíy-i-Tabíb",
+        "Mírzá Muhammad-‘Alíy-i-Tabíb"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Prince ‘Alí-Naqí Mírzá Ruknu’d-Dawlih": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Shaykh Muhammad-ibn-i-Shiblu’l-’Aráqí": {
+      "aliases": [
+        "Muhammad-ibn-i-Shiblu’l-’Aráqí"
+      ],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Mullá Zaynu’l-’Abidin-i-Sháhmírzádí": {
+      "aliases": [
+        "Zaynu’l-’Abidin-i-Sháhmírzádí"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mullá Muhammad-ibn-i-Mullá Muhammad": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mírzá Muhammad Rawdih-Khán-i-Yazdí": {
+      "aliases": [
+        "Rawdih-Khán-i-Yazdí"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Siyyid Muhammad-Riday-i-Pa-Qal’iyí": {
+      "aliases": [
+        "Muhammad-Riday-i-Pa-Qal’iyí"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mírzá Ja’far Khán Mushíru’d-Dawlih": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Muhammad-Riday-i-Pa-Qal’iyí": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá ‘Alíy-i-Sáyyah-i-Maraghih’í": {
+      "aliases": [
+        "‘Alíy-i-Sáyyah-i-Maraghih’í",
+        "Sáyyah"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Muhammad-i-Mu’allim-i-Núrí": {
+      "aliases": [
+        "Muhammad-i-Mu’allim-i-Núrí"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mullá Muhammad-Taqiy-i-Qarakhilí": {
+      "aliases": [
+        "Muhammad-Taqiy-i-Qarakhilí"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mírzá Husayn-i-Matavalliy-i-Qumí": {
+      "aliases": [
+        "Husayn-i-Matavalliy-i-Qumí"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Muhammad Sadiq-i-Khurásání": {
+      "aliases": [
+        "Sadiq-i-Khurásání"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Siyyid ‘Abdu’l-Vahháb-i-Sha’rání": {
+      "aliases": [
+        "‘Abdu’l-Vahháb-i-Sha’rání"
+      ],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mírzá Abu’l-Qásim-i-Qá’im-Maqám": {
+      "aliases": [
+        "Abu’l-Qásim-i-Qá’im-Maqám"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Ahmad-i-Ibdal-i-Marághi’í": {
+      "aliases": [
+        "Ahmad-i-Ibdal-i-Marághi’í"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Hájí Muhammad-Ibráhím-i-Kalbásí": {
+      "aliases": [
+        "Muhammad-Ibráhím-i-Kalbásí"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá ‘Abdu’l-Vahháb-i-Turshízí": {
+      "aliases": [
+        "‘Abdu’l-Vahháb-i-Turshízí"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Siyyid Mírzá Husayn-i-Mutavallí": {
+      "aliases": [
+        "Husayn-i-Mutavallí"
+      ],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mullá Ni’matu’llah-i-Barfurúshí": {
+      "aliases": [
+        "Ni’matu’llah-i-Barfurúshí"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mírzá Muhammad-Husayn-i-Kirmání": {
+      "aliases": [
+        "Muhammad-Husayn-i-Kirmání"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Muhammad-Riday-i-Manshadí": {
+      "aliases": [
+        "Muhammad-Riday-i-Manshadí"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Áqá Siyyid ‘Abdu’l-’Aim-i-Khú’í": {
+      "aliases": [
+        "‘Abdu’l-’Aim-i-Khú’í"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Amír Arslán Khán Majdu’d-Dawlih": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Muhit-i-Sha’ir-i-Kirmání": {
+      "aliases": [
+        "Muhit-i-Sha’ir-i-Kirmání"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá ‘Abdu’l-Vahháb-i-Qazvíní": {
+      "aliases": [
+        "‘Abdu’l-Vahháb-i-Qazvíní"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mírzá Muhammad-‘Alíy-i-Qazvíní": {
+      "aliases": [
+        "Muhammad-‘Alíy-i-Qazvíní"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Mírzá Muhammad-i-Furúghí": {
+      "aliases": [
+        "Muhammad-i-Furúghí",
+        "Mírzá Muhammad-i-Furúghí"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Siyyid Muhammad-Báqir-i-Rashtí": {
+      "aliases": [
+        "Muhammad-Báqir-i-Rashtí",
+        "Báqir-i-Rashtí",
+        "Siyyid Muhammad Báqir-i-Rashtí",
+        "Siyyid Báqir-i-Rashtí",
+        "Siyyid Báqir Rasht"
+      ],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mírzá Muhammad-Taqíy-i-Juvayní": {
+      "aliases": [
+        "Muhammad-Taqíy-i-Juvayní"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Shaykh Muhammad-Hasan-i-Najafí": {
+      "aliases": [
+        "Muhammad-Hasan-i-Najafí"
+      ],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Siyyid Abú-Tálib-i-Sháhmírzádí": {
+      "aliases": [
+        "Abú-Tálib-i-Sháhmírzádí"
+      ],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mírzá Haydar-‘Alíy-i-Ardistání": {
+      "aliases": [
+        "Haydar-‘Alíy-i-Ardistání"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá ‘Abdu’l-Vahháb-i-Shírází": {
+      "aliases": [
+        "‘Abdu’l-Vahháb-i-Shírází"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Ja’far-i-Va’iz-i-Qazvíní": {
+      "aliases": [
+        "Ja’far-i-Va’iz-i-Qazvíní"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mullá ‘Abdu’l-Karím-i-Iravání": {
+      "aliases": [
+        "‘Abdu’l-Karím-i-Iravání"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mullá Muhammad-Taqíy-i-Haratí": {
+      "aliases": [
+        "Muhammad-Taqíy-i-Haratí",
+        "Taqí-i-Hiratí",
+        "Mullá Muhammad Taqí-i-Hiratí",
+        "Muhammad-Taqíy-i-Haraví",
+        "Mullá Muhammad-Taqíy-i-Haraví"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mullá Muhammad-Mihdíy-i-Kandí": {
+      "aliases": [
+        "Muhammad-Mihdíy-i-Kandí"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mírzá Muhammad-Báqir-i-Qá’iní": {
+      "aliases": [
+        "Muhammad-Báqir-i-Qá’iní",
+        "Báqir-i-Qá’iní",
+        "Mírzá Muhammad Báqir-i-Qá’iní"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Shaykh ‘Abdu’l-Kháliq-i-Yazdí": {
+      "aliases": [
+        "‘Abdu’l-Kháliq-i-Yazdí"
+      ],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Mírzá Siyyid ‘Alíy-i-Tafarshí": {
+      "aliases": [
+        "‘Alíy-i-Tafarshí"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Zaynu’l-’Abidin-i-Yazdí": {
+      "aliases": [
+        "Zaynu’l-’Abidin-i-Yazdí"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mullá ‘Abdu’l-Kháliq-i-Yazdí": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mullá Khudá-Bakhsh-i-Quchání": {
+      "aliases": [
+        "Khudá-Bakhsh-i-Quchání"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mírzá Muhammad-‘Alíy-i-Nahrí": {
+      "aliases": [
+        "Muhammad-‘Alíy-i-Nahrí"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá ‘Abdu’l-‘Alíy-i-Haratí": {
+      "aliases": [
+        "‘Abdu’l-‘Alíy-i-Haratí"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Siyyid Muhammad-i-Gulpaygání": {
+      "aliases": [
+        "Muhammad-i-Gulpaygání"
+      ],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mírzá Habíbu’lláh-i-Isfahaní": {
+      "aliases": [
+        "Habíbu’lláh-i-Isfahaní"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Siyyid ‘Abdu’l-’Azim-i-Khú’í": {
+      "aliases": [
+        "‘Abdu’l-’Azim-i-Khú’í"
+      ],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mullá ‘Alí-Akbar-i-Ardistání": {
+      "aliases": [
+        "‘Alí-Akbar-i-Ardistání"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Siyyid Abú-Tálib-i-Sang-Sarí": {
+      "aliases": [
+        "Abú-Tálib-i-Sang-Sarí"
+      ],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mírzá Muhammad-i-Mázindarání": {
+      "aliases": [
+        "Muhammad-i-Mázindarání"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Shaykh ‘Alí-Mirzay-i-Shírází": {
+      "aliases": [
+        "‘Alí-Mirzay-i-Shírází"
+      ],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Áqá Siyyid Muhammad-i-Husayn": {
+      "aliases": [
+        "Muhammad-i-Husayn"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Kamálu’d-Dín-i-Naráqí": {
+      "aliases": [
+        "Kamálu’d-Dín-i-Naráqí"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Muhammad Taqíy-i-Núrí": {
+      "aliases": [
+        "Taqíy-i-Núrí"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Nad-‘Alíy-i-Mutavallí": {
+      "aliases": [
+        "Nad-‘Alíy-i-Mutavallí"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Shaykh Ni’matu’lláh-i-Amulí": {
+      "aliases": [
+        "Ni’matu’lláh-i-Amulí"
+      ],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Shaykh Abú-Turáb-i-Qazvíní": {
+      "aliases": [
+        "Abú-Turáb-i-Qazvíní",
+        "Shaykh Abú-Turáb"
+      ],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Prince Muhammad-‘Alí Mírzá": {
+      "aliases": [
+        "Prince Governor Muhammad-‘Alí Mírzá"
+      ],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Hájí Siyyid Muhammad-Báqir": {
+      "aliases": [
+        "Siyyid Muhammad-Báqir"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Muhammad-i-Khurásání": {
+      "aliases": [
+        "Muhammad-i-Khurásání"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá ‘Abdu’lláh-i-Ghawgka": {
+      "aliases": [
+        "‘Abdu’lláh-i-Ghawgka"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Ibráhím-i-Gulpaygání": {
+      "aliases": [
+        "Ibráhím-i-Gulpaygání"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Siyyid Muhammad-i-Isfahaní": {
+      "aliases": [
+        "Muhammad-i-Isfahaní"
+      ],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mullá Sa’íd-i-Zirih-Kinárí": {
+      "aliases": [
+        "Sa’íd-i-Zirih-Kinárí"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Siyyid Muhammad-i-Bayigání": {
+      "aliases": [
+        "Muhammad-i-Bayigání"
+      ],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mullá Ni’matu’lláh-i-Amulí": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mullá Muhammad-i-Mu’allim": {
+      "aliases": [
+        "Muhammad-i-Mu’allim"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Siyyid Ismá’íl-i-Zavari’í": {
+      "aliases": [
+        "Ismá’íl-i-Zavari’í"
+      ],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mírzá Fathu’llah-i-Hakkak": {
+      "aliases": [
+        "Fathu’llah-i-Hakkak"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Shaykh Sultan-i-Karbilá’í": {
+      "aliases": [
+        "Sultan-i-Karbilá’í"
+      ],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Mullá Ibráhím-i-Mahallati": {
+      "aliases": [
+        "Ibráhím-i-Mahallati"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Siyyid Husayn-i-Kuláh-Duz": {
+      "aliases": [
+        "Husayn-i-Kuláh-Duz"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Shaykh Muhammad-i-Tub-Chí": {
+      "aliases": [
+        "Muhammad-i-Tub-Chí"
+      ],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Mullá Mihdiy-i-Astirábádí": {
+      "aliases": [
+        "Mihdiy-i-Astirábádí"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Shaykh Safi’u’d-Din Ishaq": {
+      "aliases": [],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Mírzá Muhammad-Hasan Khán": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Mírzá Zaynu’l-Ábidín Khán": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Áqá Siyyid Ja’far-i-Yazdí": {
+      "aliases": [
+        "Siyyid Ja’far-i-Yazdí",
+        "Ja’far-i-Yazdí"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Siyyid Ibráhím-i-Qazvíní": {
+      "aliases": [
+        "Ibráhím-i-Qazvíní"
+      ],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mírzá Muhammad-i-Akhbarí": {
+      "aliases": [
+        "Muhammad-i-Akhbarí"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Siyyid Husayn-i-Azghandí": {
+      "aliases": [
+        "Husayn-i-Azghandí"
+      ],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mullá Ismá’íl-i-Faráhání": {
+      "aliases": [
+        "Ismá’íl-i-Faráhání"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mírzá Husayn-i-Mutavallí": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Siyyid Riday-i-Khurásání": {
+      "aliases": [
+        "Riday-i-Khurásání"
+      ],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mullá Hasan-i-Bayajmandí": {
+      "aliases": [
+        "Hasan-i-Bayajmandí"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Siyyid Husayn-i-Zavari’í": {
+      "aliases": [
+        "Husayn-i-Zavari’í"
+      ],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Siyyid Husayn-i-Turshízí": {
+      "aliases": [
+        "Husayn-i-Turshízí"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mullá Ja’far-i-Mudhahhib": {
+      "aliases": [
+        "Ja’far-i-Mudhahhib"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Husayn-i-Káshi-Sáz": {
+      "aliases": [
+        "Husayn-i-Káshi-Sáz"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Muhammad Andirmání": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Siyyid Mír Muhammad ‘Abd": {
+      "aliases": [],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Siyyid Ismá’íl-i-Dhabíh": {
+      "aliases": [
+        "Ismá’íl-i-Dhabíh"
+      ],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Siyyid Ibráhím-i-Khalíl": {
+      "aliases": [
+        "Ibráhím-i-Khalíl"
+      ],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mullá Javád-i-Baraghání": {
+      "aliases": [
+        "Javád-i-Baraghání"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mírzá Ibráhím-i-Shírází": {
+      "aliases": [
+        "Ibráhím-i-Shírází"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Shaykh Muhammad-i-Shibl": {
+      "aliases": [
+        "Muhammad-i-Shibl"
+      ],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Shaykh Ahmad-i-Bahrayní": {
+      "aliases": [
+        "Ahmad-i-Bahrayní"
+      ],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Mullá Muhammad-i-Hamzih": {
+      "aliases": [
+        "Muhammad-i-Hamzih"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mullá ‘Alíy-i-Mudhahhib": {
+      "aliases": [
+        "‘Alíy-i-Mudhahhib"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mírzá Sulaymán-i-Khatib": {
+      "aliases": [
+        "Sulaymán-i-Khatib"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Sadiq Khán-i-Núrí": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Shaykh Musay-i-Bahrayní": {
+      "aliases": [
+        "Musay-i-Bahrayní"
+      ],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Mírzá ‘Abdu’lláh Navayy": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Áqá Mírzá Muhammad ‘Alí": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Áqá Siyyid Azim-i-Khú’í": {
+      "aliases": [
+        "Azim-i-Khú’í"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Mahmud-i-Qamsarí": {
+      "aliases": [
+        "Mahmud-i-Qamsarí"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Hájí Siyyid Asadu’lláh": {
+      "aliases": [
+        "Siyyid Asadu’lláh"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Ahmad-i-Mu’allim": {
+      "aliases": [
+        "Ahmad-i-Mu’allim"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mírzá Áqáy-i-Rikáb-Sáz": {
+      "aliases": [
+        "Áqáy-i-Rikáb-Sáz"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Siyyid Javád-i-Kirmání": {
+      "aliases": [
+        "Javád-i-Kirmání"
+      ],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Siyyid Kázim-i-Zanjání": {
+      "aliases": [
+        "Kázim-i-Zanjání"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mullá ‘Abdu’l-Muhammad": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mírzá Áqá Khani-i-Núrí": {
+      "aliases": [
+        "Khani-i-Núrí"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Áqá Ján Khán-i-Khamsíh": {
+      "aliases": [
+        "Khán-i-Khamsíh"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Husayn-i-Zanjání": {
+      "aliases": [
+        "Husayn-i-Zanjání"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Shaykh Shahíd-i-Mazkán": {
+      "aliases": [
+        "Shahíd-i-Mazkán"
+      ],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Mullá Salih-i-Baraqání": {
+      "aliases": [
+        "Salih-i-Baraqání"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Prince ‘Alí-Qulí Mírzá": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Siyyid Muhsin-i-Kázimí": {
+      "aliases": [
+        "Muhsin-i-Kázimí"
+      ],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mírzá Ahmad-i-Qazvíní": {
+      "aliases": [
+        "Ahmad-i-Qazvíní"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Muhít-i-Kirmání": {
+      "aliases": [
+        "Muhít-i-Kirmání"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Salih-i-Qazvíní": {
+      "aliases": [
+        "Salih-i-Qazvíní"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Shaykh Muhammad-Hasan": {
+      "aliases": [],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Hájí Muhammad-Ibráhím": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Rahim-i-Khabbaz": {
+      "aliases": [
+        "Rahim-i-Khabbaz"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Ja’far-i-Naráqí": {
+      "aliases": [
+        "Ja’far-i-Naráqí"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mullá Táhir-i-Shírází": {
+      "aliases": [
+        "Táhir-i-Shírází"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mírzá Sulaymán-i-Núrí": {
+      "aliases": [
+        "Sulaymán-i-Núrí"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Siyyid ‘Alíy-i-Zunúzí": {
+      "aliases": [
+        "‘Alíy-i-Zunúzí"
+      ],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mírzá Janiy-i-Káshání": {
+      "aliases": [
+        "Janiy-i-Káshání"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Siyyid ‘Alíy-i-Zargar": {
+      "aliases": [
+        "‘Alíy-i-Zargar"
+      ],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mírzá Muhammad-Husayn": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Muhammad-Ja’far": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mullá Husayn-i-Miskar": {
+      "aliases": [
+        "Husayn-i-Miskar"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Siyyid Husayn-i-‘Azíz": {
+      "aliases": [
+        "Husayn-i-‘Azíz"
+      ],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mullá Báqir-i-Bastamí": {
+      "aliases": [
+        "Báqir-i-Bastamí"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mírzá Muhammad-Ja’far": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Rahim-i-Zanjání": {
+      "aliases": [
+        "Rahim-i-Zanjání"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mullá Taqíy-i-Qazvíní": {
+      "aliases": [
+        "Taqíy-i-Qazvíní"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mírzá Shafí-i-Nayrízí": {
+      "aliases": [
+        "Shafí-i-Nayrízí"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Taqí-i-Baraqání": {
+      "aliases": [
+        "Taqí-i-Baraqání"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Prince Asifu’d-Dawlih": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Mírzá Habíb-i-Shírází": {
+      "aliases": [
+        "Habíb-i-Shírází"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Shaykh Salih-i-Karímí": {
+      "aliases": [
+        "Salih-i-Karímí"
+      ],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Siyyid Mahmúd-i-Álúrí": {
+      "aliases": [
+        "Mahmúd-i-Álúrí"
+      ],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mírzá Hasan Khurásání": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Imám Hasan-i-’Askarí": {
+      "aliases": [
+        "Hasan-i-’Askarí"
+      ],
+      "tags": [
+        "Historical figures"
+      ]
+    },
+    "Siyyid Muhammad-Ridá": {
+      "aliases": [],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mullá Mihdíy-i-Khú’í": {
+      "aliases": [
+        "Mihdíy-i-Khú’í"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mírzá Hasan-i-Gawhar": {
+      "aliases": [
+        "Hasan-i-Gawhar"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Mahmud-i-Khú’í": {
+      "aliases": [
+        "Mahmud-i-Khú’í"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mírzá Fath-‘Alí Khán": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Mírzá ‘Abdu’l-Vahháb": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Muhammad-Báqir": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Mírzá Muhammad": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mullá Zaynu’l-Ábidín": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mírzá Muhammad-Hasan": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mírzá Muhammad-Kázim": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Muhammad-Mihdí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mullá Muhammad-Báqir": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mullá Karbilá’í ‘Alí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mírzá Muhammad-Sa’íd": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Ahmad-i-Saffar": {
+      "aliases": [
+        "Ahmad-i-Saffar"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mullá ‘Abdu’l-Khaliq": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mullá ‘Abdu’l-Vahháb": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mullá Mihdíy-i-Kandí": {
+      "aliases": [
+        "Mihdíy-i-Kandí"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mullá Hasan-i-Rashtí": {
+      "aliases": [
+        "Hasan-i-Rashtí"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mullá Ismá’íl-i-Qumí": {
+      "aliases": [
+        "Ismá’íl-i-Qumí",
+        "Haji Mullá Ismá’íl-i-Qumí"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Siyyid Ahmad-i-Yazdí": {
+      "aliases": [
+        "Ahmad-i-Yazdí"
+      ],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mullá ‘Abdu’l-Husayn": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mírzá Ma’ṣúm-i-Tabíb": {
+      "aliases": [
+        "Ma’ṣúm-i-Tabíb"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Siyyid Basir-i-Hindí": {
+      "aliases": [
+        "Basir-i-Hindí",
+        "Siyyid Básir"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Shaykh Sa’íd-i-Hindí": {
+      "aliases": [
+        "Sa’íd-i-Hindí"
+      ],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Mírzá Abú-Talíb Khán": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Prince Tahmásp Mírzá": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Mírzá Zaynu’l-Ábidín": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Prince Khanlan Mírzá": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Áqá Siyyid Abú-Talíb": {
+      "aliases": [
+        "Siyyid Abú-Talíb"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Shaykh Ibnu’l-‘Arabí": {
+      "aliases": [],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Imám Zaynu’l-Ábidín": {
+      "aliases": [
+        "Zaynu’l-Ábidín"
+      ],
+      "tags": [
+        "Historical figures"
+      ]
+    },
+    "Imám Muhammad-Báqir": {
+      "aliases": [],
+      "tags": [
+        "Historical figures"
+      ]
+    },
+    "Imám Ja’far-i-Sádiq": {
+      "aliases": [
+        "Ja’far-i-Sádiq"
+      ],
+      "tags": [
+        "Historical figures"
+      ]
+    },
+    "Mírzá Muhammad-‘Alí": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Siyyid ‘Abdu’l-Báqí": {
+      "aliases": [],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mírzá Buzurg-i-Núrí": {
+      "aliases": [
+        "Buzurg-i-Núrí",
+        "Mírzá Buzurg"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Muhammad-Taqí": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Ahmad-i-Katib": {
+      "aliases": [
+        "Ahmad-i-Katib"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Muhammad-‘Alí": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Siyyid ‘Abdu’l-Hádí": {
+      "aliases": [],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Prince Hamzih Mírzá": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Mullá Ahmad-i-Ibdal": {
+      "aliases": [
+        "Ahmad-i-Ibdal"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mullá Báqir-i-Kandí": {
+      "aliases": [
+        "Báqir-i-Kandí"
+      ],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mullá Muhammad-Rida": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mullá ‘Abdu’l-Javád": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mírzá ‘Alí-Muhammad": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mullá Muhammad-Taqí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mírzá Muhammad-Rida": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mírzá ‘Abdu’l-Jalíl": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mírzá Husayn-i-Qutb": {
+      "aliases": [
+        "Husayn-i-Qutb"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Shaykh ‘Abdu’l-‘Alí": {
+      "aliases": [],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Mírzá Siyyid Muhsin": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá ‘Abdu’l-Majíd": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Taqí Mustawfí": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Áqá Siyyid Muhammad": {
+      "aliases": [
+        "Siyyid Muhammad"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Prince Farhád Mírzá": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Áqá Khán-i-Isma’ílí": {
+      "aliases": [
+        "Khán-i-Isma’ílí"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Hádíy-i-Nahrí": {
+      "aliases": [
+        "Hádíy-i-Nahrí"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Sulaymán-Qulí": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá ‘Abdu’r-Rahím": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mullá Dúst-Muhammad": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mullá Muhammad-Músá": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Imám Muhammad-Taqí": {
+      "aliases": [],
+      "tags": [
+        "Historical figures"
+      ]
+    },
+    "Mírzá Siyyid Hasan": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá ‘Abdu’l-‘Alí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mírzá Hasan-i-Núrí": {
+      "aliases": [
+        "Hasan-i-Núrí"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Masíh-i-Núrí": {
+      "aliases": [
+        "Masíh-i-Núrí"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Mihdiy-Kandí": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mullá Riday-i-Sháh": {
+      "aliases": [
+        "Riday-i-Sháh"
+      ],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mullá Muhammad-Ján": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Imám Musay-i-Kázim": {
+      "aliases": [
+        "Musay-i-Kázim"
+      ],
+      "tags": [
+        "Historical figures"
+      ]
+    },
+    "Prince Fírúz Mírzá": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Mullá Murtadá-Qulí": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Siyyid Abu’l-Qásim": {
+      "aliases": [],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mírzá Músáy-i-Qumí": {
+      "aliases": [
+        "Músáy-i-Qumí"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Janiy-i-Turk": {
+      "aliases": [
+        "Janiy-i-Turk"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá ‘Abdu’l-Báqí": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Ni’matu’lláh": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Prince Ahmad Mírzá": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Siyyid Husayn Khán": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Mírzá Abu’l-Qásim": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Shaykh ‘Alí": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Shaykh ‘Alí Mírzá": {
+      "aliases": [],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Mírzá ‘Alí-Asghar": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Abu’l-Hasan": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Mardán-‘Alí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mullá Abu’l-Hasan": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mullá Husayn-‘Alí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mullá ‘Alí-Asghar": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mírzá ‘Abdu’-Vasí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mírzá Qurbán-‘Alí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mullá Mihdíy-Kú’í": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mírzá Abu’l Qásim": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Shaykh ‘Abdu’lláh": {
+      "aliases": [],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Prince Dolgorouki": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Mírzá Fathu’llah": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Amír Arslán Khán": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Mullá ‘Abdu’lláh": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mírzá ‘Abdu’lláh": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Asadu’lláh": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Imám-Vardí": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mullá ‘Alí-Akbar": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mírzá Fadlu’lláh": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Hasan Khán": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Mírzá Nazar-‘Alí": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Siyyid ‘Alí Khán": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Áqá Siyyid Qásim": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá ‘Alí Katib": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Áqá Dín-Muhammad": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Fathu’llah": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mírzá Sa’id Khán": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Mírzá Lutf-‘Alí": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Abú-Rahim": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mullá Adi-Guzal": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mírzá ‘Alí-Rida": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Abú-Talíb": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá ‘Alí-Bábá": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mírzá Kázim Big": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Imám Músá Kázim": {
+      "aliases": [],
+      "tags": [
+        "Historical figures"
+      ]
+    },
+    "Áqá Siyyid ‘Alí": {
+      "aliases": [
+        "Siyyid ‘Alí"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Músá Khán": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Áqá Shaykh Hádí": {
+      "aliases": [
+        "Shaykh Hádí"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá ‘Alí Kiní": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Imám ‘Alí-Naqí": {
+      "aliases": [],
+      "tags": [
+        "Historical figures"
+      ]
+    },
+    "Siyyid Ibráhím": {
+      "aliases": [],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mullá Muhammad": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mírzá Muhammad": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Siyyid Ismá’íl": {
+      "aliases": [],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mullá Iskandar": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Siyyid Murtadá": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mírzá Sulaymán": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Áqá-Bábá": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Shaykh Ismá’íl": {
+      "aliases": [],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Shaykh Najashí": {
+      "aliases": [],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Mírzá Áqá Ján": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Naw-rúz": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Shaykh Sultan": {
+      "aliases": [],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Mírzá Ibráhím": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Ismá’íl": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Siyyid Razzaq": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Shaykh Muhsin": {
+      "aliases": [],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Siyyid Ja’far": {
+      "aliases": [],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Siyyid Ashraf": {
+      "aliases": [],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mullá Ibráhím": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mírzá Ismá’íl": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Askarí": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Shaykh Hasan": {
+      "aliases": [],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Siyyid Hasan": {
+      "aliases": [],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Shaykh Salih": {
+      "aliases": [],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Mullá Mahmud": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Siyyid Ahmad": {
+      "aliases": [],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mullá Ya’qub": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Siyyid Mihdí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mullá Ja’far": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mullá Haydar": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Shaykh Yúsúf": {
+      "aliases": [],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Mírzá Husayn": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Mu’ina": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Ma’ṣúm": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Shaykh Sa’íd": {
+      "aliases": [],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Mírzá Ja’far": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Siyyid Báqir": {
+      "aliases": [],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mírzá Muslim": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Shaykh Abbás": {
+      "aliases": [],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Mírzá Ahmad": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Abbás": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Shaykh ‘Alí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mírzá Muhit": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Imám Ja’far": {
+      "aliases": [],
+      "tags": [
+        "Historical figures"
+      ]
+    },
+    "Shaykh Abid": {
+      "aliases": [],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Mírzá Salih": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Abbás": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mullá Javád": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mírzá Hasan": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Sadrá": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mullá Mihdí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mullá Salih": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mullá Ahmad": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Siyyid Rida": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mullá Rahim": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mírzá Nawrá": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Hasan": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Siyyid Abid": {
+      "aliases": [],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Shaykh Azim": {
+      "aliases": [],
+      "tags": [
+        "Shaykhs"
+      ]
+    },
+    "Mírzá Báqir": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Shafi": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mírzá Majíd": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Na’ím": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Siyyid Taqí": {
+      "aliases": [],
+      "tags": [
+        "Siyyids"
+      ]
+    },
+    "Mullá Sa’íd": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mírzá Nasir": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Rafi’": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Karím": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Imám Mihdí": {
+      "aliases": [],
+      "tags": [
+        "Historical figures"
+      ]
+    },
+    "Mírzá Hádí": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Taqí": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mírzá Khán": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Mírzá Taqí": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá Músá": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mullá Rida": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Mírzá ‘Alí": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Amír Nizám": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Imám Sadiq": {
+      "aliases": [],
+      "tags": [
+        "Historical figures"
+      ]
+    },
+    "Mírzá Bábá": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Rida": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Áqá Husayn": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Imám Ridá": {
+      "aliases": [],
+      "tags": [
+        "Historical figures"
+      ]
+    },
+    "Mullá Isa": {
+      "aliases": [],
+      "tags": [
+        "Clergy"
+      ]
+    },
+    "Imám Músá": {
+      "aliases": [],
+      "tags": [
+        "Historical figures"
+      ]
+    },
+    "Mírzá Áqá": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Áqá Mihdí": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Áqá Khán": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Áqá Hádí": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Áqá Azíz": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Áqá Ján": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Haji Muhammad-Taqíy-i-Kirmání": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Muhammad-Husayn-i-Maraghiyí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Ja’far-Qulí Khán": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Zaynu’l-Ábidín Khán": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "‘Abdu’lláh Khán": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Hajíbu’d-Dawlih": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "I’timádu’d-Dawlih": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Shujá’u’l-Mulk": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Nizámu’d-Dawlih": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Sulaymán Khán-i-Afshar": {
+      "aliases": [
+        "Sulaymán Khán-i-Afshar-i-Khamsíh"
+      ],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Haji Mustafa Khán-i-Sur-Tij": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Abbás-Qulí Khán-i-Laríjání": {
+      "aliases": [
+        "Abbás-Qulí Khán",
+        "Abbás-Qulí"
+      ],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Núru’lláh Khán-i-Afghán": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Habíbu’lláh Khán-i-Afghán": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Dhu’l-Faqar Khán-i-Karavulí": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "‘Alí-Asghar Khán-i-Du-Dungi’í": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Khudá-Murád Khán-i-Kurd": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Khalíl Khán-i-Savad-Kúhí": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Ja’far-Qulí Khán-i-Surkh-Karri’í": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Zakariyyay-i-Qádí-Kalá’í": {
+      "aliases": [],
+      "tags": [
+        "State officials"
+      ]
+    },
+    "Mírzá Muhammad-Báqir (Tabarsí 4)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Mírzá Muhammad-Báqir (Tabarsí 7)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Qambar-‘Alí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Hasan": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Qulí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Muhammad-Hasan": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mullá Muhammad-Husayn (Tabarsí 20)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Mullá Muhammad (Tabarsí 21)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Mullá ‘Alí (Tabarsí 24)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Mullá Zaynu’l-Ábidín (Tabarsí 25)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Mullá Muhammad (Tabarsí 26)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Mullá Báqir (Tabarsí 27)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Mullá Muhammad-Husayn (Tabarsí 34)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Mullá Muhammad (Tabarsí 36)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Haji Hasan": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Karbilá’í ‘Alí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Muhammad-Ibráhím (Tabarsí 41)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Muhammad-Sa’im": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Muhammad-Hádí (Tabarsí 43)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Abú-Muhammad": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Siyyid Ahmad (Tabarsí 46)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Mír Abu’l-Qásim": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mír Mihdí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mír Ibráhím": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Safar-‘Alí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Muhammad-‘Alí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Abu’l-Qásim (Tabarsí 52)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Karbilá’í Ibráhím": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "‘Alí-Ahmad": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Abbás-‘Alí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Karbilá’í Ismá’íl": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "‘Alí Khán": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Muhammad-Ibráhím (Tabarsí 62)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "‘Abdu’l-‘Azim": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Karbilá’í Kázim": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Azim": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Karbilá’í Muhammad-Ja’far": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Siyyid Husayn (Tabarsí 69)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Muhammad-Báqir": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Ustád Ibráhím": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Riday-i-‘Arab": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Rasul-i-Bahnimírí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Muhammad-Husayn (Tabarsí 76)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Táhir": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Sháfí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Qásim": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Masíh": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Ita-Bábá": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Yúsúf": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Fadlu’lláh": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Bábá": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Safi-Qulí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Nizám": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Rúhu’lláh": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "‘Alí-Qulí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Ja’far": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Khalíl": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Karbilá’í Qambar-Kalish": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "‘Abdu’l-Haqq": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Itabaki-Chúpán": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Muhammad-Husayn (Tabarsí 100)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Muhammad-Mihdí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mírzá Ahmad (Tabarsí 102)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Mírzá Muhammad (Tabarsí 103)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Ustád Áqá": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Ustád Hasan": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Ustád Muhammad": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Muhammad-Husayn (Tabarsí 108)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Ustád Qurban-‘Alíy-i-Banná": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "‘Alí-Akbar": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "‘Abdu’lláh (Tabarsí 111)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Muhammad-i-Báqir-Naqsh": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Ahmad-i-Payvandí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Hasan-i-Sha’r-Baf-i-Yazdí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Muhammad-Taqí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Muhammad-’Attar": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Husayn (Tabarsí 122)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Abu’l-Qásim (Tabarsí 123)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Mírzá Mihdí (Tabarsí 126)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Muhammad-Ibráhím (Tabarsí 127)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Muhammad-Husayn (Tabarsí 128)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Muhammad-Hasan-i-Chit-Saz": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Muhammad-Husayn-i-’Attar": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Ustád Haji Muhammad-i-Banna": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mahmud-i-Muqari’í": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Mullá Zaynu’l-Ábidín (Tabarsí 135)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Mírzá Muhammad (Tabarsí 136)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Siyyid Ahmad (Tabarsí 138)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Mírzá Muhammad-‘Alí (Tabarsí 139)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Mírzá Muhammad-‘Alí (Tabarsí 141)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Muhammad-Hádí (Tabarsí 142)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Siyyid Ahmad (Tabarsí 143)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Mírzá Mihdí (Tabarsí 145)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Mullá Báqir (Tabarsí 153)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Ismá’íl": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Karbilá’í ‘Abdu’l-‘Alí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "‘Abdu’l-Muhammad": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Haji Abbás": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Siyyid Ahmad (Tabarsí 160)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    },
+    "Ustád Zaynu’l-Ábidín": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Ustád Qásim": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Ustád ‘Alí-Akbar": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Haji Muhammad-i-Karrádí": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Sa’íd-i-Jabbáví": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ]
+    },
+    "Ghulam-Riday-i-Yazdí": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "‘Alí (Nayríz 3)": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ],
+      "local": true
+    },
+    "Khájih Husayn-i-Qannad": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Asghar": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Karbilá’í ‘Abdu’l-Karím": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Husayn (Nayríz 7)": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ],
+      "local": true
+    },
+    "Zaynu’l-Ábidín (Nayríz 8)": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ],
+      "local": true
+    },
+    "‘Abdu’lláh (Nayríz 10)": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ],
+      "local": true
+    },
+    "Muhammad (Nayríz 11)": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ],
+      "local": true
+    },
+    "Karbilá’í Hasan": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Karbilá’í Mírzá Muhammad-i-Zari’": {
+      "aliases": [
+        "Mírzá Muhammad-i-Zari’"
+      ],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Karbilá’í Báqir-i-Kafsh-Duz": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mírzá Ahmad (Nayríz 15)": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ],
+      "local": true
+    },
+    "Mashhadí Haji Muhammad": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Abú-Talíb": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Akbar (Nayríz 19)": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ],
+      "local": true
+    },
+    "Taqíy-i-Yazdí": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Mullá ‘Alí (Nayríz 21)": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ],
+      "local": true
+    },
+    "Karbilá’í Mírzá Husayn": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Husayn Khán": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Karbilá’í Qurbán": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Khájih Kázim": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ]
+    },
+    "Áqá (Nayríz 26)": {
+      "aliases": [],
+      "tags": [
+        "Needs review"
+      ],
+      "local": true
+    },
+    "Husayn-‘Alí (Tabarsí 58)": {
+      "aliases": [],
+      "tags": [
+        "Followers",
+        "Martyrs"
+      ],
+      "local": true
+    }
+  },
+  "terms": {
+    "Bahá’í": {
+      "aliases": [
+        "Bahá’ís"
+      ]
+    },
+    "Bábí": {
+      "aliases": [
+        "Bábís",
+        "Bábism"
+      ]
+    },
+    "Shí’ah": {
+      "aliases": [
+        "Shí’ahs",
+        "Shí’ite"
+      ]
+    },
+    "Islám": {
+      "aliases": [
+        "Islámic"
+      ]
+    },
+    "‘Ulamá": {
+      "aliases": [
+        "‘Ulamás"
+      ]
+    },
+    "Mullá": {
+      "aliases": [
+        "Mullás"
+      ]
+    },
+    "Imám": {
+      "aliases": [
+        "Imáms"
+      ]
+    },
+    "Túman": {
+      "aliases": [
+        "Túmans"
+      ]
+    },
+    "Qur’án": {
+      "aliases": [
+        "Koran"
+      ]
+    },
+    "Manifestation of God": {
+      "aliases": [
+        "Manifestation",
+        "Manifestations"
+      ]
+    },
+    "Revelation": {
+      "aliases": [
+        "Revelations"
+      ]
+    },
+    "Letters of the Living": {
+      "aliases": [
+        "Letter of the Living"
+      ]
+    },
+    "Sháh": {
+      "aliases": [
+        "Sháhs"
+      ]
+    },
+    "Shaykh": {
+      "aliases": [
+        "Shaykhs"
+      ]
+    },
+    "Shaykhí": {
+      "aliases": [
+        "Shaykhís",
+        "Shaykhism"
+      ]
+    },
+    "mujtahid": {
+      "aliases": [
+        "mujtahids"
+      ]
+    },
+    "Khán": {
+      "aliases": [
+        "Kháns"
+      ]
+    },
+    "Súrih": {
+      "aliases": [
+        "Súrihs"
+      ]
+    },
+    "A.H.": {
+      "aliases": []
+    },
+    "Naw-Rúz": {
+      "aliases": []
+    },
+    "Bahrayn": {
+      "aliases": []
+    },
+    "Hegira": {
+      "aliases": []
+    },
+    "Providence": {
+      "aliases": []
+    },
+    "fanaticism": {
+      "aliases": []
+    },
+    "perversity": {
+      "aliases": []
+    },
+    "detachment": {
+      "aliases": []
+    },
+    "sublimity": {
+      "aliases": []
+    },
+    "advent": {
+      "aliases": []
+    },
+    "martyrdom": {
+      "aliases": []
+    },
+    "Persia": {
+      "aliases": []
+    },
+    "Najaf": {
+      "aliases": []
+    },
+    "Mecca": {
+      "aliases": []
+    },
+    "Medina": {
+      "aliases": []
+    },
+    "‘Abá": {
+      "aliases": []
+    },
+    "Adhan": {
+      "aliases": []
+    },
+    "Akbar": {
+      "aliases": []
+    },
+    "Amír": {
+      "aliases": []
+    },
+    "Áqá": {
+      "aliases": []
+    },
+    "‘Azam": {
+      "aliases": []
+    },
+    "Bahá": {
+      "aliases": []
+    },
+    "Baqíyyatu’lláh": {
+      "aliases": []
+    },
+    "Bayán": {
+      "aliases": []
+    },
+    "Caravanserai": {
+      "aliases": []
+    },
+    "Dárúghih": {
+      "aliases": []
+    },
+    "Dawlih": {
+      "aliases": []
+    },
+    "Farmán": {
+      "aliases": []
+    },
+    "Farrásh": {
+      "aliases": []
+    },
+    "Farrásh-Báshí": {
+      "aliases": []
+    },
+    "Farsakh": {
+      "aliases": []
+    },
+    "Haji": {
+      "aliases": []
+    },
+    "Howdah": {
+      "aliases": []
+    },
+    "Íl": {
+      "aliases": []
+    },
+    "Imám-Jum’ih": {
+      "aliases": []
+    },
+    "Imám-Zádih": {
+      "aliases": []
+    },
+    "Jubbih": {
+      "aliases": []
+    },
+    "Ka’bih": {
+      "aliases": []
+    },
+    "Kad-Khudá": {
+      "aliases": [
+        "kad-khudás"
+      ]
+    },
+    "Kalantar": {
+      "aliases": []
+    },
+    "Kalím": {
+      "aliases": []
+    },
+    "Karbilá’í": {
+      "aliases": []
+    },
+    "Kuláh": {
+      "aliases": []
+    },
+    "Madrisih": {
+      "aliases": []
+    },
+    "Man-Yuzhiruh’llah": {
+      "aliases": []
+    },
+    "Mashhadí": {
+      "aliases": []
+    },
+    "Masjid": {
+      "aliases": []
+    },
+    "Maydán": {
+      "aliases": []
+    },
+    "Mihdí": {
+      "aliases": []
+    },
+    "Mihrab": {
+      "aliases": []
+    },
+    "Mi’ráj": {
+      "aliases": []
+    },
+    "Mírzá": {
+      "aliases": []
+    },
+    "Mu’adhdhin": {
+      "aliases": []
+    },
+    "Mustagháth": {
+      "aliases": []
+    },
+    "Nuqtih": {
+      "aliases": []
+    },
+    "Pahlaván": {
+      "aliases": []
+    },
+    "Qádí": {
+      "aliases": []
+    },
+    "Qá’im": {
+      "aliases": []
+    },
+    "Qalyán": {
+      "aliases": []
+    },
+    "Qiblih": {
+      "aliases": []
+    },
+    "Qurbán": {
+      "aliases": []
+    },
+    "Sáhibu’z-Zamán": {
+      "aliases": []
+    },
+    "Shahid": {
+      "aliases": []
+    },
+    "Shaykhu’l-Islám": {
+      "aliases": []
+    },
+    "Siyyid": {
+      "aliases": []
+    },
+    "Valí-‘Ahd": {
+      "aliases": []
+    },
+    "Zádih": {
+      "aliases": []
+    },
+    "Shíráz": {
+      "aliases": []
+    },
+    "Karbilá": {
+      "aliases": []
+    },
+    "Zanján": {
+      "aliases": []
+    },
+    "Mázindarán": {
+      "aliases": []
+    },
+    "Tabríz": {
+      "aliases": []
+    },
+    "Khurásán": {
+      "aliases": []
+    },
+    "Qazvín": {
+      "aliases": []
+    },
+    "Vazír": {
+      "aliases": []
+    },
+    "Nayríz": {
+      "aliases": []
+    },
+    "Máh-Kú": {
+      "aliases": []
+    },
+    "Barfurúsh": {
+      "aliases": []
+    },
+    "Ádhirbayján": {
+      "aliases": []
+    },
+    "Baghdád": {
+      "aliases": []
+    },
+    "Núr": {
+      "aliases": []
+    },
+    "Chihríq": {
+      "aliases": []
+    },
+    "Káshán": {
+      "aliases": []
+    },
+    "Taríkh-i-Jadíd": {
+      "aliases": []
+    },
+    "‘Iráq": {
+      "aliases": []
+    },
+    "Fárs": {
+      "aliases": []
+    },
+    "Mír": {
+      "aliases": []
+    },
+    "Amír-Tumán": {
+      "aliases": []
+    },
+    "Kirmán": {
+      "aliases": []
+    },
+    "Sarí": {
+      "aliases": []
+    },
+    "Kirmansháh": {
+      "aliases": []
+    },
+    "Búshihr": {
+      "aliases": []
+    },
+    "Ustád": {
+      "aliases": []
+    },
+    "Hamadán": {
+      "aliases": []
+    },
+    "Tihrán": {
+      "aliases": []
+    },
+    "Shimírán": {
+      "aliases": []
+    },
+    "Dalá’il-i-Sab‘ih": {
+      "aliases": []
+    },
+    "‘Akká": {
+      "aliases": []
+    },
+    "Sha’bán": {
+      "aliases": []
+    },
+    "Valí": {
+      "aliases": []
+    },
+    "Síyáh-Chál": {
+      "aliases": []
+    },
+    "Kashfu’l-Ghitá": {
+      "aliases": []
+    },
+    "Qájár": {
+      "aliases": []
+    },
+    "Sardár": {
+      "aliases": []
+    },
+    "Ramadán": {
+      "aliases": []
+    },
+    "Rabí’u’l-Avval": {
+      "aliases": []
+    },
+    "Rabí’u’th-Thání": {
+      "aliases": []
+    },
+    "Khúy": {
+      "aliases": []
+    },
+    "Urúmíyyih": {
+      "aliases": []
+    },
+    "Kazímayn": {
+      "aliases": []
+    },
+    "Tákúr": {
+      "aliases": []
+    },
+    "Khamsíh": {
+      "aliases": []
+    },
+    "Kitáb-i-Íqán": {
+      "aliases": []
+    },
+    "Isfáhán": {
+      "aliases": []
+    },
+    "Badasht": {
+      "aliases": []
+    },
+    "Bushrúyih": {
+      "aliases": []
+    },
+    "Sunní": {
+      "aliases": []
+    },
+    "Sunnís": {
+      "aliases": []
+    },
+    "Sultán": {
+      "aliases": []
+    },
+    "Kitáb-i-Aqdas": {
+      "aliases": []
+    },
+    "Qayyúmu’l-Asmá’": {
+      "aliases": []
+    },
+    "Ridván": {
+      "aliases": []
+    },
+    "apostasy": {
+      "aliases": []
+    },
+    "ecclesiastical": {
+      "aliases": []
+    },
+    "caliphate": {
+      "aliases": []
+    },
+    "dispensation": {
+      "aliases": []
+    },
+    "omnipotence": {
+      "aliases": []
+    },
+    "perverse": {
+      "aliases": []
+    },
+    "regeneration": {
+      "aliases": []
+    },
+    "decadent": {
+      "aliases": []
+    },
+    "persecution": {
+      "aliases": []
+    },
+    "pilgrimage": {
+      "aliases": []
+    },
+    "Ámul": {
+      "aliases": []
+    },
+    "Yá": {
+      "aliases": []
+    },
+    "Jamádiyu’l-Avval": {
+      "aliases": []
+    },
+    "Sabzih-Maydán": {
+      "aliases": []
+    },
+    "Alláh-u-Akbar": {
+      "aliases": []
+    },
+    "Níyálá": {
+      "aliases": []
+    },
+    "Chinár-Sukhtih": {
+      "aliases": []
+    },
+    "Íldírím": {
+      "aliases": []
+    },
+    "Muftí": {
+      "aliases": []
+    },
+    "Qádí-Kalá": {
+      "aliases": []
+    },
+    "Páshá": {
+      "aliases": []
+    },
+    "Khájih": {
+      "aliases": []
+    },
+    "Árafih": {
+      "aliases": []
+    },
+    "Dhi’l-Qádih": {
+      "aliases": []
+    },
+    "Bábíyyih": {
+      "aliases": []
+    },
+    "Milán": {
+      "aliases": []
+    },
+    "Sháh-Rud": {
+      "aliases": []
+    },
+    "Jamádiyu’th-Thání": {
+      "aliases": []
+    },
+    "Masjid-i-Ílkhání": {
+      "aliases": []
+    },
+    "Fírúz-Kúh": {
+      "aliases": []
+    },
+    "Fín": {
+      "aliases": []
+    },
+    "Níyávarán": {
+      "aliases": []
+    },
+    "hadíth": {
+      "aliases": [
+        "hadíths"
+      ]
+    },
+    "Imámate": {
+      "aliases": []
+    },
+    "Khalífih": {
+      "aliases": []
+    },
+    "Kúfih": {
+      "aliases": []
+    },
+    "Jabúlqá": {
+      "aliases": []
+    },
+    "Súfí": {
+      "aliases": [
+        "Súfís"
+      ]
+    },
+    "Gílán": {
+      "aliases": []
+    },
+    "Ahsánu’l-Qisás": {
+      "aliases": []
+    },
+    "Jabál-i-Shadíd": {
+      "aliases": []
+    },
+    "Bálá-Sarí": {
+      "aliases": []
+    },
+    "Masjid-i-Vakíl": {
+      "aliases": []
+    },
+    "Ardistán": {
+      "aliases": []
+    },
+    "Marághih": {
+      "aliases": []
+    },
+    "Savád-Kúh": {
+      "aliases": []
+    },
+    "Shír-Gáh": {
+      "aliases": []
+    },
+    "Íraván": {
+      "aliases": []
+    },
+    "Jabúlsá": {
+      "aliases": []
+    },
+    "Khasá’il-i-Sab‘ih": {
+      "aliases": []
+    },
+    "Ardikán": {
+      "aliases": []
+    },
+    "Imárat-i-Khurshíd": {
+      "aliases": []
+    },
+    "Kinár-Gird": {
+      "aliases": []
+    },
+    "Jabál-i-Basít": {
+      "aliases": []
+    }
+  }
+}
