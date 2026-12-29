@@ -31,7 +31,7 @@ export default memo(function Passage({
         </button>
       </div>
       <p className={first ? "initial" : ""}>
-        {annotate(text,id).map(({ text: label, detail }, i) => {
+        {annotate(text, id).map(({ text: label, detail }, i) => {
           const display =
             first && i === 0
               ? label.replace(

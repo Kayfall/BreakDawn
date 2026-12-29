@@ -2,7 +2,7 @@ import "@fontsource-variable/inter";
 import "@fontsource-variable/source-serif-4";
 import "./style.css";
 export const metadata = {
-  title: "The Dawn-Breakers • Study Reader",
+  title: "Break Dawn • The Dawn-Breakers",
   description:
     "Read and study Nabíl’s narrative of the early days of the Bahá’í Revelation.",
 };

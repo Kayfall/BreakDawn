@@ -16,8 +16,10 @@ import {
   List,
 } from "lucide-react";
 import { type Detail, directory } from "./catalog";
+import Resize from "./resize";
+import { searchBook, excerpt } from "./search";
 import Passage from "./passage";
-import { book, roman, fold, entry } from "./study";
+import { book, roman, entry } from "./study";
 
 type Panel =
   "Search" | "Bookmarks" | "Reading settings" | "Contents" | Detail | null;
@@ -144,18 +146,7 @@ export default function Reader() {
       ))}
     </nav>
   );
-  const results = useMemo(() => {
-    if (!query.trim()) return [];
-    const hits: string[] = [];
-    const needle = fold(query.trim());
-    for (const [c, b] of book.entries())
-      for (const [i, p] of b.paragraphs.entries())
-        if (fold(p).includes(needle)) {
-          hits.push(c + "-" + (i + 1));
-          if (hits.length === 100) return hits;
-        }
-    return hits;
-  }, [query]);
+  const results = useMemo(() => searchBook(book, query), [query]);
   return (
     <div data-theme={theme} className={hidden ? "collapsed" : ""}>
       <header className="flex items-center justify-between">
@@ -168,7 +159,7 @@ export default function Reader() {
             <Menu />
           </button>
           <Logo />
-          <strong>The Dawn-Breakers</strong>
+          <strong>Break Dawn</strong>
         </div>
         <div className="tools flex items-center">
           <button
@@ -317,37 +308,42 @@ export default function Reader() {
       </main>
       {analysis && (
         <section
-          className="commentary drawer"
+          className="commentary"
           aria-label="Breakdown"
           aria-live="polite"
         >
-          <div className="flex items-center justify-between">
-            <h2>Breakdown</h2>
-            <button
-              aria-label="Close breakdown"
-              onClick={() => {
-                setAnalysis("");
-                requestAnimationFrame(() =>
-                  document.getElementById(analysis)?.scrollIntoView(),
-                );
-              }}
-            >
-              <X />
-            </button>
+          <Resize key={String(hidden)} name="Breakdown" />
+          <div className="drawer">
+            <div className="flex items-center justify-between">
+              <h2>Breakdown</h2>
+              <button
+                aria-label="Close breakdown"
+                onClick={() => {
+                  setAnalysis("");
+                  requestAnimationFrame(() =>
+                    document.getElementById(analysis)?.scrollIntoView(),
+                  );
+                }}
+              >
+                <X />
+              </button>
+            </div>
+            <h3>Paragraph {analysis.split("-")[1]}</h3>
+            <blockquote>{current.title}</blockquote>
+            <div className="entry">{entry("Breakdown", analysis)}</div>
           </div>
-          <h3>Paragraph {analysis.split("-")[1]}</h3>
-          <blockquote>{current.title}</blockquote>
-          <div className="entry">{entry("Breakdown", analysis)}</div>
         </section>
       )}
       <dialog
         ref={dialog}
+        className={panel === "Search" ? "search-panel" : undefined}
         onCancel={() => show(null)}
         onClick={(e) => {
           if (e.target === dialog.current) show(null);
         }}
         aria-labelledby="panelTitle"
       >
+        {panel === "Search" && <Resize name="Search" />}
         {panel && (
           <div className="drawer">
             <div className="flex justify-between items-center">
@@ -428,21 +424,28 @@ export default function Reader() {
                 {panel === "Bookmarks" &&
                   !marks.length &&
                   "Use the bookmark beside a paragraph to save your place."}
-                {(panel === "Bookmarks" ? marks : results).map((id) => {
+                {(panel === "Bookmarks"
+                  ? marks.map((id) => ({ id, at: 0, length: 0, score: 0 }))
+                  : results
+                ).map(({ id, at, length, score }) => {
                   const [c, n] = id.split("-").map(Number),
                     p = book[c].paragraphs[n - 1];
-                  const start =
-                    panel === "Search"
-                      ? Math.max(0, fold(p).indexOf(fold(query.trim())) - 45)
-                      : 0;
+                  const { from, to } = length
+                    ? excerpt(p, at, length)
+                    : { from: 0, to: 0 };
+                  const start = Math.max(0, from - 45),
+                    end = Math.max(start + 145, to + 45);
                   return (
                     <button key={id} className="hit" onClick={() => go(id)}>
                       <b>
                         {book[c].title} · ¶ {n}
+                        {score === 2 ? " · Close match" : ""}
                       </b>
                       {start > 0 && "…"}
-                      {p.slice(start, start + 145)}
-                      {p.length > start + 145 && "…"}
+                      {p.slice(start, from)}
+                      {length > 0 && <mark>{p.slice(from, to)}</mark>}
+                      {p.slice(to, end)}
+                      {p.length > end && "…"}
                     </button>
                   );
                 })}

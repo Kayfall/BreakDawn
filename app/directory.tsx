@@ -8,6 +8,7 @@ import {
   UserRound,
   BookOpen,
 } from "lucide-react";
+import { rankLabels } from "./search";
 import { directory, fold, writing, type Item } from "./catalog";
 const categories = Array.from(new Set(directory.flatMap((item) => item.tags)));
 const sorted = directory
@@ -25,14 +26,17 @@ export default function Directory({ people }: { people: boolean }) {
     } catch {}
   }, []);
   const title = people ? "People" : "Terms";
-  const items = sorted.filter(
-    (item) =>
-      item.mode === (people ? "Profile" : "Definition") &&
-      (!tag || item.tags.includes(tag)) &&
-      [item.key, ...item.aliases].some((value) =>
-        fold(value).includes(fold(query.trim())),
-      ),
-  );
+  const rank = rankLabels(query);
+  const items = sorted
+    .filter(
+      (item) =>
+        item.mode === (people ? "Profile" : "Definition") &&
+        (!tag || item.tags.includes(tag)),
+    )
+    .map((item) => ({ item, score: rank([item.key, ...item.aliases]) }))
+    .filter((hit) => Number.isFinite(hit.score))
+    .sort((a, b) => a.score - b.score)
+    .map((hit) => hit.item);
   return (
     <div data-theme={theme} className="directory">
       <header className="flex justify-between items-center">
