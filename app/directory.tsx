@@ -1,4 +1,5 @@
 "use client";
+import LocationMap from "./location-map";
 import TermEntry from "./term-entry";
 import { groups, groupFor } from "./prominence";
 import { useExit } from "./use-exit";
@@ -234,6 +235,9 @@ export default function Directory({ mode, counts }: DirectoryProps) {
                 <div className="entry">
                   {writing(selected.mode, selected.key)}
                 </div>
+              )}
+              {selected.mode === "Location" && (
+                <LocationMap key={selected.key} name={selected.key} />
               )}
             </>
           )}

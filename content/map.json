@@ -1,0 +1,821 @@
+{
+  "Bahrayn": {
+    "label": "Bahrain islands",
+    "lat": 26.05,
+    "lon": 50.55,
+    "kind": "region"
+  },
+  "Persia": {
+    "label": "Iran",
+    "lat": 32.5,
+    "lon": 53.5,
+    "kind": "region"
+  },
+  "Najaf": {
+    "label": "Najaf",
+    "lat": 32.026,
+    "lon": 44.346
+  },
+  "Mecca": {
+    "label": "Mecca, Saudi Arabia",
+    "lat": 21.423,
+    "lon": 39.826
+  },
+  "Medina": {
+    "label": "Medina, Saudi Arabia",
+    "lat": 24.47,
+    "lon": 39.61
+  },
+  "Ka’bih": {
+    "label": "Kaaba, Mecca",
+    "lat": 21.4225,
+    "lon": 39.8262
+  },
+  "Shíráz": {
+    "label": "Shiraz",
+    "lat": 29.61,
+    "lon": 52.53,
+    "pixel": [
+      4243,
+      6083
+    ]
+  },
+  "Karbilá": {
+    "label": "Karbala",
+    "lat": 32.616,
+    "lon": 44.025
+  },
+  "Zanján": {
+    "label": "Zanjan",
+    "lat": 36.676,
+    "lon": 48.496,
+    "pixel": [
+      2281,
+      1999
+    ]
+  },
+  "Mázindarán": {
+    "label": "Mazandaran",
+    "lat": 36.4,
+    "lon": 52.6,
+    "kind": "region"
+  },
+  "Tabríz": {
+    "label": "Tabriz",
+    "lat": 38.08,
+    "lon": 46.292,
+    "pixel": [
+      1205,
+      1139
+    ]
+  },
+  "Khurásán": {
+    "label": "Khorasan in northeastern Iran",
+    "lat": 36,
+    "lon": 58.8,
+    "kind": "region"
+  },
+  "Qazvín": {
+    "label": "Qazvin",
+    "lat": 36.269,
+    "lon": 50.004
+  },
+  "Nayríz": {
+    "label": "Neyriz",
+    "lat": 29.199,
+    "lon": 54.328,
+    "pixel": [
+      5078,
+      6304
+    ]
+  },
+  "Máh-Kú": {
+    "label": "Maku",
+    "lat": 39.29,
+    "lon": 44.46
+  },
+  "Barfurúsh": {
+    "label": "Babol",
+    "lat": 36.551,
+    "lon": 52.679
+  },
+  "Ádhirbayján": {
+    "label": "Iranian Azerbaijan",
+    "lat": 37.9,
+    "lon": 46.2,
+    "kind": "region"
+  },
+  "Baghdád": {
+    "label": "Baghdad",
+    "lat": 33.32,
+    "lon": 44.37,
+    "pixel": [
+      283,
+      3980
+    ]
+  },
+  "Núr": {
+    "label": "Nur district, Mazandaran",
+    "lat": 36.38,
+    "lon": 51.9,
+    "kind": "region"
+  },
+  "Chihríq": {
+    "label": "Chahriq, southwest of Salmas",
+    "lat": 38.09,
+    "lon": 44.59,
+    "kind": "area"
+  },
+  "Káshán": {
+    "label": "Kashan",
+    "lat": 33.982,
+    "lon": 51.428,
+    "pixel": [
+      3678,
+      3591
+    ]
+  },
+  "‘Iráq": {
+    "label": "Iraq",
+    "lat": 33.3,
+    "lon": 44.4,
+    "kind": "region",
+    "world": true
+  },
+  "Fárs": {
+    "label": "Fars",
+    "lat": 29.5,
+    "lon": 53,
+    "kind": "region"
+  },
+  "Kirmán": {
+    "label": "Kerman",
+    "lat": 30.283,
+    "lon": 57.079,
+    "pixel": [
+      6412,
+      5698
+    ]
+  },
+  "Sarí": {
+    "label": "Sari",
+    "lat": 36.563,
+    "lon": 53.06
+  },
+  "Kirmansháh": {
+    "label": "Kermanshah",
+    "lat": 34.314,
+    "lon": 47.065
+  },
+  "Búshihr": {
+    "label": "Bushehr",
+    "lat": 28.969,
+    "lon": 50.837,
+    "pixel": [
+      3395,
+      6452
+    ]
+  },
+  "Hamadán": {
+    "label": "Hamadan",
+    "lat": 34.799,
+    "lon": 48.515
+  },
+  "Tihrán": {
+    "label": "Tehran",
+    "lat": 35.694,
+    "lon": 51.422,
+    "pixel": [
+      3667,
+      2591
+    ]
+  },
+  "Shimírán": {
+    "label": "Shemiran, northern Tehran",
+    "lat": 35.82,
+    "lon": 51.44,
+    "kind": "area"
+  },
+  "‘Akká": {
+    "label": "Acre",
+    "lat": 32.928,
+    "lon": 35.076
+  },
+  "Síyáh-Chál": {
+    "label": "Historic centre of Tehran",
+    "lat": 35.68,
+    "lon": 51.42,
+    "kind": "area"
+  },
+  "Khúy": {
+    "label": "Khoy",
+    "lat": 38.55,
+    "lon": 44.952
+  },
+  "Urúmíyyih": {
+    "label": "Urmia",
+    "lat": 37.553,
+    "lon": 45.076,
+    "pixel": [
+      627,
+      1473
+    ]
+  },
+  "Kazímayn": {
+    "label": "Kadhimiya, Baghdad",
+    "lat": 33.38,
+    "lon": 44.34
+  },
+  "Tákúr": {
+    "label": "Takur, Nur district",
+    "lat": 36.2,
+    "lon": 51.8,
+    "kind": "area"
+  },
+  "Khamsíh": {
+    "label": "Historical district around Zanjan",
+    "lat": 36.67,
+    "lon": 48.5,
+    "kind": "region"
+  },
+  "Isfáhán": {
+    "label": "Isfahan",
+    "lat": 32.652,
+    "lon": 51.675,
+    "pixel": [
+      3801,
+      4357
+    ]
+  },
+  "Badasht": {
+    "label": "Badasht, near Shahrud",
+    "lat": 36.4,
+    "lon": 55.03,
+    "kind": "area"
+  },
+  "Bushrúyih": {
+    "label": "Boshruyeh",
+    "lat": 33.868,
+    "lon": 57.429
+  },
+  "Ámul": {
+    "label": "Amol",
+    "lat": 36.47,
+    "lon": 52.351
+  },
+  "Sabzih-Maydán": {
+    "label": "Babol",
+    "lat": 36.551,
+    "lon": 52.679,
+    "kind": "area",
+    "alternate": {
+      "lat": 35.68,
+      "lon": 51.42,
+      "label": "Tehran",
+      "kind": "area"
+    }
+  },
+  "Níyálá": {
+    "label": "Niala, eastern Mazandaran",
+    "lat": 36.5,
+    "lon": 53.9,
+    "kind": "area"
+  },
+  "Chinár-Sukhtih": {
+    "label": "Neyriz",
+    "lat": 29.199,
+    "lon": 54.328,
+    "kind": "area"
+  },
+  "Qádí-Kalá": {
+    "label": "Qaem Shahr area, Mazandaran",
+    "lat": 36.46,
+    "lon": 52.88,
+    "kind": "area"
+  },
+  "Bábíyyih": {
+    "label": "Mashhad",
+    "lat": 36.3,
+    "lon": 59.6,
+    "kind": "area"
+  },
+  "Milán": {
+    "label": "Milan, near Osku",
+    "lat": 37.95,
+    "lon": 46.05,
+    "kind": "area"
+  },
+  "Sháh-Rud": {
+    "label": "Shahrud",
+    "lat": 36.418,
+    "lon": 54.976
+  },
+  "Masjid-i-Ílkhání": {
+    "label": "Shiraz",
+    "lat": 29.61,
+    "lon": 52.54,
+    "kind": "area"
+  },
+  "Fírúz-Kúh": {
+    "label": "Firuzkuh",
+    "lat": 35.757,
+    "lon": 52.771
+  },
+  "Fín": {
+    "label": "Fin, Kashan",
+    "lat": 33.946,
+    "lon": 51.373
+  },
+  "Níyávarán": {
+    "label": "Niavaran, Tehran",
+    "lat": 35.81,
+    "lon": 51.47
+  },
+  "Kúfih": {
+    "label": "Kufa",
+    "lat": 32.051,
+    "lon": 44.44
+  },
+  "Jabúlqá": {
+    "note": "The narrative describes a mystical city without an established geographic position."
+  },
+  "Gílán": {
+    "label": "Gilan",
+    "lat": 37.2,
+    "lon": 49.5,
+    "kind": "region"
+  },
+  "Masjid-i-Vakíl": {
+    "label": "Vakil Mosque, Shiraz",
+    "lat": 29.614,
+    "lon": 52.545
+  },
+  "Ardistán": {
+    "label": "Ardestan",
+    "lat": 33.379,
+    "lon": 52.37
+  },
+  "Marághih": {
+    "label": "Maragheh",
+    "lat": 37.392,
+    "lon": 46.239
+  },
+  "Savád-Kúh": {
+    "label": "Savadkuh district",
+    "lat": 36.1,
+    "lon": 53.04,
+    "kind": "region"
+  },
+  "Shír-Gáh": {
+    "label": "Shirgah",
+    "lat": 36.299,
+    "lon": 52.89
+  },
+  "Íraván": {
+    "label": "Yerevan, Armenia",
+    "lat": 40.178,
+    "lon": 44.513
+  },
+  "Jabúlsá": {
+    "note": "The narrative describes a mystical city without an established geographic position."
+  },
+  "Ardikán": {
+    "label": "Ardakan, Yazd Province",
+    "lat": 32.31,
+    "lon": 54.017
+  },
+  "Imárat-i-Khurshíd": {
+    "label": "Isfahan",
+    "lat": 32.65,
+    "lon": 51.67,
+    "kind": "area"
+  },
+  "Kinár-Gird": {
+    "label": "Kenar Gerd, south of Tehran",
+    "lat": 35.39,
+    "lon": 51.27,
+    "kind": "area"
+  },
+  "Mashhad": {
+    "label": "Mashhad",
+    "lat": 36.298,
+    "lon": 59.606,
+    "pixel": [
+      7633,
+      2251
+    ]
+  },
+  "Kulayn": {
+    "label": "Koleyn, south of Tehran",
+    "lat": 35.32,
+    "lon": 51.55,
+    "kind": "area"
+  },
+  "Zarand": {
+    "label": "Zarand district, near Saveh",
+    "lat": 35.36,
+    "lon": 50.37,
+    "kind": "area"
+  },
+  "Miyamay": {
+    "label": "Meyami",
+    "lat": 36.41,
+    "lon": 55.65
+  },
+  "Yazd": {
+    "label": "Yazd",
+    "lat": 31.897,
+    "lon": 54.368,
+    "pixel": [
+      5096,
+      4790
+    ]
+  },
+  "Qum": {
+    "label": "Qom",
+    "lat": 34.64,
+    "lon": 50.876,
+    "pixel": [
+      3421,
+      3210
+    ]
+  },
+  "Síyáh-Dihán": {
+    "label": "Takestan",
+    "lat": 36.071,
+    "lon": 49.696
+  },
+  "Fasa": {
+    "label": "Fasa",
+    "lat": 28.938,
+    "lon": 53.648
+  },
+  "Runiz": {
+    "label": "Runiz",
+    "lat": 29.192,
+    "lon": 53.769
+  },
+  "Qutrih": {
+    "label": "Qatruyeh, east of Neyriz",
+    "lat": 29.3,
+    "lon": 54.7,
+    "kind": "area"
+  },
+  "Zarkandih": {
+    "label": "Zargandeh, northern Tehran",
+    "lat": 35.78,
+    "lon": 51.43
+  },
+  "Ahsá": {
+    "label": "Al-Ahsa oasis, near Hofuf",
+    "lat": 25.365,
+    "lon": 49.588,
+    "kind": "area"
+  },
+  "Karand": {
+    "label": "Kerend-e Gharb",
+    "lat": 34.284,
+    "lon": 46.242
+  },
+  "Khanliq": {
+    "label": "South of Tehran",
+    "lat": 35.4,
+    "lon": 51.3,
+    "kind": "area"
+  },
+  "Nazareth": {
+    "label": "Nazareth",
+    "lat": 32.701,
+    "lon": 35.297
+  },
+  "Kazirán": {
+    "label": "Kazerun Gate, Shiraz",
+    "lat": 29.61,
+    "lon": 52.52,
+    "kind": "area"
+  },
+  "Quch-Hisar": {
+    "label": "Tehran vicinity",
+    "lat": 35.55,
+    "lon": 51.44,
+    "kind": "area"
+  },
+  "Hijaz": {
+    "label": "Western Arabian Peninsula",
+    "lat": 23.5,
+    "lon": 39.5,
+    "kind": "region"
+  },
+  "Kangavar": {
+    "label": "Kangavar",
+    "lat": 34.504,
+    "lon": 47.965
+  },
+  "Qumrud": {
+    "label": "Qomrud, near Qom",
+    "lat": 34.73,
+    "lon": 51.07,
+    "kind": "area"
+  },
+  "Báyazíd": {
+    "label": "Doğubayazıt, Turkey",
+    "lat": 39.547,
+    "lon": 44.084
+  },
+  "Salmas": {
+    "label": "Salmas",
+    "lat": 38.197,
+    "lon": 44.765
+  },
+  "Nishápúr": {
+    "label": "Neyshabur",
+    "lat": 36.213,
+    "lon": 58.796
+  },
+  "Dámghán": {
+    "label": "Damghan",
+    "lat": 36.168,
+    "lon": 54.343
+  },
+  "Afra": {
+    "label": "Vicinity of Shaykh Tabarsí, near Babol",
+    "lat": 36.4,
+    "lon": 52.83,
+    "kind": "area"
+  },
+  "Kand": {
+    "label": "Kand, near Tehran",
+    "lat": 35.84,
+    "lon": 51.67,
+    "kind": "area"
+  },
+  "Dizva": {
+    "label": "Vicinity of Shaykh Tabarsí, near Babol",
+    "lat": 36.4,
+    "lon": 52.83,
+    "kind": "area"
+  },
+  "Sang-Sar": {
+    "label": "Mahdishahr",
+    "lat": 35.71,
+    "lon": 53.35
+  },
+  "Simnán": {
+    "label": "Semnan",
+    "lat": 35.577,
+    "lon": 53.392
+  },
+  "Sháh-Mirzad": {
+    "label": "Shahmirzad",
+    "lat": 35.77,
+    "lon": 53.33
+  },
+  "Lahard": {
+    "note": "The village mentioned in chapter XX has not been securely identified."
+  },
+  "Rubat-Karím": {
+    "label": "Robat Karim",
+    "lat": 35.485,
+    "lon": 51.083
+  },
+  "Kurdistán": {
+    "label": "Kurdish highlands across Iraq and Iran",
+    "lat": 35.5,
+    "lon": 46.4,
+    "kind": "region"
+  },
+  "Bavanat-i-Fárs": {
+    "label": "Bavanat, Fars",
+    "lat": 30.487,
+    "lon": 53.593,
+    "kind": "region"
+  },
+  "Istahbanat": {
+    "label": "Estahban",
+    "lat": 29.127,
+    "lon": 54.042
+  },
+  "Rastaq": {
+    "label": "Vicinity of Neyriz",
+    "lat": 29.2,
+    "lon": 54.33,
+    "kind": "area"
+  },
+  "Luristán": {
+    "label": "Lorestan",
+    "lat": 33.5,
+    "lon": 48.4,
+    "kind": "region"
+  },
+  "Mooltan": {
+    "label": "Multan, Pakistan",
+    "lat": 30.197,
+    "lon": 71.478
+  },
+  "Afchih": {
+    "label": "Afjeh, northeast of Tehran",
+    "lat": 35.86,
+    "lon": 51.68
+  },
+  "Sahnih": {
+    "label": "Sahneh",
+    "lat": 34.481,
+    "lon": 47.691
+  },
+  "Arabia": {
+    "label": "Arabian Peninsula",
+    "lat": 23.5,
+    "lon": 45,
+    "kind": "region"
+  },
+  "Syria": {
+    "label": "Syria",
+    "lat": 35,
+    "lon": 38.5,
+    "kind": "region"
+  },
+  "India": {
+    "label": "India",
+    "lat": 22,
+    "lon": 79,
+    "kind": "region"
+  },
+  "Egypt": {
+    "label": "Egypt",
+    "lat": 27,
+    "lon": 30,
+    "kind": "region"
+  },
+  "Turkey": {
+    "label": "Turkey",
+    "lat": 39,
+    "lon": 35,
+    "kind": "region"
+  },
+  "Russia": {
+    "label": "Russia",
+    "lat": 60,
+    "lon": 90,
+    "kind": "region"
+  },
+  "England": {
+    "label": "England",
+    "lat": 52.5,
+    "lon": -1.5,
+    "kind": "region"
+  },
+  "France": {
+    "label": "Metropolitan France",
+    "lat": 46.6,
+    "lon": 2.4,
+    "kind": "region"
+  },
+  "Germany": {
+    "label": "Germany",
+    "lat": 51,
+    "lon": 10,
+    "kind": "region"
+  },
+  "Europe": {
+    "label": "Europe",
+    "lat": 51,
+    "lon": 15,
+    "kind": "region"
+  },
+  "Asia": {
+    "label": "Asia",
+    "lat": 45,
+    "lon": 90,
+    "kind": "region"
+  },
+  "Africa": {
+    "label": "Africa",
+    "lat": 5,
+    "lon": 20,
+    "kind": "region"
+  },
+  "America": {
+    "label": "United States",
+    "lat": 39,
+    "lon": -98,
+    "kind": "region"
+  },
+  "London": {
+    "label": "London, England",
+    "lat": 51.507,
+    "lon": -0.128
+  },
+  "Paris": {
+    "label": "Paris, France",
+    "lat": 48.857,
+    "lon": 2.352
+  },
+  "Bombay": {
+    "label": "Mumbai, India",
+    "lat": 19.073,
+    "lon": 72.883
+  },
+  "Constantinople": {
+    "label": "Istanbul, Turkey",
+    "lat": 41.009,
+    "lon": 28.98
+  },
+  "Adrianople": {
+    "label": "Edirne, Turkey",
+    "lat": 41.677,
+    "lon": 26.556
+  },
+  "Palestine": {
+    "label": "Historical Palestine",
+    "lat": 31.85,
+    "lon": 35.2,
+    "kind": "region"
+  },
+  "Haifa": {
+    "label": "Haifa",
+    "lat": 32.813,
+    "lon": 34.999
+  },
+  "Cairo": {
+    "label": "Cairo, Egypt",
+    "lat": 30.045,
+    "lon": 31.236
+  },
+  "Tiflis": {
+    "label": "Tbilisi, Georgia",
+    "lat": 41.691,
+    "lon": 44.834
+  },
+  "Euphrates": {
+    "label": "Middle Euphrates, near the Syria–Iraq border",
+    "lat": 34.45,
+    "lon": 40.93,
+    "kind": "region"
+  },
+  "Austria": {
+    "label": "Austria",
+    "lat": 47.6,
+    "lon": 14.2,
+    "kind": "region"
+  },
+  "Greece": {
+    "label": "Greece",
+    "lat": 39,
+    "lon": 22,
+    "kind": "region"
+  },
+  "Mesopotamia": {
+    "label": "Between the Tigris and Euphrates",
+    "lat": 34.2,
+    "lon": 43.5,
+    "kind": "region"
+  },
+  "Fort of Shaykh Tabarsí": {
+    "label": "Southeast of Babol, Mazandaran",
+    "lat": 36.4,
+    "lon": 52.83,
+    "kind": "area"
+  },
+  "Fort of Khájih": {
+    "label": "Neyriz",
+    "lat": 29.199,
+    "lon": 54.328,
+    "kind": "area"
+  },
+  "Fort of ‘Alí-Mardán Khán": {
+    "label": "Zanjan",
+    "lat": 36.676,
+    "lon": 48.496,
+    "kind": "area"
+  },
+  "Fort of Narin": {
+    "label": "Yazd",
+    "lat": 31.897,
+    "lon": 54.368,
+    "kind": "area"
+  },
+  "Gate of Attár": {
+    "label": "Kashan",
+    "lat": 33.982,
+    "lon": 51.428,
+    "kind": "area"
+  },
+  "Persian Gulf": {
+    "label": "Persian Gulf",
+    "lat": 26.7,
+    "lon": 52,
+    "kind": "region"
+  },
+  "Holy Land": {
+    "label": "Eastern Mediterranean coast",
+    "lat": 32,
+    "lon": 35.2,
+    "kind": "region"
+  },
+  "Ridván at Akká": {
+    "label": "Garden of Ridván, near Acre",
+    "lat": 32.91,
+    "lon": 35.094,
+    "kind": "area"
+  }
+}

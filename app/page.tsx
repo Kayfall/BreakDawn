@@ -1,4 +1,5 @@
 "use client";
+import LocationMap from "./location-map";
 import TermEntry from "./term-entry";
 import {
   useLayoutEffect,
@@ -545,6 +546,13 @@ export default function Reader() {
                   <div className="entry">
                     {entry(panel.mode, panel.key) || "WIP"}
                   </div>
+                )}
+                {panel.mode === "Location" && (
+                  <LocationMap
+                    key={panel.key}
+                    name={panel.key}
+                    chapter={chapter}
+                  />
                 )}
               </>
             )}

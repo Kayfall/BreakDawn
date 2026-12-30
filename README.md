@@ -47,6 +47,14 @@ Edit [content/study.json](content/study.json). Leave the source text in [content
 - Breakdown is available for narrative paragraphs through the epilogue. The pane sits alongside the reader or below it on phones. Adjust the frontMatter set and hasBreakdown in app/study.ts to change exclusions.
 - The text was extracted from the supplied 2024 eBook version 2 PDF using its outline and layout. PDF line wraps, tables, paragraph boundaries, spellings and automatic name classifications need editorial review. The generated Contents replaces the printed contents. Original source notes appear via superscript numbers and are distinct from study material. The chapter banner adapts the supplied green-and-gold sunrise design.
 
+## Location maps
+
+Both location drawers share [LocationMap](app/location-map.tsx). The red circle is a separate responsive overlay. The first view uses a small Next.js rendition of the supplied [Iran map](public/iran.jpg). Clicking the map requests a higher-resolution view centred on the same position. The original JPEG is unchanged. Confirm rights and attribution for the supplied map before public distribution.
+
+Each [map record](content/map.json) uses the exact location key from the catalogue. Store latitude and longitude in decimal degrees, north and east positive. The [projection](app/map-position.ts) is calibrated to the 10,000 × 8,619 image. Where a city symbol differs slightly from the projected position, `pixel` records the measured x and y from the top left. Recalibrate before replacing the base image. Places outside the extent, and Iraq as a whole, use the equirectangular [world map](public/world.svg) derived from [Natural Earth](https://www.naturalearthdata.com/) via world-atlas 2.0.2. Modern borders are for orientation.
+
+The locations use the supplied map, geographic context from the book, Anís and [GeoNames](https://www.geonames.org/) via cities.json 1.1.67 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Coordinates are rounded for display at this scale. Use `area` for an approximate vicinity, `region` for a representative point, or `note` when the location cannot be plotted responsibly. Historical sites are subject to review. Sabzih-Maydán has separate Babol and Tehran readings. Chapter XXI opens the Tehran reading. Run `npm test` for coverage, map bounds and calibration checks.
+
 ## Reviewing the glossary
 
 [content/glossary.json](content/glossary.json) contains original study drafts for all 125 Terms entries. Each uses the exact catalogue key and includes a contextual definition, two illustrative sentences, equivalents, related vocabulary and reader paragraph IDs. The example sentences are newly written and are not quotations. Equivalents include alternate spellings and translations when a title has no synonym. Review these editorial glosses before treating them as authoritative.
