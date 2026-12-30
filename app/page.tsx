@@ -66,67 +66,14 @@ export default function Reader() {
   const [analysis, setAnalysis] = useState("");
   const [panel, dialogExit] = useExit(requestedPanel);
   const [visibleAnalysis, breakdownExit] = useExit(analysis);
-  useFollowBreakdown(analysis, setAnalysis);
   const drawer = useRef<HTMLDivElement>(null);
-  const anchor = useRef<{ id: string; top: number } | null>(null);
-  const rememberPassage = useCallback((id: string) => {
-    const el = document.getElementById(id);
-    if (!el) return;
-    const rect = el.getBoundingClientRect();
-    if (rect.bottom > 0 && rect.top < window.innerHeight)
-      anchor.current = { id, top: rect.top };
+  const open = useCallback((detail: Detail) => {
+    if (detail.mode === "Breakdown") setAnalysis(detail.key);
+    else show(detail);
   }, []);
-  const open = useCallback(
-    (detail: Detail) => {
-      if (detail.mode === "Breakdown") {
-        rememberPassage(detail.key);
-        setAnalysis(detail.key);
-      } else show(detail);
-    },
-    [rememberPassage],
-  );
-  const closeBreakdown = useCallback(() => {
-    rememberPassage(analysis);
-    setAnalysis("");
-    if (matchMedia("(max-width:760px)").matches)
-      requestAnimationFrame(() =>
-        document.getElementById(analysis)?.scrollIntoView(),
-      );
-  }, [analysis, rememberPassage]);
-  // Keep the selected paragraph steady as earlier lines wrap during the slide.
+  const closeBreakdown = useCallback(() => setAnalysis(""), []);
   useLayoutEffect(() => {
-    const saved = anchor.current;
-    anchor.current = null;
     if (analysis) drawer.current?.scrollTo(0, 0);
-    if (!saved) return;
-    if (matchMedia("(max-width:760px)").matches) {
-      if (analysis)
-        document.getElementById(analysis)?.scrollIntoView({ block: "start" });
-      return;
-    }
-    const passage = document.getElementById(saved.id);
-    const reader = passage?.closest("main");
-    if (!passage || !reader) return;
-    const align = () =>
-      window.scrollBy(0, passage.getBoundingClientRect().top - saved.top);
-    align();
-    const observer = new ResizeObserver(align);
-    observer.observe(reader);
-    // Let a reader who scrolls during the opening animation take over.
-    const release = () => {
-      if (Math.abs(passage.getBoundingClientRect().top - saved.top) >= 1)
-        observer.disconnect();
-    };
-    window.addEventListener("scroll", release);
-    const timer = window.setTimeout(() => {
-      observer.disconnect();
-      window.removeEventListener("scroll", release);
-    }, 300);
-    return () => {
-      observer.disconnect();
-      window.removeEventListener("scroll", release);
-      window.clearTimeout(timer);
-    };
   }, [analysis]);
   useEffect(() => {
     if (!analysis) return;
@@ -151,6 +98,7 @@ export default function Reader() {
   const [target, setTarget] = useState(0);
   const limit = 32;
   const offset = Math.floor(Math.max(0, target - 1) / limit) * limit;
+  const readerRef = useFollowBreakdown(chapter, offset, setAnalysis);
   useEffect(() => {
     const frame = requestAnimationFrame(() => {
       const el = document.getElementById(chapter + "-" + target);
@@ -280,7 +228,11 @@ export default function Reader() {
         </div>
         {contents}
       </aside>
-      <main className={analysis ? "split" : ""} data-active={analysis}>
+      <main
+        ref={readerRef}
+        className={analysis ? "split" : ""}
+        data-active={analysis}
+      >
         <div className="banner">
           <div className="inner">
             <small>

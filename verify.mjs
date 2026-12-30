@@ -280,3 +280,22 @@ for (const [name, x, y] of [
 }
 assert(position(places.London).world);
 console.log("Checked locations, reference markers and map bounds.");
+
+const { breakdownLine } = createRequire(import.meta.url)(
+  "./.next/check/app/reading-line.js",
+);
+// Several short paragraphs fit on the last screen. Walk down and back up.
+function visibleEnding(remaining) {
+  const tops = [180, 360, 475, 590].map((top) => top + remaining);
+  const line = breakdownLine(76, 750, remaining, {
+    top: tops.at(-1),
+    height: 75,
+  });
+  return tops.findLastIndex((top) => top <= line);
+}
+assert.deepEqual(
+  [250, 170, 100, 25, 0, 25, 100, 170, 250].map(visibleEnding),
+  [0, 1, 2, 3, 3, 3, 2, 1, 0],
+);
+assert.equal(breakdownLine(76, 750, 800, { top: 1350, height: 90 }), 326);
+assert.equal(breakdownLine(76, 750, 30, { top: -500, height: 1200 }), 326);

@@ -45,21 +45,7 @@ export default function Resize({ name }: { name: "Breakdown" | "Search" }) {
     const pixels = Math.round(
       Math.max(min, Math.min(max, value ?? (saved || initial))),
     );
-    // Keep the current passage in place as earlier paragraphs reflow.
-    const id =
-      !search && root.querySelector<HTMLElement>("main")?.dataset.active;
-    const passage = id ? document.getElementById(id) : null;
-    const top = passage?.getBoundingClientRect().top;
     root.style.setProperty(key, pixels + "px");
-    if (
-      passage &&
-      top !== undefined &&
-      !stacked &&
-      top < window.innerHeight &&
-      top > -passage.offsetHeight
-    ) {
-      window.scrollBy(0, passage.getBoundingClientRect().top - top);
-    }
     if (value !== undefined)
       try {
         localStorage.setItem(key, String(pixels));
