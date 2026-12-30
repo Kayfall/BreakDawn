@@ -49,6 +49,8 @@ Edit [content/study.json](content/study.json). Leave the source text in [content
 
 ## Reviewing the people index
 
+The People directory groups profiles by the number of distinct narrative paragraphs linking to each person. Repeated names and aliases count once per paragraph. Sections 1–27 include the epilogue and exclude the rosters listed in [app/prominence.ts](app/prominence.ts). Profiles with no matching narrative paragraphs appear under **Additional figures**. Group totals cover the full directory. Search, role and book index filters narrow the results together.
+
 The People page includes an **In the book index** filter. The supplied eight-page *The Dawn-Breakers, Index.pdf* contains 138 personal headings and cross-references mapped to 134 profiles. The PDF is selective. Keep profiles independently attested in the narrative, rosters and notes even if they lack a heading. The optional `indexEntries` array records searchable headings and the page of the uploaded PDF (1–8). Page numbers refer to the index itself. The reader's paragraph IDs refer to the ebook. Individual occurrences still require editorial review.
 
 Examples include the two ‘Abbás-Qulí Kháns in the Nayríz and Tabarsí accounts. They have separate cards. The name Radá’r-Rúh and Mullá Muhammad-Ridá in 22-18 point to the Manshádí profile, separate from the men listed at 20-74 and 20-172. Spelling differences such as ‘Abdu’l-Qasím in the index and Abu’l-Qásim in the narrative warrant editorial review.

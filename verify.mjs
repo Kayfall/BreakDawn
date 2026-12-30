@@ -193,3 +193,18 @@ for (const [id, label, key] of [
     id + " " + label,
   );
 console.log("Verified the eight-page index crosswalk and selected namesakes.");
+
+const { groups, groupFor, narrativeCounts } = createRequire(import.meta.url)(
+  "./.next/check/app/prominence.js",
+);
+const appearances = narrativeCounts(book);
+assert.equal(appearances["Báb"], 382);
+assert.deepEqual(
+  groups.map(
+    (group) =>
+      Object.values(appearances).filter((count) => groupFor(count) === group)
+        .length,
+  ),
+  [49, 49, 121, 195, 326],
+);
+console.log("Checked narrative paragraph groups.");
