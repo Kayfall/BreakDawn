@@ -1,5 +1,5 @@
 {
-  "name": "thedawnbreakersdecompiled",
+  "name": "breakdawn",
   "version": "1.0.0",
   "description": "The Dawn-Breakers study reader",
   "scripts": {
@@ -10,15 +10,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Kayfall/TheDawnbreakersDecompiled.git"
+    "url": "git+https://github.com/Kayfall/BreakDawn.git"
   },
   "keywords": [],
   "author": "",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/Kayfall/TheDawnbreakersDecompiled/issues"
+    "url": "https://github.com/Kayfall/BreakDawn/issues"
   },
-  "homepage": "https://github.com/Kayfall/TheDawnbreakersDecompiled#readme",
+  "homepage": "https://github.com/Kayfall/BreakDawn#readme",
   "dependencies": {
     "@fontsource-variable/inter": "^6.0.1",
     "@fontsource-variable/source-serif-4": "^6.0.2",

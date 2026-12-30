@@ -167,30 +167,61 @@ main {
   margin: auto;
 }
 .banner {
-  background:
-    linear-gradient(
-      90deg,
-      #faf3e4 0%,
-      #faf3e4f7 27%,
-      #faf3e4b8 46%,
-      transparent 71%
-    ),
-    url(/dawn.webp) right center/auto 100% no-repeat,
-    #faf3e4;
+  container-type: inline-size;
+  background: #031c02;
+  color: #fff9e9;
   min-height: clamp(230px, 19vw, 315px);
   display: flex;
-  color: #302719;
-  border-bottom: 1px solid #eadbc4;
-  padding: 35px 0;
+  padding: 24px 0;
+}
+.banner .inner {
+  position: relative;
+}
+.banner .inner::before {
+  content: "";
+  position: absolute;
+  right: -6%;
+  top: 50%;
+  transform: translateY(-43%);
+  width: 48%;
+  aspect-ratio: 2;
+  background: url(/dawn.webp) center / contain no-repeat;
+  mask-image: radial-gradient(ellipse, black 51%, transparent 71%);
+}
+.banner h1 {
+  max-width: 60%;
+  overflow-wrap: anywhere;
+}
+@container (max-width: 670px) {
+  .banner .inner::before {
+    position: static;
+    display: block;
+    width: min(90%, 290px);
+    margin: 0 auto -16px;
+    transform: none;
+  }
+  .banner .inner {
+    text-align: center;
+  }
+  .banner small {
+    justify-content: center;
+  }
+  .banner small i {
+    display: none;
+  }
+  .banner h1 {
+    max-width: 100%;
+  }
 }
 .banner small {
+  position: relative;
   display: flex;
   align-items: center;
   gap: 17px;
   font-size: 12px;
   letter-spacing: 2.6px;
   text-transform: uppercase;
-  color: #936121;
+  color: #efc455;
   font-weight: 650;
   margin-bottom: 16px;
 }
@@ -409,11 +440,6 @@ input,
     grid-column: 2;
     justify-self: start;
   }
-  .banner {
-    background-size:
-      auto,
-      75% 100%;
-  }
   .inner {
     width: 90%;
   }
@@ -462,19 +488,6 @@ input,
   .tools button:last-child {
     padding-left: 10px;
     font-size: 19px;
-  }
-  .banner {
-    min-height: 195px;
-    background-size:
-      auto,
-      auto 100%;
-    background-position:
-      center,
-      78% center;
-    background-image:
-      linear-gradient(90deg, #faf3e4 0%, #faf3e4df 50%, #faf3e438),
-      url(/dawn.webp);
-    padding: 24px 0;
   }
   h1 {
     font-size: 29px;
@@ -577,10 +590,6 @@ main.split {
 @media (min-width: 621px) and (max-width: 1450px) {
   .split h1 {
     font-size: 30px;
-    max-width: 95%;
-  }
-  .split .banner {
-    background-size: auto, cover;
   }
 }
 @media (max-width: 1150px) {
