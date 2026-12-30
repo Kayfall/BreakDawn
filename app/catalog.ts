@@ -17,6 +17,7 @@ export type Item = {
   tags: string[];
   local?: boolean;
   fullName?: string;
+  indexEntries?: { heading: string; page: number }[];
 };
 export const directory: Item[] = [
   ...Object.entries(catalog.people).map(([key, value]) => ({
@@ -87,6 +88,7 @@ export function searchableNames(item: Item) {
     item.key,
     ...(item.fullName ? [item.fullName] : []),
     ...item.aliases,
+    ...(item.indexEntries?.map((entry) => entry.heading) ?? []),
     ...(item.mode === "Profile" ? (searchNames.get(item.key) ?? []) : []),
   ];
 }

@@ -170,3 +170,26 @@ assert.equal(
 console.log(
   "Verified contextual aliases, namesakes and all 18 Letters of the Living.",
 );
+
+const indexed = directory.filter((item) => item.indexEntries?.length);
+const headings = indexed.flatMap((item) => item.indexEntries);
+assert.equal(indexed.length, 134);
+assert.equal(headings.length, 138);
+assert.equal(new Set(headings.map((row) => row.heading)).size, 138);
+assert.equal(new Set(headings.map((row) => row.page)).size, 8);
+for (const [id, label, key] of [
+  ["22-18", "Rada’r-Rúh", "Mullá Muhammad-Riday-i-Manshadí"],
+  ["22-18", "Mullá Muhammad-Rida", "Mullá Muhammad-Riday-i-Manshadí"],
+  ["20-74", "Mullá Muhammad-Rida", "Mullá Muhammad-Rida"],
+  ["20-172", "Mullá Muhammad-Rida", "Mullá Muhammad-Ridá (Tabarsí 114)"],
+  ["23-11", "farrásh-báshí", "Farrásh-Báshí (Tabríz)"],
+  ["5-6", "Azíz", "Azíz"],
+  ["8-18", "Haji Abu’l-Hasan-i-Bazzaz", "Hájí Abu’l-Hasan-i-Bazzáz"],
+  ["21-55", "Mírzá Hádí", "Mírzá Hádíy-i-Nahrí"],
+])
+  assert.equal(
+    at(id).find((x) => x.text === label)?.detail?.key,
+    key,
+    id + " " + label,
+  );
+console.log("Verified the eight-page index crosswalk and selected namesakes.");

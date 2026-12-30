@@ -18,6 +18,7 @@ const sorted = directory
 export default function Directory({ mode }: { mode: Item["mode"] }) {
   const [theme, tint] = useState("Paper"),
     [query, setQuery] = useState(""),
+    [indexed, setIndexed] = useState(false),
     [tag, setTag] = useState(""),
     [requested, select] = useState<Item>();
   const [selected, exit] = useExit(requested);
@@ -35,7 +36,12 @@ export default function Directory({ mode }: { mode: Item["mode"] }) {
   const { title, heading } = indexes[mode];
   const rank = rankLabels(query);
   const items = sorted
-    .filter((item) => item.mode === mode && (!tag || item.tags.includes(tag)))
+    .filter(
+      (item) =>
+        item.mode === mode &&
+        (!indexed || item.indexEntries?.length) &&
+        (!tag || item.tags.includes(tag)),
+    )
     .map((item) => ({
       item,
       score: rank(searchableNames(item)),
@@ -77,12 +83,23 @@ export default function Directory({ mode }: { mode: Item["mode"] }) {
         </label>
         {people && (
           <div className="flex flex-wrap gap-2">
+            <button
+              type="button"
+              className="chip"
+              aria-pressed={indexed}
+              onClick={() => setIndexed(!indexed)}
+            >
+              In the book index
+            </button>
             {["", ...categories].map((t) => (
               <button
                 key={t}
                 className="chip"
-                aria-pressed={tag === t}
-                onClick={() => setTag(t)}
+                aria-pressed={tag === t && (!!t || !indexed)}
+                onClick={() => {
+                  setTag(t);
+                  if (!t) setIndexed(false);
+                }}
               >
                 {t || "All"}
               </button>
@@ -147,6 +164,11 @@ export default function Directory({ mode }: { mode: Item["mode"] }) {
                   <span key={t}>{t}</span>
                 ))}
               </div>
+              {selected.indexEntries?.map(({ heading, page }) => (
+                <div className="mt-3 text-sm" key={heading}>
+                  {heading} · Index PDF, p. {page}
+                </div>
+              ))}
               <div className="entry">
                 {writing(selected.mode, selected.key)}
               </div>

@@ -16,7 +16,8 @@
   },
   "23": {
     "Mírzá Muhammad-‘Alí": "Anís",
-    "Mírzá Ahmad": "Mullá ‘Abdu’l-Karím-i-Qazvíní"
+    "Mírzá Ahmad": "Mullá ‘Abdu’l-Karím-i-Qazvíní",
+    "farrásh-báshí": "Farrásh-Báshí (Tabríz)"
   },
   "3": {
     "Mírzá Muhammad-‘Alí": "Mírzá Muhammad-‘Alíy-i-Qazvíní"
@@ -127,7 +128,8 @@
     ]
   },
   "20-47": {
-    "Siyyid Muhammad-Rida": "Siyyid Muhammad-Ridá (Mázindarán)"
+    "Siyyid Muhammad-Rida": "Siyyid Muhammad-Ridá (Mázindarán)",
+    "Siyyid Abú-Talíb": "Siyyid Abú-Tálib-i-Sang-Sarí"
   },
   "19-30": {
     "Mírzá Muhammad-Taqí": "Mírzá Muhammad-Taqíy-i-Juvayníy-i-Sabzívarí"
@@ -239,7 +241,8 @@
     "Mírzá ‘Abdu’l-Vahháb": "Mírzá ‘Abdu’l-Vahháb-i-Shírází"
   },
   "32-627": {
-    "Mírzá ‘Abdu’l-Vahháb": "Mírzá ‘Abdu’l-Vahháb-i-Shírází"
+    "Mírzá ‘Abdu’l-Vahháb": "Mírzá ‘Abdu’l-Vahháb-i-Shírází",
+    "Siyyid Hasan": "Siyyid Hasan (Khurásán)"
   },
   "20-116": {
     "‘Alí Khán": "‘Alí Khán (Tabarsí 61)"
@@ -349,5 +352,39 @@
   },
   "16-14": {
     "Bahá": "Bahá’u’lláh"
+  },
+  "22-18": {
+    "Mullá Muhammad-Rida": "Mullá Muhammad-Riday-i-Manshadí"
+  },
+  "20-172": {
+    "Mullá Muhammad-Rida": "Mullá Muhammad-Ridá (Tabarsí 114)"
+  },
+  "8-26": {
+    "Mullá ‘Abdu’l-‘Alí": "Mullá ‘Abdu’l-‘Alíy-i-Haratí"
+  },
+  "21-55": {
+    "Mírzá Hádí": "Mírzá Hádíy-i-Nahrí"
+  },
+  "20-45": {
+    "Siyyid Abú-Talíb": "Siyyid Abú-Tálib-i-Sang-Sarí"
+  },
+  "19": {
+    "‘Abdu’lláh Khán": "‘Abdu’lláh Khán-i-Turkamán"
+  },
+  "20-193": {
+    "Mullá ‘Abdu’lláh": "Mullá ‘Abdu’lláh (Tabarsí 134)",
+    "Mírzá Salih": "Mullá ‘Abdu’lláh (Tabarsí 134)"
+  },
+  "22-63": {
+    "Mullá ‘Abdu’lláh": "Mullá ‘Abdu’lláh (father of Mullá Hasan at Nayríz)"
+  },
+  "32-528": {
+    "Mullá ‘Abdu’lláh": "Mullá ‘Abdu’lláh (Tabríz)"
+  },
+  "20-157": {
+    "Haji ‘Abdu’l-Vahháb": "Haji ‘Abdu’l-Vahháb (father of Mírzá ‘Abdu’-Vasí)"
+  },
+  "26-50": {
+    "Farrásh-Báshí": "Hajíbu’d-Dawlih"
   }
 }
