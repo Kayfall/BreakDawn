@@ -894,3 +894,25 @@ dialog[data-contents] button[aria-label="Close"] {
   background: var(--active);
   color: var(--gold);
 }
+
+.term-entry {
+  font: 400 clamp(17px, var(--size, 18px), 24px)/1.55 var(--serif);
+  overflow-wrap: anywhere;
+}
+.term-entry h4 {
+  margin: 1.4rem 0 0.4rem;
+  color: var(--gold);
+  font: 600 0.875rem/1.4 "Inter Variable", sans-serif;
+}
+.term-entry li::marker {
+  color: var(--gold);
+}
+.term-entry :is(.chip, footer) {
+  font-family: "Inter Variable", sans-serif;
+}
+.term-entry footer a {
+  display: block;
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

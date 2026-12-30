@@ -1,0 +1,1810 @@
+{
+  "Bahá’í": {
+    "definition": "A follower of Bahá’u’lláh. As an adjective, it describes the Faith He founded, its teachings or its community.",
+    "examples": [
+      "She became a Bahá’í after studying Bahá’u’lláh’s writings.",
+      "The library has a collection of Bahá’í history."
+    ],
+    "equivalents": "Follower of Bahá’u’lláh",
+    "related": "Bahá, Bahá’í Faith",
+    "passages": [
+      "0-6",
+      "0-8"
+    ]
+  },
+  "Bábí": {
+    "definition": "A person who accepted the claims of the Báb. The adjective describes the religious movement that began with His declaration in 1844.",
+    "examples": [
+      "The merchant became a Bábí in Shíráz.",
+      "The letter gives an account of the early Bábí community."
+    ],
+    "equivalents": "Follower of the Báb",
+    "related": "Bábism, the name of the movement",
+    "passages": [
+      "0-23",
+      "0-29"
+    ],
+    "dictionary": {
+      "paragraph": 271,
+      "url": "https://anis.oceanlibrary.com/doc/a-basic-bahai-dictionary-wendi-momen-general-956281#k=oI3wSaxtiMM"
+    }
+  },
+  "Shí’ah": {
+    "definition": "The branch of Islám that recognises ‘Alí and the Imáms of his line as the rightful spiritual successors to Muhammad. The narrative mainly concerns Twelver Shí’ism.",
+    "examples": [
+      "Most of the people in the account came from a Shí’ah background.",
+      "The expectation of the Qá’im shaped Shí’ah religious thought."
+    ],
+    "equivalents": "Shi‘a, Shiite",
+    "related": "Imámate",
+    "passages": [
+      "0-23",
+      "0-25"
+    ],
+    "dictionary": {
+      "paragraph": 1457,
+      "url": "https://anis.oceanlibrary.com/doc/a-basic-bahai-dictionary-wendi-momen-general-956281#k=oR8zMTdjRrl"
+    },
+    "webster": "shiah",
+    "anis": "15.7"
+  },
+  "Islám": {
+    "definition": "The religion taught by the Prophet Muhammad, centred on belief in one God. The Arabic name conveys submission to God.",
+    "examples": [
+      "The Qur’án is the sacred book of Islám.",
+      "The students studied the early history of Islám."
+    ],
+    "equivalents": "Islam",
+    "related": "Muslim, a follower of Islám",
+    "passages": [
+      "0-9",
+      "0-23"
+    ],
+    "webster": "islam",
+    "anis": "8.18"
+  },
+  "‘Ulamá": {
+    "definition": "The collective name for scholars trained in Islamic religious learning, including law and interpretation of scripture. The Arabic singular is ‘álim.",
+    "examples": [
+      "The governor consulted the ‘Ulamá about a question of law.",
+      "The ‘Ulamá differed in their responses to the new teaching."
+    ],
+    "equivalents": "Religious scholars, learned divines",
+    "related": "‘Álim, mujtahid",
+    "passages": [
+      "0-50",
+      "1-3"
+    ]
+  },
+  "Mullá": {
+    "definition": "A title for a man educated in Islamic religious subjects. In Persia a mullá might teach, preach or serve a local congregation.",
+    "examples": [
+      "The village mullá taught the children to read.",
+      "In Mullá Husayn, the first word is a title."
+    ],
+    "equivalents": "Mullah, Muslim cleric",
+    "related": "‘Ulamá",
+    "passages": [
+      "31-45",
+      "0-22"
+    ],
+    "webster": "mullah",
+    "anis": "20.216"
+  },
+  "Imám": {
+    "definition": "A leader of communal prayer. In Twelver Shí’ah belief, each of the twelve divinely appointed guides who succeeded Muhammad is also called an Imám.",
+    "examples": [
+      "The imám stood before the congregation.",
+      "Pilgrims travelled to the shrine of the Imám Husayn."
+    ],
+    "equivalents": "Prayer leader, imam",
+    "related": "Imámate, Imám-Jum’ih",
+    "passages": [
+      "31-23",
+      "0-23"
+    ],
+    "dictionary": {
+      "paragraph": 1607,
+      "url": "https://anis.oceanlibrary.com/doc/a-basic-bahai-dictionary-wendi-momen-general-956281#k=TO_9T8O_JwN"
+    },
+    "webster": "imam",
+    "anis": "1.12"
+  },
+  "Túman": {
+    "definition": "A Persian unit of money. In the Qájár period, one túman generally equalled ten qiráns. Its purchasing power changed over time.",
+    "examples": [
+      "A traveller paid a túman for supplies.",
+      "The account records the gift in túmans."
+    ],
+    "equivalents": "Toman",
+    "related": "Qirán",
+    "passages": [
+      "31-61",
+      "2-4"
+    ],
+    "webster": "toman"
+  },
+  "Qur’án": {
+    "definition": "The sacred scripture of Islám, believed by Muslims to be the word of God revealed in Arabic to Muhammad. It contains 114 chapters.",
+    "examples": [
+      "The class read a passage from the Qur’án.",
+      "The Báb wrote a commentary on the chapter of Joseph in the Qur’án."
+    ],
+    "equivalents": "Quran, Koran",
+    "related": "Súrih, verse",
+    "passages": [
+      "0-98",
+      "1-9"
+    ],
+    "webster": "koran",
+    "anis": "25.14"
+  },
+  "Manifestation of God": {
+    "definition": "In Bahá’í teaching, a divine Messenger who makes God’s attributes known and brings teachings suited to an age. The image is of a mirror reflecting the sun.",
+    "examples": [
+      "Bahá’ís recognise Moses as a Manifestation of God.",
+      "The author asks how people recognise a new Manifestation of God."
+    ],
+    "equivalents": "Divine Messenger",
+    "related": "Revelation, progressive revelation",
+    "passages": [
+      "0-22",
+      "0-25"
+    ],
+    "dictionary": {
+      "paragraph": 956,
+      "url": "https://anis.oceanlibrary.com/doc/a-basic-bahai-dictionary-wendi-momen-general-956281#k=jU_oxzAvmQA"
+    }
+  },
+  "Revelation": {
+    "definition": "The act by which God makes His will known. In this book the word can also mean the whole body of teachings given through one divine Messenger.",
+    "examples": [
+      "The account describes the revelation of verses.",
+      "The Bayán belongs to the Revelation of the Báb."
+    ],
+    "equivalents": "Divine disclosure, revealed message",
+    "related": "Manifestation of God, dispensation",
+    "passages": [
+      "0-1",
+      "1-1"
+    ],
+    "webster": "revelation",
+    "anis": "3.37"
+  },
+  "Letters of the Living": {
+    "definition": "The collective title the Báb gave to the first eighteen people to recognise Him. Each was called a Letter of the Living.",
+    "examples": [
+      "Mullá Husayn was the first of the Letters of the Living.",
+      "Táhirih was the only woman among the Letters of the Living."
+    ],
+    "equivalents": "The Báb’s first eighteen disciples",
+    "related": "Letter of the Living, Ḥayy (the Living)",
+    "passages": [
+      "3-26",
+      "3-27"
+    ],
+    "dictionary": {
+      "paragraph": 986,
+      "url": "https://anis.oceanlibrary.com/doc/a-basic-bahai-dictionary-wendi-momen-general-956281#k=XHxt2xqBD7P"
+    },
+    "anis": "20.216"
+  },
+  "Sháh": {
+    "definition": "The title of a Persian monarch. A name before or after it identifies the ruler in question.",
+    "examples": [
+      "The petition was addressed to the Sháh.",
+      "Muhammad Sháh ruled Persia when the Báb declared His mission."
+    ],
+    "equivalents": "King, monarch, shah",
+    "related": "Valí-‘Ahd",
+    "passages": [
+      "0-9",
+      "0-14"
+    ],
+    "webster": "shah",
+    "anis": "19.56"
+  },
+  "Shaykh": {
+    "definition": "An Arabic title meaning elder. In this account it often indicates a respected religious teacher, though it can also designate a community or tribal leader.",
+    "examples": [
+      "The students gathered around the shaykh.",
+      "Shaykh Ahmad attracted pupils from many towns."
+    ],
+    "equivalents": "Sheikh, elder",
+    "related": "Shaykhí, ‘Ulamá",
+    "passages": [
+      "9-43",
+      "13-6"
+    ],
+    "anis": "1.1"
+  },
+  "Shaykhí": {
+    "definition": "A follower of the school of Shí’ah thought founded by Shaykh Ahmad-i-Ahsá’í and continued by Siyyid Kázim. The school gave particular attention to the promised Qá’im.",
+    "examples": [
+      "The young Shaykhí studied in Karbilá.",
+      "Several early Bábís had attended Shaykhí classes."
+    ],
+    "equivalents": "Adherent of the Shaykhí school",
+    "related": "Shaykhism, Bálá-Sarí",
+    "passages": [
+      "2-11",
+      "3-40"
+    ],
+    "dictionary": {
+      "paragraph": 1454,
+      "url": "https://anis.oceanlibrary.com/doc/a-basic-bahai-dictionary-wendi-momen-general-956281#k=_xw7WO-Qmbh"
+    }
+  },
+  "mujtahid": {
+    "definition": "An Islamic jurist qualified to reach independent conclusions on questions of religious law by examining its sources.",
+    "examples": [
+      "The family sought the opinion of a mujtahid.",
+      "Two mujtahids could reach different conclusions on the same question."
+    ],
+    "equivalents": "Qualified jurist",
+    "related": "Ijtihád, independent legal reasoning",
+    "passages": [
+      "31-44",
+      "0-98"
+    ],
+    "anis": "9.27"
+  },
+  "Khán": {
+    "definition": "A title of rank or respect in Persia and neighbouring lands. It often follows the name of a chief, nobleman or official.",
+    "examples": [
+      "The villagers took their dispute to the khán.",
+      "In the name Husayn Khán, Khán is the title."
+    ],
+    "equivalents": "Khan, lord, chief",
+    "related": "Amír",
+    "passages": [
+      "31-32",
+      "8-1"
+    ],
+    "webster": "khan",
+    "anis": "9.55"
+  },
+  "Súrih": {
+    "definition": "One of the chapters of the Qur’án. The term is also used for certain writings of the Báb and Bahá’u’lláh.",
+    "examples": [
+      "The Súrih of Joseph is the twelfth chapter of the Qur’án.",
+      "The teacher explained the opening verses of the súrih."
+    ],
+    "equivalents": "Surah, chapter",
+    "related": "Áyih, verse",
+    "passages": [
+      "31-60",
+      "2-9"
+    ],
+    "webster": "sura",
+    "anis": "2.10"
+  },
+  "A.H.": {
+    "definition": "Short for the Latin anno Hegirae, meaning in the year of the Hijrah. It marks dates counted from the era of Muhammad’s migration to Medina. The dates in this narrative use lunar years.",
+    "examples": [
+      "The Báb declared His mission in 1260 A.H.",
+      "A date in A.H. needs the month and day for an exact conversion."
+    ],
+    "equivalents": "Hijri era, AH",
+    "related": "Hegira, lunar calendar",
+    "passages": [
+      "31-3",
+      "0-42"
+    ],
+    "anis": "21.11"
+  },
+  "Naw-Rúz": {
+    "definition": "Persian for new day. It is the Persian New Year at the spring equinox in the northern hemisphere and the first day of the Bahá’í year.",
+    "examples": [
+      "The family welcomed Naw-Rúz with a shared meal.",
+      "For Bahá’ís, Naw-Rúz follows the annual Fast."
+    ],
+    "equivalents": "Nowruz, New Day",
+    "related": "Spring equinox, New Year",
+    "passages": [
+      "31-48",
+      "0-51"
+    ],
+    "dictionary": {
+      "paragraph": 1215,
+      "url": "https://anis.oceanlibrary.com/doc/a-basic-bahai-dictionary-wendi-momen-general-956281#k=7odqcj2a1fy"
+    },
+    "anis": "8.19"
+  },
+  "Hegira": {
+    "definition": "Muhammad’s migration from Mecca to Medina in 622 CE. The Islamic calendar takes the year of this event as its starting point.",
+    "examples": [
+      "The chronicler dated the event from the Hegira.",
+      "The Hegira marked a new stage in the life of the Muslim community."
+    ],
+    "equivalents": "Hijrah, Hijra",
+    "related": "A.H., migration",
+    "passages": [
+      "0-23",
+      "1-2"
+    ],
+    "webster": "hegira",
+    "anis": "1.2"
+  },
+  "Providence": {
+    "definition": "God’s care and guidance of creation. When capitalised, it can also stand for God as the One who guides events.",
+    "examples": [
+      "The travellers trusted in Providence.",
+      "The narrator saw the timely arrival of help as an act of Providence."
+    ],
+    "equivalents": "Divine care, divine guidance",
+    "related": "Protection, foresight",
+    "passages": [
+      "1-1",
+      "2-3"
+    ],
+    "webster": "providence",
+    "anis": "15.1"
+  },
+  "fanaticism": {
+    "definition": "Zeal so extreme that it leaves little room for reason or tolerance of other people’s beliefs.",
+    "examples": [
+      "Fanaticism made a fair hearing difficult.",
+      "The writer condemns the fanaticism that fuelled the attacks."
+    ],
+    "equivalents": "Blind zeal, extremism",
+    "related": "Intolerance, bigotry",
+    "passages": [
+      "0-29",
+      "0-33"
+    ],
+    "webster": "fanaticism",
+    "anis": "1.1"
+  },
+  "perversity": {
+    "definition": "A deliberate tendency to resist what seems right or reasonable. In the narrative it often expresses the writer’s judgement of someone’s conduct.",
+    "examples": [
+      "The narrator calls the refusal to hear any witnesses an act of perversity.",
+      "She wondered whether fear or sheer perversity explained his decision."
+    ],
+    "equivalents": "Wilful contrariness, obstinacy",
+    "related": "Perverse",
+    "passages": [
+      "1-1",
+      "2-7"
+    ],
+    "webster": "perversity",
+    "anis": "1.1"
+  },
+  "detachment": {
+    "definition": "In spiritual writing, freedom from dependence on possessions, status or personal desires. In military accounts, a group of soldiers sent apart from a larger force.",
+    "examples": [
+      "She showed detachment by giving up her claim to the estate.",
+      "A detachment of soldiers guarded the pass."
+    ],
+    "equivalents": "Nonattachment, freedom from worldly ties. In military use, a contingent.",
+    "related": "Renunciation, selflessness",
+    "passages": [
+      "0-76",
+      "1-1"
+    ],
+    "dictionary": {
+      "paragraph": 515,
+      "url": "https://anis.oceanlibrary.com/doc/a-basic-bahai-dictionary-wendi-momen-general-956281#k=-lLaDo0W8vR"
+    },
+    "webster": "detachment",
+    "anis": "22.58"
+  },
+  "sublimity": {
+    "definition": "A greatness of thought, beauty or character that inspires awe or deep admiration.",
+    "examples": [
+      "The listeners spoke of the sublimity of the prayer.",
+      "The traveller was struck by the sublimity of the mountain landscape."
+    ],
+    "equivalents": "Grandeur, loftiness, majesty",
+    "related": "Sublime, awe",
+    "passages": [
+      "1-1",
+      "8-21"
+    ],
+    "webster": "sublimity"
+  },
+  "advent": {
+    "definition": "The arrival or appearance of someone or something important. In passages about prophecy it often means the coming of a promised Messenger.",
+    "examples": [
+      "The students discussed signs of the advent of the Qá’im.",
+      "The advent of a new teaching divided the town."
+    ],
+    "equivalents": "Coming, arrival, appearance",
+    "related": "Expectation, fulfilment",
+    "passages": [
+      "0-26",
+      "0-41"
+    ],
+    "webster": "advent",
+    "anis": "8.19"
+  },
+  "martyrdom": {
+    "definition": "Death suffered because of one’s faith or convictions. In this narrative the term often expresses the community’s reverence for those killed for their belief.",
+    "examples": [
+      "The martyrdom of the Báb took place in Tabríz in 1850.",
+      "The family commemorated the anniversary of her martyrdom."
+    ],
+    "equivalents": "Death for one’s faith",
+    "related": "Martyr, Shahid, sacrifice",
+    "passages": [
+      "0-6",
+      "0-75"
+    ],
+    "webster": "martyrdom",
+    "anis": "26.40"
+  },
+  "‘Abá": {
+    "definition": "A loose outer cloak worn over other clothes, often draped across the shoulders.",
+    "examples": [
+      "The traveller wrapped his ‘abá around him against the cold.",
+      "He hung his ‘abá beside the door."
+    ],
+    "equivalents": "Cloak, mantle",
+    "related": "Jubbih",
+    "passages": [
+      "31-1",
+      "2-4"
+    ]
+  },
+  "Adhan": {
+    "definition": "The Muslim call announcing that the time for a prescribed prayer has arrived.",
+    "examples": [
+      "The adhan sounded before sunrise.",
+      "The mu’adhdhin paused between the phrases of the adhan."
+    ],
+    "equivalents": "Call to prayer, adhān",
+    "related": "Mu’adhdhin",
+    "passages": [
+      "31-2",
+      "8-3"
+    ]
+  },
+  "Akbar": {
+    "definition": "Arabic for greater or greatest, depending on the phrase. It also occurs as a personal name and as part of a title.",
+    "examples": [
+      "Akbar is the last word in Alláh-u-Akbar.",
+      "In Nabíl-i-Akbar the epithet means the greater."
+    ],
+    "equivalents": "Greater, greatest",
+    "related": "Kabír, great",
+    "passages": [
+      "31-4",
+      "32-647"
+    ]
+  },
+  "Amír": {
+    "definition": "A title for someone who exercises command, such as a prince, military commander or governor. Its precise rank varies with the setting.",
+    "examples": [
+      "The amír sent instructions to the garrison.",
+      "The title Amír could also belong to a prince."
+    ],
+    "equivalents": "Emir, commander, prince",
+    "related": "Mír, Mírzá",
+    "passages": [
+      "31-5",
+      "19-13"
+    ],
+    "webster": "amir",
+    "anis": "24.80"
+  },
+  "Áqá": {
+    "definition": "A Persian form of respectful address for a man. Used as a particular title for ‘Abdu’l-Bahá, it is translated as the Master.",
+    "examples": [
+      "The visitor addressed his host as Áqá.",
+      "In this family account, Áqá refers to ‘Abdu’l-Bahá."
+    ],
+    "equivalents": "Sir, master, Mr",
+    "related": "Agha",
+    "passages": [
+      "31-6",
+      "21-21"
+    ],
+    "anis": "26.3"
+  },
+  "‘Azam": {
+    "definition": "An Arabic form meaning greater or greatest. It often gives special distinction to a Persian title.",
+    "examples": [
+      "In Sadr-i-‘Azam the second word marks the highest minister.",
+      "The title Khal-i-‘Azam honours the Báb’s maternal uncle."
+    ],
+    "equivalents": "Greatest, most eminent",
+    "related": "Akbar",
+    "passages": [
+      "31-7"
+    ]
+  },
+  "Bahá": {
+    "definition": "An Arabic word for glory or splendour. It is a title of Bahá’u’lláh and the name of the first month of the Bahá’í calendar.",
+    "examples": [
+      "The name Bahá’u’lláh begins with Bahá.",
+      "Naw-Rúz falls on the first day of the month of Bahá."
+    ],
+    "equivalents": "Glory, splendour, radiance",
+    "related": "Bahá’í",
+    "passages": [
+      "31-9",
+      "20-19"
+    ]
+  },
+  "Baqíyyatu’lláh": {
+    "definition": "An Arabic expression meaning the Remnant of God. In Shí’ah usage it is a title of the promised Imám. The book’s glossary also applies it to the Báb and Bahá’u’lláh.",
+    "examples": [
+      "The reader encountered Baqíyyatu’lláh in a prayer.",
+      "The footnote explains why Baqíyyatu’lláh is used as a title."
+    ],
+    "equivalents": "Remnant of God",
+    "related": "Qá’im, Sáhibu’z-Zamán",
+    "passages": [
+      "31-10",
+      "0-94"
+    ],
+    "anis": "19.46"
+  },
+  "Bayán": {
+    "definition": "Arabic for exposition or explanation. The Báb used the name for His revelation and especially for two distinct works, the Persian Bayán and the Arabic Bayán.",
+    "examples": [
+      "The group studied a chapter of the Persian Bayán.",
+      "The author refers to the followers of the Bayán."
+    ],
+    "equivalents": "Exposition, utterance",
+    "related": "Persian Bayán, Arabic Bayán",
+    "passages": [
+      "31-11",
+      "0-26"
+    ],
+    "dictionary": {
+      "paragraph": 365,
+      "url": "https://anis.oceanlibrary.com/doc/a-basic-bahai-dictionary-wendi-momen-general-956281#k=JIj3KozySpz"
+    },
+    "anis": "13.8"
+  },
+  "Caravanserai": {
+    "definition": "A roadside inn where merchants and other travellers could sleep, shelter their animals and store goods, often around an open courtyard.",
+    "examples": [
+      "The caravan reached a caravanserai at dusk.",
+      "The mules were unloaded in the courtyard of the caravanserai."
+    ],
+    "equivalents": "Caravan inn, way station",
+    "related": "Caravan, lodging",
+    "passages": [
+      "31-13",
+      "11-2"
+    ],
+    "anis": "24.16"
+  },
+  "Dárúghih": {
+    "definition": "A town official responsible for policing and public order in Persia. The powers of the office varied by place and period.",
+    "examples": [
+      "The dárúghih sent officers to the market.",
+      "A complaint about the disturbance reached the dárúghih."
+    ],
+    "equivalents": "High constable, police chief",
+    "related": "Kalantar",
+    "passages": [
+      "31-14",
+      "0-99"
+    ]
+  },
+  "Dawlih": {
+    "definition": "The state or government. In Persian honorary titles it often identifies service to the state.",
+    "examples": [
+      "The title I’timádu’d-Dawlih means the Trusted of the State.",
+      "A translator may render Dawlih as government."
+    ],
+    "equivalents": "State, government",
+    "related": "Dawlat",
+    "passages": [
+      "31-15"
+    ]
+  },
+  "Farmán": {
+    "definition": "An authoritative written command, particularly a decree issued by the sovereign.",
+    "examples": [
+      "The Sháh issued a farmán appointing a new governor.",
+      "A messenger read the farmán aloud in the square."
+    ],
+    "equivalents": "Royal decree, edict, firman",
+    "related": "Order, mandate",
+    "passages": [
+      "31-16",
+      "19-58"
+    ],
+    "webster": "firman",
+    "anis": "24.42"
+  },
+  "Farrásh": {
+    "definition": "A household or government attendant. In court service a farrásh might prepare rooms, carry messages or enforce an official’s orders.",
+    "examples": [
+      "A farrásh spread carpets for the guests.",
+      "The governor sent a farrásh to summon the merchant."
+    ],
+    "equivalents": "Attendant, footman, orderly",
+    "related": "Farrásh-Báshí",
+    "passages": [
+      "31-17",
+      "0-29"
+    ]
+  },
+  "Farrásh-Báshí": {
+    "definition": "The officer in charge of a group of farráshes in a household or government establishment.",
+    "examples": [
+      "The farrásh-báshí assigned duties to the attendants.",
+      "The order passed from the governor to his farrásh-báshí."
+    ],
+    "equivalents": "Chief attendant, head of the attendants",
+    "related": "Farrásh",
+    "passages": [
+      "31-18",
+      "20-39"
+    ],
+    "anis": "23.11"
+  },
+  "Farsakh": {
+    "definition": "A traditional measure of distance in Persia. The glossary estimates it at roughly three to four miles, or five to six kilometres, depending on the terrain.",
+    "examples": [
+      "The guide put the village a farsakh away.",
+      "The party covered several farsakhs before noon."
+    ],
+    "equivalents": "Parsang, farsang",
+    "related": "Distance, stage of a journey",
+    "passages": [
+      "31-19",
+      "8-24"
+    ]
+  },
+  "Haji": {
+    "definition": "An honorific traditionally given to a Muslim who has completed the pilgrimage to Mecca. It commonly precedes the person’s name.",
+    "examples": [
+      "After his pilgrimage, neighbours addressed him as Haji.",
+      "Haji comes before Mírzá in the merchant’s full title."
+    ],
+    "equivalents": "Hajji, pilgrim to Mecca",
+    "related": "Hajj, pilgrimage",
+    "passages": [
+      "31-20",
+      "1-5"
+    ],
+    "dictionary": {
+      "paragraph": 686,
+      "url": "https://anis.oceanlibrary.com/doc/a-basic-bahai-dictionary-wendi-momen-general-956281#k=gjXQhk1IGh8"
+    },
+    "anis": "20.205"
+  },
+  "Howdah": {
+    "definition": "A seat or enclosed litter carried on the back of an animal. In the narrative it can refer to transport on a camel or mule.",
+    "examples": [
+      "The passenger drew the curtain of the howdah.",
+      "The attendants secured the howdah before the caravan set out."
+    ],
+    "equivalents": "Travelling litter, covered seat",
+    "related": "Palanquin",
+    "passages": [
+      "31-21",
+      "15-9"
+    ],
+    "webster": "howdah"
+  },
+  "Íl": {
+    "definition": "A Persian term for a tribe or clan, often made up of several related groups under a chief.",
+    "examples": [
+      "Several families belonged to the same íl.",
+      "The chief spoke on behalf of the íl."
+    ],
+    "equivalents": "Tribe, clan",
+    "related": "Tribal confederation",
+    "passages": [
+      "31-22",
+      "32-55"
+    ]
+  },
+  "Imám-Jum’ih": {
+    "definition": "The cleric who leads Friday congregational prayer. In a Persian city the holder of this office could exercise considerable public influence.",
+    "examples": [
+      "The Imám-Jum’ih delivered the Friday sermon.",
+      "The governor consulted the town’s Imám-Jum’ih."
+    ],
+    "equivalents": "Friday prayer leader",
+    "related": "Imám, Friday mosque",
+    "passages": [
+      "31-24",
+      "24-9"
+    ],
+    "anis": "10.9"
+  },
+  "Imám-Zádih": {
+    "definition": "A descendant of a Shí’ah Imám. The same word can mean the shrine marking such a descendant’s burial place.",
+    "examples": [
+      "The family traced its descent through an Imám-Zádih.",
+      "Travellers rested in the courtyard of an Imám-Zádih."
+    ],
+    "equivalents": "Descendant of an Imám, shrine of such a descendant",
+    "related": "Imám, Zádih",
+    "passages": [
+      "31-25",
+      "15-20"
+    ]
+  },
+  "Jubbih": {
+    "definition": "A long outer garment or coat worn over other clothing.",
+    "examples": [
+      "He put on his jubbih before receiving the visitors.",
+      "The tailor repaired the sleeve of the jubbih."
+    ],
+    "equivalents": "Outer coat, robe",
+    "related": "‘Abá",
+    "passages": [
+      "31-26",
+      "8-25"
+    ]
+  },
+  "Kad-Khudá": {
+    "definition": "The headman of a village or of a district within a town. He represented local residents in dealings with officials.",
+    "examples": [
+      "The kad-khudá welcomed the travellers to the village.",
+      "The families asked the kad-khudá to settle the dispute."
+    ],
+    "equivalents": "Village headman, ward chief",
+    "related": "Kalantar",
+    "passages": [
+      "31-28",
+      "0-99"
+    ]
+  },
+  "Kalantar": {
+    "definition": "A senior municipal official in a Persian town, often representing its inhabitants before the governor.",
+    "examples": [
+      "The kalantar met the heads of the town’s wards.",
+      "The merchants brought their petition to the kalantar."
+    ],
+    "equivalents": "Town chief, mayor",
+    "related": "Kad-Khudá, Dárúghih",
+    "passages": [
+      "31-29",
+      "23-27"
+    ],
+    "anis": "23.28"
+  },
+  "Kalím": {
+    "definition": "An Arabic epithet for one who converses. In the title Áqáy-i-Kalím it identifies Mírzá Músá, a brother of Bahá’u’lláh.",
+    "examples": [
+      "The narrator cites an account from Áqáy-i-Kalím.",
+      "The translator explains Kalím as one who converses."
+    ],
+    "equivalents": "Speaker, interlocutor",
+    "related": "Conversation, discourse",
+    "passages": [
+      "31-30"
+    ]
+  },
+  "Karbilá’í": {
+    "definition": "An honorific for someone who has made a pilgrimage to Karbilá, the site of the shrine of the Imám Husayn. It can also indicate an association with that city.",
+    "examples": [
+      "After the journey his friends called him Karbilá’í.",
+      "The register places Karbilá’í before the pilgrim’s name."
+    ],
+    "equivalents": "Pilgrim to Karbilá",
+    "related": "Mashhadí, Haji",
+    "passages": [
+      "31-31",
+      "22-40"
+    ],
+    "anis": "20.106"
+  },
+  "Kuláh": {
+    "definition": "Persian for a hat. In this account it often denotes the lambskin cap worn by officials and other men in nineteenth-century Persia.",
+    "examples": [
+      "The official wore a dark kuláh.",
+      "The artist carefully drew the shape of the man’s kuláh."
+    ],
+    "equivalents": "Hat, cap",
+    "related": "Headwear, lambskin",
+    "passages": [
+      "31-33",
+      "0-66"
+    ]
+  },
+  "Madrisih": {
+    "definition": "A school or college. In the narrative it usually means an institution where students studied subjects such as Islamic law and theology.",
+    "examples": [
+      "The student rented a room in the madrisih.",
+      "A visiting scholar taught at the madrisih each morning."
+    ],
+    "equivalents": "Madrasa, religious college",
+    "related": "Mullá, religious studies",
+    "passages": [
+      "31-34",
+      "2-4"
+    ],
+    "anis": "4.8"
+  },
+  "Man-Yuzhiruh’llah": {
+    "definition": "The Báb’s designation for the divine Messenger to come after Him. Bahá’ís understand this promise to refer to Bahá’u’lláh.",
+    "examples": [
+      "The teacher traced the title Man-Yuzhiruh’llah through the Bayán.",
+      "The discussion turned to the identity of Man-Yuzhiruh’llah."
+    ],
+    "equivalents": "He Whom God shall make manifest",
+    "related": "Promised One of the Bayán",
+    "passages": [
+      "31-35"
+    ],
+    "dictionary": {
+      "paragraph": 739,
+      "url": "https://anis.oceanlibrary.com/doc/a-basic-bahai-dictionary-wendi-momen-general-956281#k=BOzM-fMJtrb"
+    }
+  },
+  "Mashhadí": {
+    "definition": "A title often given to a pilgrim who visited the shrine of the Imám Ridá in Mashhad. It can also mean someone from Mashhad.",
+    "examples": [
+      "His neighbours called him Mashhadí on his return from the shrine.",
+      "In the list, Mashhadí appears before the man’s given name."
+    ],
+    "equivalents": "Pilgrim to Mashhad, native of Mashhad",
+    "related": "Karbilá’í, Haji",
+    "passages": [
+      "31-36",
+      "22-54"
+    ]
+  },
+  "Masjid": {
+    "definition": "The Arabic word for a mosque, a Muslim place of prayer. Its root conveys the act of bowing down in worship.",
+    "examples": [
+      "The congregation gathered in the masjid.",
+      "The name of the masjid appeared above the entrance."
+    ],
+    "equivalents": "Mosque, place of prostration",
+    "related": "Mihrab, Imám",
+    "passages": [
+      "31-37",
+      "2-24"
+    ],
+    "webster": "mosque",
+    "anis": "21.11"
+  },
+  "Maydán": {
+    "definition": "An open public space, often a town square or parade ground. The glossary also records a sense as a measure of distance smaller than a farsakh.",
+    "examples": [
+      "The crowd gathered in the maydán.",
+      "A row of shops faced the maydán."
+    ],
+    "equivalents": "Square, open ground, plaza",
+    "related": "Marketplace, parade ground",
+    "passages": [
+      "31-38",
+      "10-12"
+    ]
+  },
+  "Mihdí": {
+    "definition": "Arabic for the rightly guided one. In Islamic expectation, a figure who will restore justice. Twelver Shí’ah Muslims identify the Mihdí with the hidden Twelfth Imám.",
+    "examples": [
+      "The students discussed traditions about the Mihdí.",
+      "The Báb’s followers recognised Him as the promised Mihdí."
+    ],
+    "equivalents": "Mahdi, the Guided One",
+    "related": "Qá’im, Twelfth Imám",
+    "passages": [
+      "31-39",
+      "0-25"
+    ],
+    "dictionary": {
+      "paragraph": 1607,
+      "url": "https://anis.oceanlibrary.com/doc/a-basic-bahai-dictionary-wendi-momen-general-956281#k=TO_9T8O_JwN"
+    },
+    "webster": "mahdi"
+  },
+  "Mihrab": {
+    "definition": "A niche or marker in a mosque showing the direction of prayer towards Mecca. The prayer leader usually stands near it.",
+    "examples": [
+      "The worshippers faced the mihrab.",
+      "Blue tiles framed the arch of the mihrab."
+    ],
+    "equivalents": "Prayer niche",
+    "related": "Qiblih, Masjid",
+    "passages": [
+      "31-40",
+      "15-13"
+    ]
+  },
+  "Mi’ráj": {
+    "definition": "The ascent of Muhammad through the heavens in Islamic tradition, associated with His night journey.",
+    "examples": [
+      "The scholar gave a lecture on the Mi’ráj.",
+      "The manuscript contains a painting of the Mi’ráj."
+    ],
+    "equivalents": "Ascension, heavenly ascent",
+    "related": "Isrá, the night journey",
+    "passages": [
+      "31-41",
+      "1-19"
+    ]
+  },
+  "Mírzá": {
+    "definition": "A Persian title derived from Amír-Zádih. Before a name it commonly signals respect or education. After a name it traditionally denotes a prince.",
+    "examples": [
+      "Mírzá precedes the name of the scribe.",
+      "In ‘Abbás Mírzá, the title follows the name and indicates royal birth."
+    ],
+    "equivalents": "Mirza, Mr or prince according to position",
+    "related": "Amír, Zádih",
+    "passages": [
+      "31-42",
+      "18-8"
+    ],
+    "webster": "mirza",
+    "anis": "20.59"
+  },
+  "Mu’adhdhin": {
+    "definition": "The person who recites the adhan to call Muslims to prayer.",
+    "examples": [
+      "The mu’adhdhin began the dawn call.",
+      "From the courtyard they could hear the voice of the mu’adhdhin."
+    ],
+    "equivalents": "Muezzin, caller to prayer",
+    "related": "Adhan",
+    "passages": [
+      "31-43",
+      "2-3"
+    ],
+    "webster": "muezzin",
+    "anis": "3.15"
+  },
+  "Mustagháth": {
+    "definition": "An Arabic expression for the one called upon for help. In the Bayán its letters also have a numerical value that figures in discussions of the latest time for the Promised One’s appearance.",
+    "examples": [
+      "The students calculated the letter values of Mustagháth.",
+      "The writer discusses Mustagháth in connection with the Báb’s promise."
+    ],
+    "equivalents": "He Who is invoked, one appealed to for aid",
+    "related": "Abjad, numerical values of letters",
+    "passages": [
+      "31-46",
+      "17-8"
+    ]
+  },
+  "Nuqtih": {
+    "definition": "A point or dot. In the Báb’s writings the point from which letters are formed also serves as a symbol of the source of revelation.",
+    "examples": [
+      "The calligrapher began with a single nuqtih.",
+      "The title Nuqtih-i-Úlá is translated as the Primal Point."
+    ],
+    "equivalents": "Point, dot",
+    "related": "Primal Point, Letters of the Living",
+    "passages": [
+      "31-49"
+    ]
+  },
+  "Pahlaván": {
+    "definition": "A champion renowned for strength and courage, especially a skilled wrestler in Persian tradition.",
+    "examples": [
+      "The pahlaván demonstrated a wrestling hold.",
+      "The villagers praised their defender as a pahlaván."
+    ],
+    "equivalents": "Champion, athlete, strongman",
+    "related": "Wrestler, hero",
+    "passages": [
+      "31-50",
+      "24-31"
+    ]
+  },
+  "Qádí": {
+    "definition": "A judge who hears cases and gives rulings under Islamic law.",
+    "examples": [
+      "The qádí questioned both witnesses.",
+      "The parties brought their disagreement before the qádí."
+    ],
+    "equivalents": "Qadi, judge",
+    "related": "Muftí, religious court",
+    "passages": [
+      "31-51",
+      "21-13"
+    ],
+    "webster": "kadi"
+  },
+  "Qá’im": {
+    "definition": "An Arabic title meaning He who will arise. In Twelver Shí’ah expectation it refers to the promised return of the hidden Imám. The Báb declared that He fulfilled this expectation.",
+    "examples": [
+      "The students searched the traditions for signs of the Qá’im.",
+      "Mullá Husayn recognised the Báb as the Qá’im."
+    ],
+    "equivalents": "He Who shall arise",
+    "related": "Mihdí, Sáhibu’z-Zamán",
+    "passages": [
+      "31-52",
+      "0-22"
+    ],
+    "dictionary": {
+      "paragraph": 1343,
+      "url": "https://anis.oceanlibrary.com/doc/a-basic-bahai-dictionary-wendi-momen-general-956281#k=6tvff9BkrdK"
+    }
+  },
+  "Qalyán": {
+    "definition": "A pipe in which smoke passes through water before being drawn through a tube. Offering one could be part of receiving a guest.",
+    "examples": [
+      "The host offered his visitor a qalyán.",
+      "An attendant filled the base of the qalyán with water."
+    ],
+    "equivalents": "Water pipe, hookah, narghile",
+    "related": "Tobacco",
+    "passages": [
+      "31-53"
+    ],
+    "webster": "hookah"
+  },
+  "Qiblih": {
+    "definition": "The direction a worshipper faces in prayer. Muslims turn towards the Ka‘bah in Mecca. For Bahá’ís the Qiblih is the Shrine of Bahá’u’lláh at Bahjí.",
+    "examples": [
+      "The traveller asked which way the Qiblih lay.",
+      "The mihrab indicates the Qiblih in a mosque."
+    ],
+    "equivalents": "Qibla, direction of prayer",
+    "related": "Mihrab, obligatory prayer",
+    "passages": [
+      "31-54",
+      "21-9"
+    ]
+  },
+  "Qurbán": {
+    "definition": "A sacrifice or offering. The word also occurs in personal names and expressions of devotion.",
+    "examples": [
+      "The name Qurbán-‘Alí begins with the word for sacrifice.",
+      "In the footnote the translator explains the play on Qurbán."
+    ],
+    "equivalents": "Sacrifice, offering",
+    "related": "Devotion, self-sacrifice",
+    "passages": [
+      "31-55",
+      "21-37"
+    ]
+  },
+  "Sáhibu’z-Zamán": {
+    "definition": "A title of the hidden Twelfth Imám in Shí’ah tradition, literally the Lord of the Age.",
+    "examples": [
+      "The prayer invokes Sáhibu’z-Zamán.",
+      "The speaker used Sáhibu’z-Zamán as a title for the Qá’im."
+    ],
+    "equivalents": "Lord of the Age, Master of the Time",
+    "related": "Mihdí, Qá’im",
+    "passages": [
+      "31-56",
+      "3-31"
+    ],
+    "dictionary": {
+      "paragraph": 1411,
+      "url": "https://anis.oceanlibrary.com/doc/a-basic-bahai-dictionary-wendi-momen-general-956281#k=XwJlpFEYh5C"
+    },
+    "anis": "24.51"
+  },
+  "Shahid": {
+    "definition": "In the sense used in the glossary, someone killed for remaining faithful to a belief. The Arabic word also means witness.",
+    "examples": [
+      "The community remembered him as a shahid.",
+      "The translator gives the plural of shahid as shuhadá."
+    ],
+    "equivalents": "Martyr, witness",
+    "related": "Martyrdom, testimony",
+    "passages": [
+      "31-57"
+    ]
+  },
+  "Shaykhu’l-Islám": {
+    "definition": "A high religious office. In the Persian cities described in the book, the Sháh appointed its holder to preside over a religious court.",
+    "examples": [
+      "The case came before the Shaykhu’l-Islám.",
+      "The appointment of a new Shaykhu’l-Islám affected the city’s religious court."
+    ],
+    "equivalents": "Chief religious judge in this setting",
+    "related": "Qádí, ‘Ulamá",
+    "passages": [
+      "31-58",
+      "0-98"
+    ],
+    "anis": "22.43"
+  },
+  "Siyyid": {
+    "definition": "A title traditionally indicating descent from the Prophet Muhammad through his daughter Fátimih. It often precedes a man’s name.",
+    "examples": [
+      "The manuscript identifies the scholar as a Siyyid.",
+      "In Siyyid Kázim, the title comes before the given name."
+    ],
+    "equivalents": "Sayyid, descendant of the Prophet",
+    "related": "Lineage, honorific",
+    "passages": [
+      "31-59",
+      "0-29"
+    ],
+    "anis": "20.216"
+  },
+  "Valí-‘Ahd": {
+    "definition": "The person formally designated to succeed the ruler. In Qájár Persia this was the crown prince.",
+    "examples": [
+      "The Valí-‘Ahd held court in Tabríz.",
+      "When the Sháh died, the Valí-‘Ahd succeeded him."
+    ],
+    "equivalents": "Crown prince, heir apparent",
+    "related": "Sháh, succession",
+    "passages": [
+      "31-62",
+      "18-6"
+    ],
+    "anis": "18.9"
+  },
+  "Zádih": {
+    "definition": "A Persian word element meaning born of or descended from. It is often translated as son or child in compound titles.",
+    "examples": [
+      "In Imám-Zádih the ending indicates descent from an Imám.",
+      "The second part of Amír-Zádih is Zádih."
+    ],
+    "equivalents": "Child, offspring, descendant",
+    "related": "Imám-Zádih, Mírzá",
+    "passages": [
+      "31-63"
+    ]
+  },
+  "Vazír": {
+    "definition": "A senior minister who advises a ruler and helps administer the state. The Grand Vazír was the chief minister.",
+    "examples": [
+      "The Sháh summoned his vazír to court.",
+      "The Grand Vazír sent instructions to the provincial governors."
+    ],
+    "equivalents": "Vizier, minister of state",
+    "related": "Grand Vazír, chief minister",
+    "passages": [
+      "0-55",
+      "5-1"
+    ],
+    "webster": "vizier",
+    "anis": "5.16"
+  },
+  "Taríkh-i-Jadíd": {
+    "definition": "The New History, a Persian account of the Báb and His followers by Mírzá Husayn of Hamadán. Edward G. Browne translated it into English.",
+    "examples": [
+      "The footnote quotes the Taríkh-i-Jadíd.",
+      "The reader compared Nabíl’s version of the event with the Taríkh-i-Jadíd."
+    ],
+    "equivalents": "The New History",
+    "related": "Chronicle, Bábí history",
+    "passages": [
+      "29-7",
+      "32-73"
+    ]
+  },
+  "Mír": {
+    "definition": "A shortened form of Amír used as a title before a name. In Persian usage it can also mark descent from the Prophet Muhammad.",
+    "examples": [
+      "The list records the name Mír Abu’l-Qásim.",
+      "The scribe placed Mír before the scholar’s given name."
+    ],
+    "equivalents": "Mir, a form of Amír",
+    "related": "Amír, Siyyid",
+    "passages": [
+      "20-43",
+      "20-161"
+    ],
+    "anis": "24.31"
+  },
+  "Ustád": {
+    "definition": "A title of respect for a teacher, an expert or a master craftsman. In a list of names it can signal skill in a trade.",
+    "examples": [
+      "The apprentice learned the craft from an ustád.",
+      "In the name Ustád Ja’far, the first word is a title of respect."
+    ],
+    "equivalents": "Master, teacher, expert",
+    "related": "Craftsman, instructor",
+    "passages": [
+      "20-167",
+      "20-170"
+    ]
+  },
+  "Dalá’il-i-Sab‘ih": {
+    "definition": "The Seven Proofs, a work in which the Báb offers arguments for recognising His mission. There are Persian and Arabic versions.",
+    "examples": [
+      "The appendix lists the Dalá’il-i-Sab‘ih among the Báb’s works.",
+      "The group studied an argument from the Persian Dalá’il-i-Sab‘ih."
+    ],
+    "equivalents": "The Seven Proofs",
+    "related": "Proof, religious treatise",
+    "passages": [
+      "25-13",
+      "25-21"
+    ],
+    "dictionary": {
+      "paragraph": 482,
+      "url": "https://anis.oceanlibrary.com/doc/a-basic-bahai-dictionary-wendi-momen-general-956281#k=c7EAiK9Rfy_"
+    },
+    "anis": "25.13"
+  },
+  "Sha’bán": {
+    "definition": "The eighth month of the Islamic lunar year, between Rajab and Ramadán.",
+    "examples": [
+      "The caravan departed in Sha’bán.",
+      "The family prepared for the fast as Sha’bán drew to a close."
+    ],
+    "equivalents": "Sha‘ban",
+    "related": "Rajab, Ramadán",
+    "passages": [
+      "7-15",
+      "17-1"
+    ]
+  },
+  "Valí": {
+    "definition": "An Arabic word meaning guardian, protector or close friend. It also occurs as a given name and as part of longer names and titles.",
+    "examples": [
+      "Valí is a personal name in the list of companions.",
+      "In Valí-‘Ahd, Valí forms part of the title for the heir to the throne."
+    ],
+    "equivalents": "Walí, guardian, protector",
+    "related": "Valí-‘Ahd",
+    "passages": [
+      "32-558"
+    ]
+  },
+  "Kashfu’l-Ghitá": {
+    "definition": "A work begun by Mírzá Abu’l-Fadl and completed by Mírzá Mahdí Gulpáygání in defence of the Bahá’í Faith. The translator cites it for details of early Bábí history.",
+    "examples": [
+      "A note on the father of Quddús cites the Kashfu’l-Ghitá.",
+      "The Kashfu’l-Ghitá appears among the translator’s sources."
+    ],
+    "equivalents": "The Uncovering of the Veil",
+    "related": "Historical source, defence of the Faith",
+    "passages": [
+      "29-24",
+      "32-82"
+    ]
+  },
+  "Qájár": {
+    "definition": "The name of the dynasty that ruled Persia from the late eighteenth century until 1925. It also describes that period or a member of the dynasty.",
+    "examples": [
+      "The Báb lived during the Qájár period.",
+      "Násiri’d-Dín Sháh was a Qájár monarch."
+    ],
+    "equivalents": "Qajar, Kadjar",
+    "related": "Persian dynasty, Sháh",
+    "passages": [
+      "0-48",
+      "0-53"
+    ]
+  },
+  "Sardár": {
+    "definition": "A title for a military commander or chief. It can also form part of a longer honorific attached to a name.",
+    "examples": [
+      "The sardár directed the cavalry.",
+      "The title Sardár follows the officer’s name in the account."
+    ],
+    "equivalents": "Commander, chief, sardar",
+    "related": "Amír, military rank",
+    "passages": [
+      "25-5",
+      "26-36"
+    ]
+  },
+  "Ramadán": {
+    "definition": "The ninth month of the Islamic lunar calendar. During it, Muslims who are required to fast abstain from food and drink from dawn to sunset.",
+    "examples": [
+      "The family broke the fast together each evening of Ramadán.",
+      "The end of Ramadán is marked by the festival of ‘Ídu’l-Fitr."
+    ],
+    "equivalents": "Ramadan",
+    "related": "Fasting, Sha’bán",
+    "passages": [
+      "6-5",
+      "15-11"
+    ],
+    "webster": "ramadan",
+    "anis": "25.19"
+  },
+  "Rabí’u’l-Avval": {
+    "definition": "The third month of the Islamic lunar calendar. The name means the first Rabí‘ and distinguishes it from the following month.",
+    "examples": [
+      "The letter is dated the first of Rabí’u’l-Avval.",
+      "Rabí’u’l-Avval follows Safar in the calendar."
+    ],
+    "equivalents": "Rabi al-Awwal, first Rabí‘",
+    "related": "Rabí’u’th-Thání",
+    "passages": [
+      "8-13",
+      "9-45"
+    ]
+  },
+  "Rabí’u’th-Thání": {
+    "definition": "The fourth month of the Islamic lunar calendar. It is the second of the two months called Rabí‘.",
+    "examples": [
+      "The journey continued into Rabí’u’th-Thání.",
+      "The chronicler gives a date in Rabí’u’th-Thání without naming the year."
+    ],
+    "equivalents": "Rabi al-Thani, Rabi al-Akhir",
+    "related": "Rabí’u’l-Avval",
+    "passages": [
+      "11-3",
+      "12-3"
+    ],
+    "anis": "11.3"
+  },
+  "Kitáb-i-Íqán": {
+    "definition": "The Book of Certitude, written by Bahá’u’lláh in Baghdad in response to questions from an uncle of the Báb. It explains how people can recognise God’s Messengers and interpret the signs of their coming.",
+    "examples": [
+      "The translator quotes the Kitáb-i-Íqán in a footnote.",
+      "The group studied the meaning of resurrection in the Kitáb-i-Íqán."
+    ],
+    "equivalents": "Book of Certitude, Íqán",
+    "related": "Prophecy, interpretation",
+    "passages": [
+      "20-57",
+      "20-215"
+    ],
+    "dictionary": {
+      "paragraph": 962,
+      "url": "https://anis.oceanlibrary.com/doc/a-basic-bahai-dictionary-wendi-momen-general-956281#k=ea8gLvyWuJv"
+    }
+  },
+  "Sunní": {
+    "definition": "A Muslim belonging to the largest branch of Islám, or an adjective describing that tradition. Sunní Muslims recognise the first four caliphs as legitimate successors to Muhammad in leading the community.",
+    "examples": [
+      "The traveller studied with a Sunní scholar.",
+      "The historian compared Sunní and Shí’ah accounts of succession."
+    ],
+    "equivalents": "Sunni, adherent of Sunni Islam",
+    "related": "Sunnís, caliphate",
+    "passages": [
+      "13-2",
+      "13-21"
+    ],
+    "anis": "15.7"
+  },
+  "Sunnís": {
+    "definition": "The plural of Sunní. It refers to members of the branch of Islám that recognises the leadership of the early caliphs, beginning with Abú Bakr.",
+    "examples": [
+      "The article explains how Sunnís understand the caliphate.",
+      "Sunnís and Shí’ahs share the Qur’án as their sacred scripture."
+    ],
+    "equivalents": "Sunni Muslims",
+    "related": "Sunní, Shí’ah",
+    "passages": [
+      "0-23",
+      "0-24"
+    ]
+  },
+  "Sultán": {
+    "definition": "A title of sovereignty in several Muslim states. In Ottoman history it designates the reigning monarch. It can also occur in a personal name.",
+    "examples": [
+      "The Sultán issued a decree from the capital.",
+      "The province belonged to the dominions of the Ottoman Sultán."
+    ],
+    "equivalents": "Sultan, sovereign, ruler",
+    "related": "Sháh, Páshá",
+    "passages": [
+      "0-9",
+      "13-2"
+    ],
+    "webster": "sultan"
+  },
+  "Kitáb-i-Aqdas": {
+    "definition": "The Most Holy Book, Bahá’u’lláh’s principal book of laws, revealed in ‘Akká around 1873. It addresses worship, personal conduct and the organisation of community life.",
+    "examples": [
+      "The Kitáb-i-Aqdas sets out the law of obligatory prayer.",
+      "A note directs readers to a passage in the Kitáb-i-Aqdas."
+    ],
+    "equivalents": "Most Holy Book, Aqdas",
+    "related": "Bahá’í law, ordinances",
+    "passages": [
+      "10-3",
+      "32-180"
+    ],
+    "dictionary": {
+      "paragraph": 953,
+      "url": "https://anis.oceanlibrary.com/doc/a-basic-bahai-dictionary-wendi-momen-general-956281#k=mLoHQw9HPOn"
+    }
+  },
+  "Qayyúmu’l-Asmá’": {
+    "definition": "The Báb’s commentary on the Qur’án’s Súrih of Joseph. He revealed its opening chapter in the presence of Mullá Husayn on the night of His declaration in Shíráz in 1844.",
+    "examples": [
+      "Mullá Husayn heard the opening chapter of the Qayyúmu’l-Asmá’.",
+      "Copies of the Qayyúmu’l-Asmá’ circulated among the early believers."
+    ],
+    "equivalents": "Commentary on the Súrih of Joseph, Ahsánu’l-Qisás",
+    "related": "Bábí scripture",
+    "passages": [
+      "0-75",
+      "3-16"
+    ],
+    "dictionary": {
+      "paragraph": 1526,
+      "url": "https://anis.oceanlibrary.com/doc/a-basic-bahai-dictionary-wendi-momen-general-956281#k=aUpOQL9RVJR"
+    }
+  },
+  "Ridván": {
+    "definition": "An Arabic word for divine good pleasure, also used for paradise. It names gardens in Baghdad and ‘Akká and the twelve-day Bahá’í festival commemorating Bahá’u’lláh’s declaration in Baghdad in 1863.",
+    "examples": [
+      "The gardener tended the Ridván near ‘Akká.",
+      "The community gathered on the first day of Ridván."
+    ],
+    "equivalents": "Divine good pleasure, paradise",
+    "related": "Garden of Ridván, Festival of Ridván",
+    "passages": [
+      "0-77"
+    ],
+    "dictionary": {
+      "paragraph": 744,
+      "url": "https://anis.oceanlibrary.com/doc/a-basic-bahai-dictionary-wendi-momen-general-956281#k=OD9ZJTLbW19"
+    }
+  },
+  "apostasy": {
+    "definition": "The abandonment or renunciation of a religious faith. An accusation of apostasy reflects the judgement of the accuser and may differ from the person’s own understanding.",
+    "examples": [
+      "The court heard a charge of apostasy.",
+      "His accusers regarded acceptance of the new teaching as apostasy."
+    ],
+    "equivalents": "Renunciation of faith, religious defection",
+    "related": "Apostate, recantation",
+    "passages": [
+      "32-638"
+    ],
+    "webster": "apostasy"
+  },
+  "ecclesiastical": {
+    "definition": "Relating to religious institutions, their officials or their authority. The translator sometimes uses this English word for Muslim religious bodies.",
+    "examples": [
+      "The case came before an ecclesiastical court.",
+      "The historian distinguishes civil officials from ecclesiastical authorities."
+    ],
+    "equivalents": "Clerical, religious",
+    "related": "Clergy, religious authority",
+    "passages": [
+      "0-63",
+      "0-64"
+    ],
+    "webster": "ecclesiastical",
+    "anis": "10.6"
+  },
+  "caliphate": {
+    "definition": "The office or rule of a caliph, a successor to Muhammad in the leadership of the Muslim community. It can also mean the territories under that rule.",
+    "examples": [
+      "The chapter discusses succession to the caliphate.",
+      "Baghdad became a centre of learning under the Abbasid caliphate."
+    ],
+    "equivalents": "Rule of a caliph",
+    "related": "Khalífih, Imámate",
+    "passages": [
+      "27-12",
+      "32-661"
+    ],
+    "webster": "caliphate"
+  },
+  "dispensation": {
+    "definition": "In religious history, the period and teachings associated with a divine Messenger. In the phrase dispensations of Providence, it means the ways God orders events.",
+    "examples": [
+      "The author describes the beginning of the Bábí Dispensation.",
+      "The narrator attributes the unexpected turn of events to the dispensations of Providence."
+    ],
+    "equivalents": "Religious era, divine ordering",
+    "related": "Revelation, advent",
+    "passages": [
+      "0-37",
+      "0-40"
+    ],
+    "dictionary": {
+      "paragraph": 307,
+      "url": "https://anis.oceanlibrary.com/doc/a-basic-bahai-dictionary-wendi-momen-general-956281#k=fXYNvy7aDLG"
+    },
+    "webster": "dispensation"
+  },
+  "omnipotence": {
+    "definition": "Unlimited power, especially God’s power to accomplish His will.",
+    "examples": [
+      "The prayer affirms the omnipotence of God.",
+      "The speaker contrasted human weakness with divine omnipotence."
+    ],
+    "equivalents": "Almighty power, unlimited might",
+    "related": "Omnipotent, all-powerful",
+    "passages": [
+      "2-22",
+      "8-20"
+    ],
+    "webster": "omnipotence",
+    "anis": "24.36"
+  },
+  "perverse": {
+    "definition": "Wilfully resistant to what is reasonable or right. In this account it often signals the author’s strong disapproval.",
+    "examples": [
+      "The writer calls the refusal to examine the evidence perverse.",
+      "It seemed perverse to punish the person who had helped them."
+    ],
+    "equivalents": "Wilfully contrary, obstinate",
+    "related": "Perversity, stubbornness",
+    "passages": [
+      "1-1",
+      "1-8"
+    ],
+    "webster": "perverse"
+  },
+  "regeneration": {
+    "definition": "A process of becoming spiritually or morally renewed. It can describe a change in one person or in a whole community.",
+    "examples": [
+      "The teacher spoke of the regeneration of the individual.",
+      "The reformers hoped that education would bring about social regeneration."
+    ],
+    "equivalents": "Renewal, rebirth, revival",
+    "related": "Transformation, reform",
+    "passages": [
+      "1-1",
+      "19-62"
+    ],
+    "webster": "regeneration"
+  },
+  "decadent": {
+    "definition": "Showing signs of decline in energy, standards or moral life. In historical writing the word usually expresses a judgement about a society or institution.",
+    "examples": [
+      "The author describes the royal court as decadent.",
+      "The critic saw the neglected schools as signs of a decadent administration."
+    ],
+    "equivalents": "Declining, deteriorating",
+    "related": "Decay, decline",
+    "passages": [
+      "1-1"
+    ],
+    "webster": "decadent"
+  },
+  "persecution": {
+    "definition": "Persistent mistreatment of people because of their beliefs, identity or membership in a group.",
+    "examples": [
+      "The family left the town to escape religious persecution.",
+      "The memoir records a period of persecution against the Bábís."
+    ],
+    "equivalents": "Oppression, systematic harassment",
+    "related": "Intolerance, repression",
+    "passages": [
+      "0-27",
+      "0-29"
+    ],
+    "webster": "persecution",
+    "anis": "9.35"
+  },
+  "pilgrimage": {
+    "definition": "A journey to a sacred place made as an act of devotion.",
+    "examples": [
+      "The Báb undertook a pilgrimage to Mecca.",
+      "The family returned from pilgrimage with news from Karbilá."
+    ],
+    "equivalents": "Sacred journey, devotional journey",
+    "related": "Pilgrim, Hajj, shrine",
+    "passages": [
+      "1-8",
+      "2-8"
+    ],
+    "dictionary": {
+      "paragraph": 686,
+      "url": "https://anis.oceanlibrary.com/doc/a-basic-bahai-dictionary-wendi-momen-general-956281#k=gjXQhk1IGh8"
+    },
+    "webster": "pilgrimage",
+    "anis": "3.42"
+  },
+  "Yá": {
+    "definition": "An Arabic word used to address or call upon someone directly. In prayers it often introduces a name or attribute of God.",
+    "examples": [
+      "Yá begins the invocation Yá Alláh.",
+      "The translator renders Yá as O when a prayer addresses God."
+    ],
+    "equivalents": "O, used in direct address",
+    "related": "Invocation, vocative",
+    "passages": [
+      "3-39",
+      "16-5"
+    ],
+    "anis": "24.51"
+  },
+  "Jamádiyu’l-Avval": {
+    "definition": "The fifth month of the Islamic lunar year. The Báb’s declaration is dated to the eve of its fifth day in 1260 A.H.",
+    "examples": [
+      "The account places the meeting in Jamádiyu’l-Avval.",
+      "The fifth of Jamádiyu’l-Avval fell in May in 1844."
+    ],
+    "equivalents": "Jumada al-Awwal, first Jumada",
+    "related": "Jamádiyu’th-Thání",
+    "passages": [
+      "3-12",
+      "3-13"
+    ],
+    "anis": "25.12"
+  },
+  "Alláh-u-Akbar": {
+    "definition": "An Arabic declaration of God’s greatness, often translated as God is greatest. It is recited in the Muslim call to prayer and in daily prayers.",
+    "examples": [
+      "The call to prayer begins with Alláh-u-Akbar.",
+      "The worshipper raised his hands and said Alláh-u-Akbar."
+    ],
+    "equivalents": "God is greatest, God is greater",
+    "related": "Takbír, Adhan",
+    "passages": [
+      "1-6",
+      "12-13"
+    ],
+    "anis": "24.52"
+  },
+  "Muftí": {
+    "definition": "A Muslim jurist qualified to give a legal opinion in response to a question. Such an opinion is called a fatwá.",
+    "examples": [
+      "The merchant asked a muftí about a contract.",
+      "The muftí issued a written opinion on the question."
+    ],
+    "equivalents": "Islamic legal adviser, jurisconsult",
+    "related": "Fatwá, Qádí",
+    "passages": [
+      "3-47",
+      "32-101"
+    ],
+    "webster": "mufti"
+  },
+  "Páshá": {
+    "definition": "An Ottoman title of high civil or military rank, often placed after the name of a governor or senior commander.",
+    "examples": [
+      "The governor bore the title Páshá.",
+      "In Najíb Páshá, the second word indicates rank."
+    ],
+    "equivalents": "Pasha",
+    "related": "Governor, general",
+    "passages": [
+      "20-234",
+      "32-53"
+    ],
+    "webster": "pasha",
+    "anis": "20.237"
+  },
+  "Khájih": {
+    "definition": "A Persian title of respect, historically used for a master, notable or merchant. In the Nayríz account, Khájih also forms part of the name of a fort.",
+    "examples": [
+      "Khájih precedes Kázim in the list of names.",
+      "The defenders gathered at the fort of Khájih."
+    ],
+    "equivalents": "Khwaja, master, sir",
+    "related": "Honorific, notable",
+    "passages": [
+      "22-51",
+      "22-33"
+    ],
+    "anis": "22.49"
+  },
+  "Árafih": {
+    "definition": "The ninth day of the last month of the Islamic year, Dhi’l-Hijjih. Pilgrims gather at ‘Arafát near Mecca. The narrative also describes devotional visits to Karbilá on this day.",
+    "examples": [
+      "The pilgrims spent the day of Árafih at ‘Arafát.",
+      "The Siyyid planned to reach Karbilá before Árafih."
+    ],
+    "equivalents": "Day of Arafah, ‘Arafat Day",
+    "related": "Hajj, pilgrimage",
+    "passages": [
+      "2-12",
+      "2-24"
+    ]
+  },
+  "Dhi’l-Qádih": {
+    "definition": "The eleventh month of the Islamic lunar year, one of its four sacred months. It immediately precedes the month of the Hajj.",
+    "examples": [
+      "The party left home in Dhi’l-Qádih.",
+      "The travellers spent the last days of Dhi’l-Qádih on the road."
+    ],
+    "equivalents": "Dhu al-Qa‘dah",
+    "related": "Dhi’l-Hijjih, Hajj",
+    "passages": [
+      "2-24",
+      "19-25"
+    ]
+  },
+  "Jamádiyu’th-Thání": {
+    "definition": "The sixth month of the Islamic lunar calendar, the second of the two months named Jumada. It comes immediately before Rajab.",
+    "examples": [
+      "The diary resumes in Jamádiyu’th-Thání.",
+      "The scribe dated the letter to the middle of Jamádiyu’th-Thání."
+    ],
+    "equivalents": "Jumada al-Thani, Jumada al-Akhirah",
+    "related": "Jamádiyu’l-Avval, Rajab",
+    "passages": [
+      "19-44",
+      "20-25"
+    ],
+    "anis": "20.48"
+  },
+  "hadíth": {
+    "definition": "A report of a saying, action or approval of Muhammad. Shí’ah collections also preserve reports from the Imáms. A report commonly includes a chain of transmitters.",
+    "examples": [
+      "The scholar quoted a hadíth about the promised Qá’im.",
+      "The students examined who had transmitted the hadíth."
+    ],
+    "equivalents": "Hadith, transmitted tradition",
+    "related": "Narrator, chain of transmission",
+    "passages": [
+      "32-105",
+      "32-165"
+    ]
+  },
+  "Imámate": {
+    "definition": "The office and authority of an Imám. In Shí’ah theology it also means the doctrine of divinely appointed leadership after Muhammad.",
+    "examples": [
+      "The two scholars debated the doctrine of the Imámate.",
+      "The account places the beginning of ‘Alí’s Imámate after Muhammad’s death."
+    ],
+    "equivalents": "Imamate, leadership of the Imám",
+    "related": "Imám, succession, caliphate",
+    "passages": [
+      "0-82",
+      "0-94"
+    ],
+    "dictionary": {
+      "paragraph": 1458,
+      "url": "https://anis.oceanlibrary.com/doc/a-basic-bahai-dictionary-wendi-momen-general-956281#k=HA57msqTXMC"
+    }
+  },
+  "Khalífih": {
+    "definition": "An Arabic title meaning successor or deputy. In the historical passages it refers to a caliph, a ruler who claimed succession to Muhammad in leading the Muslim community.",
+    "examples": [
+      "The footnote names the Khalífih Ma’mun.",
+      "The Khalífih appointed a governor to administer the province."
+    ],
+    "equivalents": "Caliph, successor, deputy",
+    "related": "Caliphate",
+    "passages": [
+      "0-82",
+      "0-88"
+    ],
+    "webster": "caliph"
+  },
+  "Súfí": {
+    "definition": "A practitioner of Sufism, the mystical tradition within Islám. Súfís seek closeness to God through disciplines such as prayer and remembrance, often under a teacher.",
+    "examples": [
+      "The traveller met a Súfí on the road.",
+      "The poem draws on Súfí imagery of the lover and the beloved."
+    ],
+    "equivalents": "Sufi, Muslim mystic",
+    "related": "Sufism, dervish",
+    "passages": [
+      "1-2",
+      "1-5"
+    ],
+    "webster": "sufi"
+  },
+  "Ahsánu’l-Qisás": {
+    "definition": "An Arabic phrase meaning the best of stories, associated with the Qur’án’s account of Joseph. In this narrative it is another title for the Báb’s Qayyúmu’l-Asmá’.",
+    "examples": [
+      "Táhirih received a copy of the Ahsánu’l-Qisás.",
+      "The reader found the same work listed under Ahsánu’l-Qisás and Qayyúmu’l-Asmá’."
+    ],
+    "equivalents": "The Best of Stories, Qayyúmu’l-Asmá’",
+    "related": "Súrih of Joseph",
+    "passages": [
+      "2-9",
+      "32-101"
+    ],
+    "dictionary": {
+      "paragraph": 1526,
+      "url": "https://anis.oceanlibrary.com/doc/a-basic-bahai-dictionary-wendi-momen-general-956281#k=aUpOQL9RVJR"
+    },
+    "anis": "2.10"
+  },
+  "Bálá-Sarí": {
+    "definition": "A name for worshippers who prayed near the head of the tomb of the Imám Husayn at Karbilá. Nabíl contrasts their practice with that of the Shaykhís, who kept to the foot of the tomb out of reverence.",
+    "examples": [
+      "The Bálá-Sarí prayed near the head of the tomb.",
+      "Nabíl explains the origin of the term Bálá-Sarí through a custom at the shrine."
+    ],
+    "equivalents": "Those at the head of the tomb",
+    "related": "Shaykhí, shrine etiquette",
+    "passages": [
+      "3-40",
+      "3-39"
+    ],
+    "anis": "3.41"
+  },
+  "Khasá’il-i-Sab‘ih": {
+    "definition": "The Seven Qualifications, a short work in which the Báb set out practices for His followers. He entrusted a copy to Quddús to take to Shíráz.",
+    "examples": [
+      "Quddús brought the Khasá’il-i-Sab‘ih to Shíráz.",
+      "One instruction in the Khasá’il-i-Sab‘ih concerned the call to prayer."
+    ],
+    "equivalents": "The Seven Qualifications",
+    "related": "Adhan, Bábí observances",
+    "passages": [
+      "8-1",
+      "8-3"
+    ],
+    "anis": "8.3"
+  }
+}

@@ -1,4 +1,5 @@
 "use client";
+import TermEntry from "./term-entry";
 import { groups, groupFor } from "./prominence";
 import { useExit } from "./use-exit";
 import { useMemo, useState, useEffect, useRef } from "react";
@@ -227,9 +228,13 @@ export default function Directory({ mode, counts }: DirectoryProps) {
                   {heading} · Index PDF, p. {page}
                 </div>
               ))}
-              <div className="entry">
-                {writing(selected.mode, selected.key)}
-              </div>
+              {selected.mode === "Definition" ? (
+                <TermEntry term={selected.key} />
+              ) : (
+                <div className="entry">
+                  {writing(selected.mode, selected.key)}
+                </div>
+              )}
             </>
           )}
         </div>

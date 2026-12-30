@@ -1,4 +1,5 @@
 "use client";
+import TermEntry from "./term-entry";
 import {
   useLayoutEffect,
   useEffect,
@@ -523,9 +524,13 @@ export default function Reader() {
                     ))}
                   </div>
                 )}
-                <div className="entry">
-                  {entry(panel.mode, panel.key) || "WIP"}
-                </div>
+                {panel.mode === "Definition" ? (
+                  <TermEntry term={panel.key} go={go} />
+                ) : (
+                  <div className="entry">
+                    {entry(panel.mode, panel.key) || "WIP"}
+                  </div>
+                )}
               </>
             )}
           </div>
