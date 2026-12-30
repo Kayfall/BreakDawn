@@ -25,7 +25,7 @@ The test command checks the book structure, 661 numbered footnotes, study entry 
 
 ## Write your study material
 
-Edit [content/study.json](content/study.json). Leave the source text in [content/book.json](content/book.json) separate. Missing entries display WIP. For example, the following fields can replace the four empty objects in the study file.
+Edit [content/study.json](content/study.json). Leave the source text in [content/book.json](content/book.json) separate. Term definitions use the glossary drafts below unless you supply your own writing. Other missing entries display WIP. For example, the following fields can replace the four empty objects in the study file.
 
 ```json
 {
@@ -46,6 +46,14 @@ Edit [content/study.json](content/study.json). Leave the source text in [content
 - Use [content/contexts.json](content/contexts.json) to disambiguate existing highlights. A section number applies to that section. A paragraph ID overrides it for one paragraph. Map the exact matched label without a possessive ending to the profile key, or supply an ordered list of keys for multiple people in the same paragraph. For example, in 1-14 the name ‘Alí refers to two people. Contextual labels are searchable without becoming global aliases.
 - Breakdown is available for narrative paragraphs through the epilogue. The pane sits alongside the reader or below it on phones. Adjust the frontMatter set and hasBreakdown in app/study.ts to change exclusions.
 - The text was extracted from the supplied 2024 eBook version 2 PDF using its outline and layout. PDF line wraps, tables, paragraph boundaries, spellings and automatic name classifications need editorial review. The generated Contents replaces the printed contents. Original source notes appear via superscript numbers and are distinct from study material. The chapter banner adapts the supplied green-and-gold sunrise design.
+
+## Reviewing the glossary
+
+[content/glossary.json](content/glossary.json) contains original study drafts for all 125 Terms entries. Each uses the exact catalogue key and includes a contextual definition, two illustrative sentences, equivalents, related vocabulary and reader paragraph IDs. The example sentences are newly written and are not quotations. Equivalents include alternate spellings and translations when a title has no synonym. Review these editorial glosses before treating them as authoritative.
+
+Edit a draft directly to retain its layout, or add a non-WIP plain-text definition to [content/study.json](content/study.json) to replace the whole entry in both drawers. Removing the override restores the draft. Update passage IDs if the book is resegmented. Run `npm test` after edits.
+
+Sources consulted include the supplied edition of *The Dawn-Breakers* (especially its glossary and footnotes), [Nabíl’s narrative on Anís](https://anis.oceanlibrary.com/doc/the-dawn-breakers-nabil-zarandi-21308), [Wendi Momen, ed., A Basic Bahá’í Dictionary on Anís](https://anis.oceanlibrary.com/doc/a-basic-bahai-dictionary-wendi-momen-general-956281) and [Webster’s English Dictionary](https://github.com/matthewreagan/WebstersEnglishDictionary) via the websters-english-dictionary 2.0.0 data. Webster’s historical spellings sometimes differ from those in the book. The lunar month sequence was cross-checked against [moment-hijri 3.0.0](https://www.npmjs.com/package/moment-hijri/v/3.0.0). References are for further reading. No external lookup or API key is needed at runtime.
 
 ## Reviewing the people index
 

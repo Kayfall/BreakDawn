@@ -208,3 +208,35 @@ assert.deepEqual(
   [49, 49, 121, 195, 326],
 );
 console.log("Checked narrative paragraph groups.");
+
+import glossary from "./content/glossary.json" with { type: "json" };
+const terms = directory
+  .filter((item) => item.mode === "Definition")
+  .map((item) => item.key);
+assert.deepEqual(Object.keys(glossary).sort(), terms.sort());
+for (const [term, draft] of Object.entries(glossary)) {
+  assert(draft.definition && draft.equivalents && draft.related, term);
+  assert(
+    new Set(draft.examples).size >= 2 && draft.examples.every((x) => x.trim()),
+    term,
+  );
+  assert(draft.passages.length, term);
+  for (const id of draft.passages) {
+    const [s, n] = id.split("-").map(Number);
+    const paragraph = book[s]?.paragraphs[n - 1];
+    assert(
+      paragraph &&
+        (annotate(paragraph, id).some(
+          ({ detail }) => detail?.mode === "Definition" && detail.key === term,
+        ) ||
+          paragraph.includes(term)),
+      term + " " + id,
+    );
+  }
+  if (draft.dictionary)
+    assert(
+      draft.dictionary.url.startsWith("https://anis.oceanlibrary.com/doc/"),
+      term,
+    );
+}
+console.log("Checked glossary drafts, examples and passage references.");
