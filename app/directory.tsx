@@ -1,17 +1,38 @@
 "use client";
+import { groups, groupFor } from "./prominence";
 import { useExit } from "./use-exit";
-import { useState, useEffect, useRef } from "react";
+import { useMemo, useState, useEffect, useRef } from "react";
 import { ArrowLeft, ArrowUpRight, Search, X } from "lucide-react";
 import IndexLinks, { indexes } from "./index-links";
 import { rankLabels } from "./search";
-import { directory, fold, writing, type Item } from "./catalog";
+import {
+  searchableNames,
+  directory,
+  fold,
+  writing,
+  type Item,
+} from "./catalog";
 const categories = Array.from(new Set(directory.flatMap((item) => item.tags)));
 const sorted = directory
   .slice()
   .sort((a, b) => fold(a.key).localeCompare(fold(b.key), "en"));
-export default function Directory({ mode }: { mode: Item["mode"] }) {
+type DirectoryProps =
+  | { mode: "Profile"; counts: Record<string, number> }
+  | { mode: Exclude<Item["mode"], "Profile">; counts?: never };
+
+export default function Directory({ mode, counts }: DirectoryProps) {
+  const [group, setGroup] = useState("");
+  const totals = useMemo(() => {
+    const result = new Map<string, number>();
+    for (const count of Object.values(counts ?? {})) {
+      const label = groupFor(count).label;
+      result.set(label, (result.get(label) ?? 0) + 1);
+    }
+    return result;
+  }, [counts]);
   const [theme, tint] = useState("Paper"),
     [query, setQuery] = useState(""),
+    [indexed, setIndexed] = useState(false),
     [tag, setTag] = useState(""),
     [requested, select] = useState<Item>();
   const [selected, exit] = useExit(requested);
@@ -29,8 +50,17 @@ export default function Directory({ mode }: { mode: Item["mode"] }) {
   const { title, heading } = indexes[mode];
   const rank = rankLabels(query);
   const items = sorted
-    .filter((item) => item.mode === mode && (!tag || item.tags.includes(tag)))
-    .map((item) => ({ item, score: rank([item.key, ...item.aliases]) }))
+    .filter(
+      (item) =>
+        item.mode === mode &&
+        (!group || (counts && groupFor(counts[item.key]).label === group)) &&
+        (!indexed || item.indexEntries?.length) &&
+        (!tag || item.tags.includes(tag)),
+    )
+    .map((item) => ({
+      item,
+      score: rank(searchableNames(item)),
+    }))
     .filter((hit) => Number.isFinite(hit.score))
     .sort((a, b) => a.score - b.score)
     .map((hit) => hit.item);
@@ -67,21 +97,75 @@ export default function Directory({ mode }: { mode: Item["mode"] }) {
           />
         </label>
         {people && (
-          <div className="flex flex-wrap gap-2">
-            {["", ...categories].map((t) => (
+          <>
+            <fieldset className="my-5">
+              <legend className="mb-2 text-sm font-semibold">
+                Narrative appearances
+              </legend>
+              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2">
+                {[{ label: "", range: "Any frequency" }, ...groups].map(
+                  ({ label, range }) => (
+                    <button
+                      key={label}
+                      type="button"
+                      className="figure-filter"
+                      aria-pressed={group === label}
+                      onClick={() => setGroup(label)}
+                    >
+                      <span className="text-lg">
+                        {label
+                          ? (totals.get(label) ?? 0)
+                          : Object.keys(counts).length}
+                      </span>
+                      <span>{label || "All figures"}</span>
+                      <span className="text-xs font-normal">{range}</span>
+                    </button>
+                  ),
+                )}
+              </div>
+            </fieldset>
+            <div className="flex flex-wrap gap-2">
               <button
-                key={t}
+                type="button"
                 className="chip"
-                aria-pressed={tag === t}
-                onClick={() => setTag(t)}
+                aria-pressed={indexed}
+                onClick={() => setIndexed(!indexed)}
               >
-                {t || "All"}
+                In the book index
               </button>
-            ))}
-          </div>
+              {["", ...categories].map((t) => (
+                <button
+                  key={t}
+                  className="chip"
+                  aria-pressed={tag === t}
+                  onClick={() => setTag(t)}
+                >
+                  {t || "All roles"}
+                </button>
+              ))}
+            </div>
+          </>
         )}
         <div role="status" className="my-6 text-sm">
-          {items.length} {people ? "profiles" : title.toLowerCase()}
+          {items.length}{" "}
+          {people
+            ? items.length === 1
+              ? "profile"
+              : "profiles"
+            : title.toLowerCase()}
+          {people && (group || tag || indexed || query) && (
+            <button
+              className="ml-4 underline"
+              onClick={() => {
+                setGroup("");
+                setTag("");
+                setIndexed(false);
+                setQuery("");
+              }}
+            >
+              Clear filters
+            </button>
+          )}
         </div>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {items.map((item) => (
@@ -94,6 +178,9 @@ export default function Directory({ mode }: { mode: Item["mode"] }) {
             >
               <ArrowUpRight className="float-right" size={17} />
               {item.key}
+              {item.fullName && (
+                <span className="full-name">{item.fullName}</span>
+              )}
               {people && (
                 <div className="tags">
                   {item.tags.map((t) => (
@@ -127,11 +214,19 @@ export default function Directory({ mode }: { mode: Item["mode"] }) {
           {selected && (
             <>
               <h3>{selected.key}</h3>
+              {selected.fullName && (
+                <div className="full-name">{selected.fullName}</div>
+              )}
               <div className="tags">
                 {selected.tags.map((t) => (
                   <span key={t}>{t}</span>
                 ))}
               </div>
+              {selected.indexEntries?.map(({ heading, page }) => (
+                <div className="mt-3 text-sm" key={heading}>
+                  {heading} · Index PDF, p. {page}
+                </div>
+              ))}
               <div className="entry">
                 {writing(selected.mode, selected.key)}
               </div>

@@ -110,3 +110,101 @@ for (const [query, label] of [
   assert(Number.isFinite(rankLabels(query)([label])));
 }
 console.log("Checked tolerant search, ranking and highlights.");
+
+import contexts from "./content/contexts.json" with { type: "json" };
+const profiles = new Set(
+  directory.filter((x) => x.mode === "Profile").map((x) => x.key),
+);
+const at = (id) => {
+  const [section, n] = id.split("-").map(Number);
+  return annotate(book[section].paragraphs[n - 1], id);
+};
+for (const [scope, overrides] of Object.entries(contexts)) {
+  const ids = scope.includes("-")
+    ? [scope]
+    : book[Number(scope)].paragraphs.map((_, i) => scope + "-" + (i + 1));
+  const matches = ids.flatMap(at);
+  for (const [label, target] of Object.entries(overrides)) {
+    const resolved = matches
+      .filter((x) => x.text.replace(/[’']s$/i, "") === label)
+      .map((x) => x.detail?.key);
+    for (const name of [target].flat()) {
+      assert(profiles.has(name), name);
+      assert(resolved.includes(name), scope + " " + label + " → " + name);
+    }
+    if (Array.isArray(target)) assert.deepEqual(resolved, target);
+  }
+}
+for (const [id, label, key] of [
+  ["3-37", "Mullá ‘Alíy-i-Bastamí", "Mullá ‘Alíy-i-Bastamí"],
+  ["3-37", "Mullá ‘Alí", "Mullá Khudá-Bakhsh-i-Quchání"],
+  ["20-59", "Mírzá Muhammad-Báqir", "Mírzá Muhammad-Báqir-i-Bushrú’í"],
+  [
+    "20-62",
+    "Mírzá Muhammad-Báqir",
+    "Mírzá Muhammad-Báqir-i-Khurásániy-i-Qa’iní",
+  ],
+  ["23-10", "Mírzá Muhammad-‘Alí", "Anís"],
+  ["21-17", "Mírzá Ahmad", "Mullá ‘Abdu’l-Karím-i-Qazvíní"],
+  ["26-42", "Fátimih", "Táhirih"],
+  ["0-84", "Fátimih", "Fátimih"],
+  ["6-3", "Azim", "Mullá Shaykh ‘Alí"],
+  ["20-124", "Azim", "Azim (Tabarsí 67)"],
+]) {
+  assert.equal(
+    at(id).find((x) => x.text === label)?.detail?.key,
+    key,
+    id + " " + label,
+  );
+}
+// The roster also names the father of Mírzá Hádí.
+assert.equal(
+  new Set(
+    at("3-37")
+      .filter((x) => x.detail?.mode === "Profile")
+      .map((x) => x.detail.key)
+      .filter((k) => k !== "Mullá ‘Abdu’l-Vahháb-i-Qazvíní"),
+  ).size,
+  18,
+);
+console.log(
+  "Verified contextual aliases, namesakes and all 18 Letters of the Living.",
+);
+
+const indexed = directory.filter((item) => item.indexEntries?.length);
+const headings = indexed.flatMap((item) => item.indexEntries);
+assert.equal(indexed.length, 134);
+assert.equal(headings.length, 138);
+assert.equal(new Set(headings.map((row) => row.heading)).size, 138);
+assert.equal(new Set(headings.map((row) => row.page)).size, 8);
+for (const [id, label, key] of [
+  ["22-18", "Rada’r-Rúh", "Mullá Muhammad-Riday-i-Manshadí"],
+  ["22-18", "Mullá Muhammad-Rida", "Mullá Muhammad-Riday-i-Manshadí"],
+  ["20-74", "Mullá Muhammad-Rida", "Mullá Muhammad-Rida"],
+  ["20-172", "Mullá Muhammad-Rida", "Mullá Muhammad-Ridá (Tabarsí 114)"],
+  ["23-11", "farrásh-báshí", "Farrásh-Báshí (Tabríz)"],
+  ["5-6", "Azíz", "Azíz"],
+  ["8-18", "Haji Abu’l-Hasan-i-Bazzaz", "Hájí Abu’l-Hasan-i-Bazzáz"],
+  ["21-55", "Mírzá Hádí", "Mírzá Hádíy-i-Nahrí"],
+])
+  assert.equal(
+    at(id).find((x) => x.text === label)?.detail?.key,
+    key,
+    id + " " + label,
+  );
+console.log("Verified the eight-page index crosswalk and selected namesakes.");
+
+const { groups, groupFor, narrativeCounts } = createRequire(import.meta.url)(
+  "./.next/check/app/prominence.js",
+);
+const appearances = narrativeCounts(book);
+assert.equal(appearances["Báb"], 382);
+assert.deepEqual(
+  groups.map(
+    (group) =>
+      Object.values(appearances).filter((count) => groupFor(count) === group)
+        .length,
+  ),
+  [49, 49, 121, 195, 326],
+);
+console.log("Checked narrative paragraph groups.");

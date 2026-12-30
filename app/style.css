@@ -865,3 +865,32 @@ dialog[data-contents] button[aria-label="Close"] {
     padding: 0 4vw;
   }
 }
+.full-name {
+  display: block;
+  margin-top: 6px;
+  color: var(--ink);
+  font: 400 16px/1.4 var(--serif);
+  overflow-wrap: anywhere;
+}
+
+.figure-filter {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--side);
+  font-size: 13px;
+  font-weight: 600;
+  text-align: left;
+}
+.figure-filter:hover,
+.figure-filter[aria-pressed="true"] {
+  border-color: var(--gold);
+}
+.figure-filter[aria-pressed="true"] {
+  background: var(--active);
+  color: var(--gold);
+}
