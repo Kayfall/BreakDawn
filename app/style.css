@@ -953,3 +953,12 @@ dialog[data-contents] button[aria-label="Close"] {
   border-radius: 50%;
   background: #dc1421;
 }
+
+/* The reader preserves the visible line itself during reflow. */
+main {
+  overflow-anchor: none;
+}
+.passage > p {
+  text-align: justify;
+  text-align-last: start;
+}
