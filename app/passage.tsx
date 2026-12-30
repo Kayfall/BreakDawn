@@ -1,3 +1,4 @@
+import { indexes } from "./index-links";
 import { memo } from "react";
 import { ListTree, Bookmark } from "lucide-react";
 import { hasBreakdown } from "./study";
@@ -61,7 +62,11 @@ export default memo(function Passage({
                   open(detail);
                 }
               }}
-              className={detail.mode === "Profile" ? "person" : "term"}
+              className={
+                detail.mode === "Breakdown"
+                  ? undefined
+                  : indexes[detail.mode].style
+              }
               onClick={() => open(detail)}
             >
               {display}

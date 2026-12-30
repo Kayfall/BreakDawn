@@ -16,6 +16,7 @@ body {
   --active: #f1e7d3;
   --gold: #906023;
   --green: #226c67;
+  --location: #624ba0;
   background: var(--paper);
   color: var(--ink);
   min-height: 100vh;
@@ -33,6 +34,7 @@ body {
   --active: #423826;
   --gold: #e2b87b;
   --green: #86cec4;
+  --location: #c6b5ff;
   color-scheme: dark;
 }
 button,
@@ -81,7 +83,7 @@ strong {
 }
 .tools button,
 h2,
-.legend span,
+.index-links,
 .breakdown,
 .next {
   display: flex;
@@ -118,7 +120,7 @@ h2 {
   font-size: 16px;
   font-weight: 600;
 }
-nav {
+nav:not(.index-links) {
   overflow: auto;
   padding: 0 13px 30px;
   scrollbar-width: thin;
@@ -252,12 +254,35 @@ h1 {
   font-weight: 500;
   color: var(--gold);
 }
-.legend span:first-child,
+
 .person {
   color: var(--green);
 }
-.legend span svg {
-  width: 16px;
+.location {
+  color: var(--location);
+}
+.index-links {
+  gap: 24px;
+}
+.legend {
+  container-type: inline-size;
+}
+@container (max-width: 415px) {
+  .index-links {
+    gap: 12px;
+  }
+  .legend .index-links a {
+    flex-direction: column;
+    font-size: 12px;
+    gap: 3px;
+  }
+}
+@media (max-width: 440px) {
+  .directory header a {
+    flex-direction: column;
+    font-size: 12px;
+    gap: 3px;
+  }
 }
 .legend button {
   border: 1px solid var(--line);
@@ -313,15 +338,19 @@ p,
 sup {
   color: var(--gold);
 }
-.person,
-.term,
+p .person,
+p .location,
+p .term,
 p span:hover {
   text-decoration: underline;
   text-underline-offset: 4px;
   text-decoration-thickness: 1px;
   text-decoration-color: color-mix(in srgb, currentColor 55%, transparent);
 }
-.term {
+p .location {
+  text-decoration-style: dashed;
+}
+p .term {
   text-decoration-style: dotted;
 }
 sup {

@@ -6,11 +6,12 @@ export const fold = (s: string) =>
     .normalize("NFD")
     .replace(/[\p{M}’‘']/gu, "")
     .toLowerCase();
-export type Mode = "Profile" | "Definition" | "Footnote" | "Breakdown";
+export type Mode =
+  "Profile" | "Definition" | "Location" | "Footnote" | "Breakdown";
 export type Detail = { mode: Mode; key: string };
 export type Item = {
   key: string;
-  mode: "Profile" | "Definition";
+  mode: "Profile" | "Definition" | "Location";
   aliases: string[];
   tags: string[];
   local?: boolean;
@@ -27,6 +28,12 @@ export const directory: Item[] = [
     tags: [],
     ...value,
   })),
+  ...Object.entries(catalog.locations).map(([key, value]) => ({
+    key,
+    mode: "Location" as const,
+    tags: [],
+    ...value,
+  })),
 ];
 export function writing(mode: Mode, key: string) {
   const records: Record<string, string> =
@@ -34,7 +41,9 @@ export function writing(mode: Mode, key: string) {
       ? data.profiles
       : mode === "Definition"
         ? data.definitions
-        : data.breakdowns;
+        : mode === "Location"
+          ? data.locations
+          : data.breakdowns;
   return Object.hasOwn(records, key) ? records[key] : "WIP";
 }
 const words =

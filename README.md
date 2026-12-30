@@ -25,20 +25,21 @@ The test command checks the book structure, 661 numbered footnotes, study entry 
 
 ## Write your study material
 
-Edit [content/study.json](content/study.json). Leave the source text in [content/book.json](content/book.json) separate. Missing entries display WIP. For example, the following fields can replace the three empty objects in the study file.
+Edit [content/study.json](content/study.json). Leave the source text in [content/book.json](content/book.json) separate. Missing entries display WIP. For example, the following fields can replace the four empty objects in the study file.
 
 ```json
 {
   "profiles": { "Shaykh Ahmad-i-Ahsá’í": "WIP" },
   "definitions": { "Islám": "WIP" },
+  "locations": { "Tihrán": "WIP" },
   "breakdowns": { "1-1": "WIP" }
 }
 ```
 
 - Replace WIP with your own plain text. Use `\n` for a new line. HTML is displayed as text.
-- Use the canonical name or term shown in the drawer, including accents and capitalization. Every alias reads from the same entry.
+- Use the canonical person, location or term shown in the drawer, including accents and capitalization. Every alias reads from the same entry.
 - The first number in a breakdown key is the section index. Introduction is 0, chapters are 1–26, Epilogue is 27, appendix is 28, works consulted is 29, administrative divisions is 30, glossary is 31 and footnotes is 32. The second number is the paragraph number starting at 1. Visit /#3-41 to check chapter III, paragraph 41. Inserting paragraphs changes later keys and saved links.
-- Edit [content/catalog.json](content/catalog.json) to manage the searchable grids at /people and /terms. Keys are canonical display names. Add other names and spellings to the aliases array. The reader matches the longest listed phrase, ignoring case, diacritics, apostrophes and possessive endings. Unlisted words are plain text. Search lists up to 100 paragraphs, prioritizing direct matches over spacing variants and typos. Book and directory searches accept plain keyboard spellings. Drag the divider or focus it and use arrow keys to resize Search and Breakdown. On phones the stacked Breakdown pane adjusts vertically. Sizes are saved locally.
+- Edit [content/catalog.json](content/catalog.json) to manage the searchable grids at /people, /terms and /locations. Put named places in `locations` with an `aliases` array. Generic terms such as Masjid stay in `terms`. Locations have a purple dashed underline and a separate study entry. Keys are canonical display names. Add other names and spellings to the aliases array. The reader matches the longest listed phrase, ignoring case, diacritics, apostrophes and possessive endings. Unlisted words are plain text. Search lists up to 100 paragraphs, prioritizing direct matches over spacing variants and typos. Book and directory searches accept plain keyboard spellings. Drag the divider or focus it and use arrow keys to resize Search and Breakdown. On phones the stacked Breakdown pane adjusts vertically. Sizes are saved locally.
 - Each person has a tags array. Adding a tag automatically adds a filter. Tags and identities are editorial drafts based on the narrative, titles and numbered lists. Check the Needs review group, shared names, and historical roles before relying on the index. Numbers in parentheses distinguish namesakes by place and printed list number.
 - [content/mentions.json](content/mentions.json) handles specific people in individual paragraphs. Map a paragraph ID to an exact source label and a profile key. This overrides the first occurrence of the label. Set local to true on profiles that should only match through these overrides. Run npm test after edits to check name matching.
 - Breakdown is available for narrative paragraphs through the epilogue. The pane sits alongside the reader or below it on phones. Adjust the frontMatter set and hasBreakdown in app/study.ts to change exclusions.
@@ -46,7 +47,7 @@ Edit [content/study.json](content/study.json). Leave the source text in [content
 
 ## Project map and checks
 
-app/layout.tsx loads fonts and metadata. app/page.tsx manages navigation, settings, search, bookmarks and dialogs. app/passage.tsx renders annotated text and paragraph controls. app/catalog.ts matches people and terms. app/directory.tsx renders both indexes. app/style.css contains the responsive layout and color themes. After edits, check chapter navigation, drawer switching, Escape, a footnote, a saved paragraph after reload, and a search result beyond paragraph 32 on a narrow and wide screen.
+app/layout.tsx loads fonts and metadata. app/page.tsx manages navigation, settings, search, bookmarks and dialogs. app/passage.tsx renders annotated text and paragraph controls. app/catalog.ts matches people, terms and locations. app/directory.tsx renders all three indexes. app/style.css contains the responsive layout and color themes. After edits, check chapter navigation, drawer switching, Escape, a footnote, a saved paragraph after reload, and a search result beyond paragraph 32 on a narrow and wide screen.
 
 ## GitHub and Vercel
 
