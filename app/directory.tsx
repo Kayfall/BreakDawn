@@ -1,6 +1,5 @@
 "use client";
-import LocationMap from "./location-map";
-import TermEntry from "./term-entry";
+import { LocationMap, TermEntry } from "./study-panels";
 import { groups, groupFor } from "./prominence";
 import { useExit } from "./use-exit";
 import { useMemo, useState, useEffect, useRef } from "react";
@@ -16,8 +15,9 @@ import {
 } from "./catalog";
 const categories = Array.from(new Set(directory.flatMap((item) => item.tags)));
 const sorted = directory
-  .slice()
-  .sort((a, b) => fold(a.key).localeCompare(fold(b.key), "en"));
+  .map((item) => ({ item, sortKey: fold(item.key) }))
+  .sort((a, b) => a.sortKey.localeCompare(b.sortKey, "en"))
+  .map(({ item }) => item);
 type DirectoryProps =
   | { mode: "Profile"; counts: Record<string, number> }
   | { mode: Exclude<Item["mode"], "Profile">; counts?: never };
@@ -50,22 +50,53 @@ export default function Directory({ mode, counts }: DirectoryProps) {
   }, [selected]);
   const people = mode === "Profile";
   const { title, heading } = indexes[mode];
-  const rank = rankLabels(query);
-  const items = sorted
-    .filter(
-      (item) =>
-        item.mode === mode &&
-        (!group || (counts && groupFor(counts[item.key]).label === group)) &&
-        (!indexed || item.indexEntries?.length) &&
-        (!tag || item.tags.includes(tag)),
-    )
-    .map((item) => ({
-      item,
-      score: rank(searchableNames(item)),
-    }))
-    .filter((hit) => Number.isFinite(hit.score))
-    .sort((a, b) => a.score - b.score)
-    .map((hit) => hit.item);
+  const items = useMemo(() => {
+    const rank = rankLabels(query);
+    return sorted
+      .filter(
+        (item) =>
+          item.mode === mode &&
+          (!group || (counts && groupFor(counts[item.key]).label === group)) &&
+          (!indexed || item.indexEntries?.length) &&
+          (!tag || item.tags.includes(tag)),
+      )
+      .map((item) => ({
+        item,
+        score: query.trim() ? rank(searchableNames(item)) : 0,
+      }))
+      .filter((hit) => Number.isFinite(hit.score))
+      .sort((a, b) => a.score - b.score)
+      .map((hit) => hit.item);
+  }, [counts, mode, group, tag, indexed, query]);
+  const cards = useMemo(
+    () => (
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {items.map((item) => (
+          <button
+            className="card"
+            key={item.key}
+            onClick={() => {
+              select(item);
+            }}
+          >
+            <ArrowUpRight className="float-right" size={17} />
+            {item.key}
+            {item.fullName && (
+              <span className="full-name">{item.fullName}</span>
+            )}
+            {people && (
+              <div className="tags">
+                {item.tags.map((t) => (
+                  <span key={t}>{t}</span>
+                ))}
+              </div>
+            )}
+          </button>
+        ))}
+      </div>
+    ),
+    [items, people],
+  );
   return (
     <div data-theme={theme} className="directory">
       <header className="flex justify-between items-center">
@@ -169,30 +200,7 @@ export default function Directory({ mode, counts }: DirectoryProps) {
             </button>
           )}
         </div>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {items.map((item) => (
-            <button
-              className="card"
-              key={item.key}
-              onClick={() => {
-                select(item);
-              }}
-            >
-              <ArrowUpRight className="float-right" size={17} />
-              {item.key}
-              {item.fullName && (
-                <span className="full-name">{item.fullName}</span>
-              )}
-              {people && (
-                <div className="tags">
-                  {item.tags.map((t) => (
-                    <span key={t}>{t}</span>
-                  ))}
-                </div>
-              )}
-            </button>
-          ))}
-        </div>
+        {cards}
       </div>
       <dialog
         ref={dialog}
