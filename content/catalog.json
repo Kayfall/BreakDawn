@@ -4315,9 +4315,6 @@
     "Naw-Rúz": {
       "aliases": []
     },
-    "Bahrayn": {
-      "aliases": []
-    },
     "Hegira": {
       "aliases": []
     },
@@ -4340,18 +4337,6 @@
       "aliases": []
     },
     "martyrdom": {
-      "aliases": []
-    },
-    "Persia": {
-      "aliases": []
-    },
-    "Najaf": {
-      "aliases": []
-    },
-    "Mecca": {
-      "aliases": []
-    },
-    "Medina": {
       "aliases": []
     },
     "‘Abá": {
@@ -4418,9 +4403,6 @@
       "aliases": []
     },
     "Jubbih": {
-      "aliases": []
-    },
-    "Ka’bih": {
       "aliases": []
     },
     "Kad-Khudá": {
@@ -4512,61 +4494,10 @@
     "Zádih": {
       "aliases": []
     },
-    "Shíráz": {
-      "aliases": []
-    },
-    "Karbilá": {
-      "aliases": []
-    },
-    "Zanján": {
-      "aliases": []
-    },
-    "Mázindarán": {
-      "aliases": []
-    },
-    "Tabríz": {
-      "aliases": []
-    },
-    "Khurásán": {
-      "aliases": []
-    },
-    "Qazvín": {
-      "aliases": []
-    },
     "Vazír": {
       "aliases": []
     },
-    "Nayríz": {
-      "aliases": []
-    },
-    "Máh-Kú": {
-      "aliases": []
-    },
-    "Barfurúsh": {
-      "aliases": []
-    },
-    "Ádhirbayján": {
-      "aliases": []
-    },
-    "Baghdád": {
-      "aliases": []
-    },
-    "Núr": {
-      "aliases": []
-    },
-    "Chihríq": {
-      "aliases": []
-    },
-    "Káshán": {
-      "aliases": []
-    },
     "Taríkh-i-Jadíd": {
-      "aliases": []
-    },
-    "‘Iráq": {
-      "aliases": []
-    },
-    "Fárs": {
       "aliases": []
     },
     "Mír": {
@@ -4575,43 +4506,16 @@
     "Amír-Tumán": {
       "aliases": []
     },
-    "Kirmán": {
-      "aliases": []
-    },
-    "Sarí": {
-      "aliases": []
-    },
-    "Kirmansháh": {
-      "aliases": []
-    },
-    "Búshihr": {
-      "aliases": []
-    },
     "Ustád": {
       "aliases": []
     },
-    "Hamadán": {
-      "aliases": []
-    },
-    "Tihrán": {
-      "aliases": []
-    },
-    "Shimírán": {
-      "aliases": []
-    },
     "Dalá’il-i-Sab‘ih": {
-      "aliases": []
-    },
-    "‘Akká": {
       "aliases": []
     },
     "Sha’bán": {
       "aliases": []
     },
     "Valí": {
-      "aliases": []
-    },
-    "Síyáh-Chál": {
       "aliases": []
     },
     "Kashfu’l-Ghitá": {
@@ -4632,31 +4536,7 @@
     "Rabí’u’th-Thání": {
       "aliases": []
     },
-    "Khúy": {
-      "aliases": []
-    },
-    "Urúmíyyih": {
-      "aliases": []
-    },
-    "Kazímayn": {
-      "aliases": []
-    },
-    "Tákúr": {
-      "aliases": []
-    },
-    "Khamsíh": {
-      "aliases": []
-    },
     "Kitáb-i-Íqán": {
-      "aliases": []
-    },
-    "Isfáhán": {
-      "aliases": []
-    },
-    "Badasht": {
-      "aliases": []
-    },
-    "Bushrúyih": {
       "aliases": []
     },
     "Sunní": {
@@ -4707,34 +4587,19 @@
     "pilgrimage": {
       "aliases": []
     },
-    "Ámul": {
-      "aliases": []
-    },
     "Yá": {
       "aliases": []
     },
     "Jamádiyu’l-Avval": {
       "aliases": []
     },
-    "Sabzih-Maydán": {
-      "aliases": []
-    },
     "Alláh-u-Akbar": {
-      "aliases": []
-    },
-    "Níyálá": {
-      "aliases": []
-    },
-    "Chinár-Sukhtih": {
       "aliases": []
     },
     "Íldírím": {
       "aliases": []
     },
     "Muftí": {
-      "aliases": []
-    },
-    "Qádí-Kalá": {
       "aliases": []
     },
     "Páshá": {
@@ -4749,6 +4614,191 @@
     "Dhi’l-Qádih": {
       "aliases": []
     },
+    "Jamádiyu’th-Thání": {
+      "aliases": []
+    },
+    "hadíth": {
+      "aliases": [
+        "hadíths"
+      ]
+    },
+    "Imámate": {
+      "aliases": []
+    },
+    "Khalífih": {
+      "aliases": []
+    },
+    "Súfí": {
+      "aliases": [
+        "Súfís"
+      ]
+    },
+    "Ahsánu’l-Qisás": {
+      "aliases": []
+    },
+    "Bálá-Sarí": {
+      "aliases": []
+    },
+    "Khasá’il-i-Sab‘ih": {
+      "aliases": []
+    }
+  },
+  "locations": {
+    "Bahrayn": {
+      "aliases": [
+        "Bahrain"
+      ]
+    },
+    "Persia": {
+      "aliases": [
+        "Írán"
+      ]
+    },
+    "Najaf": {
+      "aliases": []
+    },
+    "Mecca": {
+      "aliases": []
+    },
+    "Medina": {
+      "aliases": []
+    },
+    "Ka’bih": {
+      "aliases": [
+        "Kaaba"
+      ]
+    },
+    "Shíráz": {
+      "aliases": []
+    },
+    "Karbilá": {
+      "aliases": [
+        "Karbala"
+      ]
+    },
+    "Zanján": {
+      "aliases": []
+    },
+    "Mázindarán": {
+      "aliases": []
+    },
+    "Tabríz": {
+      "aliases": []
+    },
+    "Khurásán": {
+      "aliases": []
+    },
+    "Qazvín": {
+      "aliases": []
+    },
+    "Nayríz": {
+      "aliases": []
+    },
+    "Máh-Kú": {
+      "aliases": [
+        "Jabál-i-Basít",
+        "Maku"
+      ]
+    },
+    "Barfurúsh": {
+      "aliases": []
+    },
+    "Ádhirbayján": {
+      "aliases": [
+        "Azerbaijan"
+      ]
+    },
+    "Baghdád": {
+      "aliases": []
+    },
+    "Núr": {
+      "aliases": []
+    },
+    "Chihríq": {
+      "aliases": [
+        "Jabál-i-Shadíd",
+        "Chihríg"
+      ]
+    },
+    "Káshán": {
+      "aliases": []
+    },
+    "‘Iráq": {
+      "aliases": []
+    },
+    "Fárs": {
+      "aliases": []
+    },
+    "Kirmán": {
+      "aliases": []
+    },
+    "Sarí": {
+      "aliases": []
+    },
+    "Kirmansháh": {
+      "aliases": []
+    },
+    "Búshihr": {
+      "aliases": []
+    },
+    "Hamadán": {
+      "aliases": []
+    },
+    "Tihrán": {
+      "aliases": [
+        "Tehran"
+      ]
+    },
+    "Shimírán": {
+      "aliases": []
+    },
+    "‘Akká": {
+      "aliases": [
+        "Acre"
+      ]
+    },
+    "Síyáh-Chál": {
+      "aliases": []
+    },
+    "Khúy": {
+      "aliases": []
+    },
+    "Urúmíyyih": {
+      "aliases": []
+    },
+    "Kazímayn": {
+      "aliases": []
+    },
+    "Tákúr": {
+      "aliases": []
+    },
+    "Khamsíh": {
+      "aliases": []
+    },
+    "Isfáhán": {
+      "aliases": []
+    },
+    "Badasht": {
+      "aliases": []
+    },
+    "Bushrúyih": {
+      "aliases": []
+    },
+    "Ámul": {
+      "aliases": []
+    },
+    "Sabzih-Maydán": {
+      "aliases": []
+    },
+    "Níyálá": {
+      "aliases": []
+    },
+    "Chinár-Sukhtih": {
+      "aliases": []
+    },
+    "Qádí-Kalá": {
+      "aliases": []
+    },
     "Bábíyyih": {
       "aliases": []
     },
@@ -4756,9 +4806,6 @@
       "aliases": []
     },
     "Sháh-Rud": {
-      "aliases": []
-    },
-    "Jamádiyu’th-Thání": {
       "aliases": []
     },
     "Masjid-i-Ílkhání": {
@@ -4773,38 +4820,13 @@
     "Níyávarán": {
       "aliases": []
     },
-    "hadíth": {
-      "aliases": [
-        "hadíths"
-      ]
-    },
-    "Imámate": {
-      "aliases": []
-    },
-    "Khalífih": {
-      "aliases": []
-    },
     "Kúfih": {
       "aliases": []
     },
     "Jabúlqá": {
       "aliases": []
     },
-    "Súfí": {
-      "aliases": [
-        "Súfís"
-      ]
-    },
     "Gílán": {
-      "aliases": []
-    },
-    "Ahsánu’l-Qisás": {
-      "aliases": []
-    },
-    "Jabál-i-Shadíd": {
-      "aliases": []
-    },
-    "Bálá-Sarí": {
       "aliases": []
     },
     "Masjid-i-Vakíl": {
@@ -4828,9 +4850,6 @@
     "Jabúlsá": {
       "aliases": []
     },
-    "Khasá’il-i-Sab‘ih": {
-      "aliases": []
-    },
     "Ardikán": {
       "aliases": []
     },
@@ -4840,7 +4859,229 @@
     "Kinár-Gird": {
       "aliases": []
     },
-    "Jabál-i-Basít": {
+    "Mashhad": {
+      "aliases": []
+    },
+    "Kulayn": {
+      "aliases": []
+    },
+    "Zarand": {
+      "aliases": []
+    },
+    "Miyamay": {
+      "aliases": []
+    },
+    "Yazd": {
+      "aliases": []
+    },
+    "Qum": {
+      "aliases": []
+    },
+    "Síyáh-Dihán": {
+      "aliases": []
+    },
+    "Fasa": {
+      "aliases": []
+    },
+    "Runiz": {
+      "aliases": []
+    },
+    "Qutrih": {
+      "aliases": []
+    },
+    "Zarkandih": {
+      "aliases": []
+    },
+    "Ahsá": {
+      "aliases": []
+    },
+    "Karand": {
+      "aliases": []
+    },
+    "Khanliq": {
+      "aliases": []
+    },
+    "Nazareth": {
+      "aliases": []
+    },
+    "Kazirán": {
+      "aliases": []
+    },
+    "Quch-Hisar": {
+      "aliases": []
+    },
+    "Hijaz": {
+      "aliases": []
+    },
+    "Kangavar": {
+      "aliases": []
+    },
+    "Qumrud": {
+      "aliases": []
+    },
+    "Báyazíd": {
+      "aliases": []
+    },
+    "Salmas": {
+      "aliases": []
+    },
+    "Nishápúr": {
+      "aliases": []
+    },
+    "Dámghán": {
+      "aliases": []
+    },
+    "Afra": {
+      "aliases": []
+    },
+    "Kand": {
+      "aliases": []
+    },
+    "Dizva": {
+      "aliases": []
+    },
+    "Sang-Sar": {
+      "aliases": []
+    },
+    "Simnán": {
+      "aliases": []
+    },
+    "Sháh-Mirzad": {
+      "aliases": []
+    },
+    "Lahard": {
+      "aliases": []
+    },
+    "Rubat-Karím": {
+      "aliases": []
+    },
+    "Kurdistán": {
+      "aliases": []
+    },
+    "Bavanat-i-Fárs": {
+      "aliases": []
+    },
+    "Istahbanat": {
+      "aliases": []
+    },
+    "Rastaq": {
+      "aliases": []
+    },
+    "Luristán": {
+      "aliases": []
+    },
+    "Mooltan": {
+      "aliases": []
+    },
+    "Afchih": {
+      "aliases": []
+    },
+    "Sahnih": {
+      "aliases": []
+    },
+    "Arabia": {
+      "aliases": []
+    },
+    "Syria": {
+      "aliases": []
+    },
+    "India": {
+      "aliases": []
+    },
+    "Egypt": {
+      "aliases": []
+    },
+    "Turkey": {
+      "aliases": []
+    },
+    "Russia": {
+      "aliases": []
+    },
+    "England": {
+      "aliases": []
+    },
+    "France": {
+      "aliases": []
+    },
+    "Germany": {
+      "aliases": []
+    },
+    "Europe": {
+      "aliases": []
+    },
+    "Asia": {
+      "aliases": []
+    },
+    "Africa": {
+      "aliases": []
+    },
+    "America": {
+      "aliases": []
+    },
+    "London": {
+      "aliases": []
+    },
+    "Paris": {
+      "aliases": []
+    },
+    "Bombay": {
+      "aliases": []
+    },
+    "Constantinople": {
+      "aliases": []
+    },
+    "Adrianople": {
+      "aliases": []
+    },
+    "Palestine": {
+      "aliases": []
+    },
+    "Haifa": {
+      "aliases": []
+    },
+    "Cairo": {
+      "aliases": []
+    },
+    "Tiflis": {
+      "aliases": []
+    },
+    "Euphrates": {
+      "aliases": []
+    },
+    "Austria": {
+      "aliases": []
+    },
+    "Greece": {
+      "aliases": []
+    },
+    "Mesopotamia": {
+      "aliases": []
+    },
+    "Fort of Shaykh Tabarsí": {
+      "aliases": [
+        "Fort of Tabarsí",
+        "Fort Tabarsí"
+      ]
+    },
+    "Fort of Khájih": {
+      "aliases": []
+    },
+    "Fort of ‘Alí-Mardán Khán": {
+      "aliases": []
+    },
+    "Fort of Narin": {
+      "aliases": []
+    },
+    "Gate of Attár": {
+      "aliases": []
+    },
+    "Persian Gulf": {
+      "aliases": []
+    },
+    "Holy Land": {
+      "aliases": []
+    },
+    "Ridván at Akká": {
       "aliases": []
     }
   }

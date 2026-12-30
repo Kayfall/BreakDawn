@@ -15,14 +15,13 @@ import {
   X,
   ChevronRight,
   ChevronLeft,
-  UserRound,
-  BookOpen,
   Minus,
   Plus,
   List,
 } from "lucide-react";
 import { type Detail, directory } from "./catalog";
 import { useExit } from "./use-exit";
+import IndexLinks, { indexes } from "./index-links";
 import Resize from "./resize";
 import { searchBook, excerpt } from "./search";
 import Passage from "./passage";
@@ -120,6 +119,13 @@ export default function Reader() {
     window.addEventListener("keydown", close);
     return () => window.removeEventListener("keydown", close);
   }, [analysis, closeBreakdown]);
+  const index =
+    panel &&
+    typeof panel === "object" &&
+    panel.mode !== "Footnote" &&
+    panel.mode !== "Breakdown"
+      ? indexes[panel.mode]
+      : undefined;
   const profile =
     panel && typeof panel === "object" && panel.mode === "Profile"
       ? directory.find((item) => item.key === panel.key)
@@ -283,18 +289,7 @@ export default function Reader() {
           style={{ "--size": size + "px" } as React.CSSProperties}
         >
           <div className="legend flex items-center gap-6">
-            <span>
-              <a href="/people">
-                <UserRound />
-                People
-              </a>
-            </span>
-            <span>
-              <a href="/terms">
-                <BookOpen />
-                Terms
-              </a>
-            </span>
+            <IndexLinks />
             <button
               className="ml-auto"
               aria-label="Previous chapter"
@@ -413,11 +408,7 @@ export default function Reader() {
               <h2 id="panelTitle">
                 {typeof panel === "string"
                   ? panel
-                  : panel.mode === "Profile"
-                    ? "Person profile"
-                    : panel.mode === "Definition"
-                      ? "Term definition"
-                      : panel.mode}
+                  : (index?.heading ?? panel.mode)}
               </h2>
               <button aria-label="Close" onClick={() => show(null)}>
                 {panel === "Contents" ? <PanelLeftClose /> : <X />}
@@ -516,14 +507,9 @@ export default function Reader() {
             )}
             {typeof panel === "object" && (
               <>
-                {panel.mode === "Profile" && (
-                  <a className="chip" href="/people">
-                    All people →
-                  </a>
-                )}
-                {panel.mode === "Definition" && (
-                  <a className="chip" href="/terms">
-                    All terms →
+                {index && (
+                  <a className="chip" href={"/" + index.title.toLowerCase()}>
+                    All {index.title.toLowerCase()} →
                   </a>
                 )}
                 <h3>{panel.key}</h3>

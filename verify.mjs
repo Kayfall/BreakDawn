@@ -14,7 +14,12 @@ for (const [id, value] of Object.entries(study.breakdowns)) {
   const [section, paragraph] = id.split("-").map(Number);
   assert(book[section]?.paragraphs[paragraph - 1] && value, id);
 }
-for (const records of [study.profiles, study.definitions, study.breakdowns]) {
+for (const records of [
+  study.profiles,
+  study.definitions,
+  study.locations,
+  study.breakdowns,
+]) {
   for (const value of Object.values(records))
     assert.equal(typeof value, "string");
 }
@@ -57,6 +62,13 @@ assert.deepEqual(annotate("And the story began."), [
 assert.equal(annotate("NABÍL’S")[0].detail.key, "Nabíl");
 assert.equal(annotate("Mírzá Husayn-‘Alí")[0].detail.key, "Bahá’u’lláh");
 assert.equal(annotate("Shí’ahs")[0].detail.key, "Shí’ah");
+assert.deepEqual(annotate("Tehran")[0].detail, {
+  mode: "Location",
+  key: "Tihrán",
+});
+assert.equal(annotate("Fort of Shaykh Tabarsí")[0].detail.mode, "Location");
+assert.equal(annotate("Shaykh Tabarsí")[0].detail.mode, "Profile");
+assert.equal(annotate("Masjid")[0].detail.mode, "Definition");
 console.log("Checked directory aliases and paragraph-specific names.");
 const seen = new Set();
 book.forEach(({ paragraphs }, section) =>
