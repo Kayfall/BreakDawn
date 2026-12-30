@@ -21,6 +21,7 @@ import {
   List,
 } from "lucide-react";
 import { type Detail, directory } from "./catalog";
+import { useFollowBreakdown } from "./use-follow-breakdown";
 import { useExit } from "./use-exit";
 import IndexLinks, { indexes } from "./index-links";
 import Resize from "./resize";
@@ -64,10 +65,12 @@ export default function Reader() {
   const [analysis, setAnalysis] = useState("");
   const [panel, dialogExit] = useExit(requestedPanel);
   const [visibleAnalysis, breakdownExit] = useExit(analysis);
+  useFollowBreakdown(analysis, setAnalysis);
+  const drawer = useRef<HTMLDivElement>(null);
   const anchor = useRef<{ id: string; top: number } | null>(null);
   const rememberPassage = useCallback((id: string) => {
     const el = document.getElementById(id);
-    if (!el || matchMedia("(max-width:760px)").matches) return;
+    if (!el) return;
     const rect = el.getBoundingClientRect();
     if (rect.bottom > 0 && rect.top < window.innerHeight)
       anchor.current = { id, top: rect.top };
@@ -93,7 +96,9 @@ export default function Reader() {
   useLayoutEffect(() => {
     const saved = anchor.current;
     anchor.current = null;
-    if (!saved) {
+    if (analysis) drawer.current?.scrollTo(0, 0);
+    if (!saved) return;
+    if (matchMedia("(max-width:760px)").matches) {
       if (analysis)
         document.getElementById(analysis)?.scrollIntoView({ block: "start" });
       return;
@@ -106,9 +111,19 @@ export default function Reader() {
     align();
     const observer = new ResizeObserver(align);
     observer.observe(reader);
-    const timer = window.setTimeout(() => observer.disconnect(), 300);
+    // Let a reader who scrolls during the opening animation take over.
+    const release = () => {
+      if (Math.abs(passage.getBoundingClientRect().top - saved.top) >= 1)
+        observer.disconnect();
+    };
+    window.addEventListener("scroll", release);
+    const timer = window.setTimeout(() => {
+      observer.disconnect();
+      window.removeEventListener("scroll", release);
+    }, 300);
     return () => {
       observer.disconnect();
+      window.removeEventListener("scroll", release);
       window.clearTimeout(timer);
     };
   }, [analysis]);
@@ -361,7 +376,7 @@ export default function Reader() {
           aria-live="polite"
         >
           <Resize key={String(hidden)} name="Breakdown" />
-          <div className="drawer">
+          <div className="drawer" ref={drawer}>
             <div className="flex items-center justify-between">
               <h2>Breakdown</h2>
               <button aria-label="Close breakdown" onClick={closeBreakdown}>
