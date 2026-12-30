@@ -240,3 +240,43 @@ for (const [term, draft] of Object.entries(glossary)) {
     );
 }
 console.log("Checked glossary drafts, examples and passage references.");
+
+const { places, position } = createRequire(import.meta.url)(
+  "./.next/check/app/map-position.js",
+);
+const locations = directory
+  .filter((x) => x.mode === "Location")
+  .map((x) => x.key);
+assert.deepEqual(Object.keys(places).sort(), locations.sort());
+const unplaced = locations.filter((name) => "note" in places[name]);
+assert.deepEqual(unplaced.sort(), ["Jabúlqá", "Jabúlsá", "Lahard"].sort());
+for (const [name, record] of Object.entries(places)) {
+  if ("note" in record) continue;
+  for (const place of [record, record.alternate].filter(Boolean)) {
+    const { x, y } = position(place);
+    assert(x > 0 && x < 1 && y > 0 && y < 1, name);
+  }
+}
+for (const [name, x, y] of [
+  ["Tabríz", 1205, 1139],
+  ["Tihrán", 3667, 2591],
+  ["Mashhad", 7633, 2251],
+  ["Shíráz", 4243, 6083],
+  ["Baghdád", 283, 3980],
+  ["Nayríz", 5078, 6304],
+]) {
+  const marker = position(places[name]);
+  const projected = position({ ...places[name], pixel: undefined });
+  assert(
+    !marker.world &&
+      Math.abs(marker.x * 10000 - x) < 1 &&
+      Math.abs(marker.y * 8619 - y) < 1,
+    name,
+  );
+  assert(
+    Math.hypot(projected.x * 10000 - x, projected.y * 8619 - y) < 45,
+    name,
+  );
+}
+assert(position(places.London).world);
+console.log("Checked locations, reference markers and map bounds.");
