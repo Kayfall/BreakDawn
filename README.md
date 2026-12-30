@@ -11,7 +11,7 @@ npm ci
 npm run dev
 ```
 
-Open http://localhost:3000. No credentials, external services or database are required. Fonts and the illustrative dawn landscape are served locally.
+Open http://localhost:3000. No credentials, external services or database are required. Fonts and the sunrise banner are served locally.
 
 For a production check, stop the development server and run
 
@@ -42,7 +42,7 @@ Edit [content/study.json](content/study.json). Leave the source text in [content
 - Each person has a tags array. Adding a tag automatically adds a filter. Tags and identities are editorial drafts based on the narrative, titles and numbered lists. Check the Needs review group, shared names, and historical roles before relying on the index. Numbers in parentheses distinguish namesakes by place and printed list number.
 - [content/mentions.json](content/mentions.json) handles specific people in individual paragraphs. Map a paragraph ID to an exact source label and a profile key. This overrides the first occurrence of the label. Set local to true on profiles that should only match through these overrides. Run npm test after edits to check name matching.
 - Breakdown is available for narrative paragraphs through the epilogue. The pane sits alongside the reader or below it on phones. Adjust the frontMatter set and hasBreakdown in app/study.ts to change exclusions.
-- The text was extracted from the supplied 2024 eBook version 2 PDF using its outline and layout. PDF line wraps, tables, paragraph boundaries, spellings and automatic name classifications need editorial review. The generated Contents replaces the printed contents. Original source notes appear via superscript numbers and are distinct from study material. The banner is an original illustrative landscape, not a historical plate.
+- The text was extracted from the supplied 2024 eBook version 2 PDF using its outline and layout. PDF line wraps, tables, paragraph boundaries, spellings and automatic name classifications need editorial review. The generated Contents replaces the printed contents. Original source notes appear via superscript numbers and are distinct from study material. The chapter banner adapts the supplied green-and-gold sunrise design.
 
 ## Project map and checks
 
