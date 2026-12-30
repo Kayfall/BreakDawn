@@ -1,11 +1,7 @@
 {
   "20-59": {
     "label": "Mírzá Muhammad-Báqir",
-    "key": "Mírzá Muhammad-Báqir (Tabarsí 4)"
-  },
-  "20-62": {
-    "label": "Mírzá Muhammad-Báqir",
-    "key": "Mírzá Muhammad-Báqir (Tabarsí 7)"
+    "key": "Mírzá Muhammad-Báqir-i-Bushrú’í"
   },
   "20-75": {
     "label": "Mullá Muhammad-Husayn",
@@ -194,5 +190,33 @@
   "20-113": {
     "label": "Husayn-‘Alí",
     "key": "Husayn-‘Alí (Tabarsí 58)"
+  },
+  "3-32": {
+    "label": "Ahmad",
+    "key": "Ahmad (son of the Báb)"
+  },
+  "24-96": {
+    "label": "Hádí",
+    "key": "Hádí (son of Hujjat)"
+  },
+  "0-85": {
+    "label": "Husayn",
+    "key": "Imám Husayn"
+  },
+  "0-86": {
+    "label": "Husayn",
+    "key": "Imám Husayn"
+  },
+  "0-87": {
+    "label": "Zaynu’l-Ábidín",
+    "key": "Imám Zaynu’l-Ábidín"
+  },
+  "13-18": {
+    "label": "Ismu’lláhu’l-Fatiq",
+    "key": "Muhammad-Taqí"
+  },
+  "20-207": {
+    "label": "Haji Muhammad-‘Alí",
+    "key": "Haji Muhammad-‘Alí (Lahard)"
   }
 }

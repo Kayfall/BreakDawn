@@ -513,6 +513,9 @@ export default function Reader() {
                   </a>
                 )}
                 <h3>{panel.key}</h3>
+                {profile?.fullName && (
+                  <div className="full-name">{profile.fullName}</div>
+                )}
                 {profile && (
                   <div className="tags">
                     {profile.tags.map((t) => (

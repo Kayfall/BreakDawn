@@ -865,3 +865,10 @@ dialog[data-contents] button[aria-label="Close"] {
     padding: 0 4vw;
   }
 }
+.full-name {
+  display: block;
+  margin-top: 6px;
+  color: var(--ink);
+  font: 400 16px/1.4 var(--serif);
+  overflow-wrap: anywhere;
+}

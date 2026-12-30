@@ -110,3 +110,63 @@ for (const [query, label] of [
   assert(Number.isFinite(rankLabels(query)([label])));
 }
 console.log("Checked tolerant search, ranking and highlights.");
+
+import contexts from "./content/contexts.json" with { type: "json" };
+const profiles = new Set(
+  directory.filter((x) => x.mode === "Profile").map((x) => x.key),
+);
+const at = (id) => {
+  const [section, n] = id.split("-").map(Number);
+  return annotate(book[section].paragraphs[n - 1], id);
+};
+for (const [scope, overrides] of Object.entries(contexts)) {
+  const ids = scope.includes("-")
+    ? [scope]
+    : book[Number(scope)].paragraphs.map((_, i) => scope + "-" + (i + 1));
+  const matches = ids.flatMap(at);
+  for (const [label, target] of Object.entries(overrides)) {
+    const resolved = matches
+      .filter((x) => x.text.replace(/[’']s$/i, "") === label)
+      .map((x) => x.detail?.key);
+    for (const name of [target].flat()) {
+      assert(profiles.has(name), name);
+      assert(resolved.includes(name), scope + " " + label + " → " + name);
+    }
+    if (Array.isArray(target)) assert.deepEqual(resolved, target);
+  }
+}
+for (const [id, label, key] of [
+  ["3-37", "Mullá ‘Alíy-i-Bastamí", "Mullá ‘Alíy-i-Bastamí"],
+  ["3-37", "Mullá ‘Alí", "Mullá Khudá-Bakhsh-i-Quchání"],
+  ["20-59", "Mírzá Muhammad-Báqir", "Mírzá Muhammad-Báqir-i-Bushrú’í"],
+  [
+    "20-62",
+    "Mírzá Muhammad-Báqir",
+    "Mírzá Muhammad-Báqir-i-Khurásániy-i-Qa’iní",
+  ],
+  ["23-10", "Mírzá Muhammad-‘Alí", "Anís"],
+  ["21-17", "Mírzá Ahmad", "Mullá ‘Abdu’l-Karím-i-Qazvíní"],
+  ["26-42", "Fátimih", "Táhirih"],
+  ["0-84", "Fátimih", "Fátimih"],
+  ["6-3", "Azim", "Mullá Shaykh ‘Alí"],
+  ["20-124", "Azim", "Azim (Tabarsí 67)"],
+]) {
+  assert.equal(
+    at(id).find((x) => x.text === label)?.detail?.key,
+    key,
+    id + " " + label,
+  );
+}
+// The roster also names the father of Mírzá Hádí.
+assert.equal(
+  new Set(
+    at("3-37")
+      .filter((x) => x.detail?.mode === "Profile")
+      .map((x) => x.detail.key)
+      .filter((k) => k !== "Mullá ‘Abdu’l-Vahháb-i-Qazvíní"),
+  ).size,
+  18,
+);
+console.log(
+  "Verified contextual aliases, namesakes and all 18 Letters of the Living.",
+);

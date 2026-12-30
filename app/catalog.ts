@@ -1,3 +1,4 @@
+import contexts from "../content/contexts.json";
 import mentions from "../content/mentions.json";
 import catalog from "../content/catalog.json";
 import data from "../content/study.json";
@@ -15,6 +16,7 @@ export type Item = {
   aliases: string[];
   tags: string[];
   local?: boolean;
+  fullName?: string;
 };
 export const directory: Item[] = [
   ...Object.entries(catalog.people).map(([key, value]) => ({
@@ -65,15 +67,56 @@ for (const item of directory) {
 // Keep source punctuation and take the longest known name at each position.
 type Part = { text: string; detail?: Detail };
 const exceptions: Record<string, { label: string; key: string }> = mentions;
+// Apply namesake rules to complete matches only, never a prefix of a longer name.
+const rules: Record<string, Record<string, string | string[]>> = contexts;
+// Include contextual names in directory searches without making them global matches.
+const searchNames = new Map<string, Set<string>>();
+function addSearchName(key: string, label: string) {
+  if (!searchNames.has(key)) searchNames.set(key, new Set());
+  searchNames.get(key)!.add(label);
+}
+for (const { key, label } of Object.values(exceptions))
+  addSearchName(key, label);
+for (const group of Object.values(rules)) {
+  for (const [label, target] of Object.entries(group)) {
+    for (const key of [target].flat()) addSearchName(key, label);
+  }
+}
+export function searchableNames(item: Item) {
+  return [
+    item.key,
+    ...(item.fullName ? [item.fullName] : []),
+    ...item.aliases,
+    ...(item.mode === "Profile" ? (searchNames.get(item.key) ?? []) : []),
+  ];
+}
 export function annotate(text: string, id = ""): Part[] {
+  const parts = matchText(text, id);
+  const section = rules[id.split("-")[0]];
+  const paragraph = rules[id];
+  if (!section && !paragraph) return parts;
+  const counts = new Map<string, number>();
+  for (const part of parts) {
+    if (!part.detail || part.detail.mode === "Footnote") continue;
+    const label = part.text.replace(/[’']s$/i, "");
+    const target = paragraph?.[label] ?? section?.[label];
+    if (!target) continue;
+    const i = counts.get(label) ?? 0;
+    counts.set(label, i + 1);
+    const key = typeof target === "string" ? target : target[i];
+    if (key) part.detail = { mode: "Profile", key };
+  }
+  return parts;
+}
+function matchText(text: string, id = ""): Part[] {
   const local = exceptions[id];
   if (local) {
     const start = text.indexOf(local.label);
     if (start >= 0)
       return [
-        ...annotate(text.slice(0, start)),
+        ...matchText(text.slice(0, start)),
         { text: local.label, detail: { mode: "Profile", key: local.key } },
-        ...annotate(text.slice(start + local.label.length)),
+        ...matchText(text.slice(start + local.label.length)),
       ];
   }
 

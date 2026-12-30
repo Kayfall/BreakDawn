@@ -40,10 +40,26 @@ Edit [content/study.json](content/study.json). Leave the source text in [content
 - Use the canonical person, location or term shown in the drawer, including accents and capitalization. Every alias reads from the same entry.
 - The first number in a breakdown key is the section index. Introduction is 0, chapters are 1–26, Epilogue is 27, appendix is 28, works consulted is 29, administrative divisions is 30, glossary is 31 and footnotes is 32. The second number is the paragraph number starting at 1. Visit /#3-41 to check chapter III, paragraph 41. Inserting paragraphs changes later keys and saved links.
 - Edit [content/catalog.json](content/catalog.json) to manage the searchable grids at /people, /terms and /locations. Put named places in `locations` with an `aliases` array. Generic terms such as Masjid stay in `terms`. Locations have a purple dashed underline and a separate study entry. Keys are canonical display names. Add other names and spellings to the aliases array. The reader matches the longest listed phrase, ignoring case, diacritics, apostrophes and possessive endings. Unlisted words are plain text. Search lists up to 100 paragraphs, prioritizing direct matches over spacing variants and typos. Book and directory searches accept plain keyboard spellings. Drag the divider or focus it and use arrow keys to resize Search and Breakdown. On phones the stacked Breakdown pane adjusts vertically. Sizes are saved locally.
+- Each person has one profile key. Keep the familiar title as the key when appropriate and use `fullName` for the full personal name shown underneath. Keep writing keyed by the first line. Put unambiguous alternative spellings and titles in `aliases`. The directory searches both names and all aliases.
 - Each person has a tags array. Adding a tag automatically adds a filter. Tags and identities are editorial drafts based on the narrative, titles and numbered lists. Check the Needs review group, shared names, and historical roles before relying on the index. Numbers in parentheses distinguish namesakes by place and printed list number.
 - [content/mentions.json](content/mentions.json) handles specific people in individual paragraphs. Map a paragraph ID to an exact source label and a profile key. This overrides the first occurrence of the label. Set local to true on profiles that should only match through these overrides. Run npm test after edits to check name matching.
+- Use [content/contexts.json](content/contexts.json) to disambiguate existing highlights. A section number applies to that section. A paragraph ID overrides it for one paragraph. Map the exact matched label without a possessive ending to the profile key, or supply an ordered list of keys for multiple people in the same paragraph. For example, in 1-14 the name ‘Alí refers to two people. Contextual labels are searchable without becoming global aliases.
 - Breakdown is available for narrative paragraphs through the epilogue. The pane sits alongside the reader or below it on phones. Adjust the frontMatter set and hasBreakdown in app/study.ts to change exclusions.
 - The text was extracted from the supplied 2024 eBook version 2 PDF using its outline and layout. PDF line wraps, tables, paragraph boundaries, spellings and automatic name classifications need editorial review. The generated Contents replaces the printed contents. Original source notes appear via superscript numbers and are distinct from study material. The chapter banner adapts the supplied green-and-gold sunrise design.
+
+## Reviewing the people index
+
+The index uses the supplied edition and the chapter people and biography tools in [Anís, Ocean Library, The Dawn-Breakers, work 21308](https://anis.oceanlibrary.com/doc/the-dawn-breakers-nabil-zarandi-21308). The editions have different paragraph numbering. Reader IDs below refer to the supplied edition.
+
+| Reader passages | Identity evidence |
+| --- | --- |
+| 3-37, 20-58 to 20-62 | The brother and nephew of Mullá Husayn are distinguished from the other Muhammad-Báqir, the standard-bearer. |
+| 6-3, 9-6, 20-124 | Mullá Shaykh ‘Alí is called Azim. The separate Tabarsí roster entry stays distinct. |
+| 8-23, 21-17 | Mullá ‘Abdu’l-Karím is also named Mírzá Ahmad and Mírzá Ahmad-i-Katib. |
+| 17-13, 23-9 to 23-19 | Anís and Muhammad-‘Alíy-i-Zunúzí share a profile. |
+| 3-39, 26-42 | Táhirih, Qurratu’l-‘Ayn, Fátimih, Umm-i-Salmih and Zakíyyih are linked in context. |
+
+Use **Needs review** to prioritize editorial checks. Some passages only give a first name, title or relationship. Keep those identifiers when a fuller name is uncertain. Tests check source preservation, profile reachability and known namesakes. They cannot establish historical identity or exhaustive coverage.
 
 ## Project map and checks
 

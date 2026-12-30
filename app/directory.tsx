@@ -4,7 +4,13 @@ import { useState, useEffect, useRef } from "react";
 import { ArrowLeft, ArrowUpRight, Search, X } from "lucide-react";
 import IndexLinks, { indexes } from "./index-links";
 import { rankLabels } from "./search";
-import { directory, fold, writing, type Item } from "./catalog";
+import {
+  searchableNames,
+  directory,
+  fold,
+  writing,
+  type Item,
+} from "./catalog";
 const categories = Array.from(new Set(directory.flatMap((item) => item.tags)));
 const sorted = directory
   .slice()
@@ -30,7 +36,10 @@ export default function Directory({ mode }: { mode: Item["mode"] }) {
   const rank = rankLabels(query);
   const items = sorted
     .filter((item) => item.mode === mode && (!tag || item.tags.includes(tag)))
-    .map((item) => ({ item, score: rank([item.key, ...item.aliases]) }))
+    .map((item) => ({
+      item,
+      score: rank(searchableNames(item)),
+    }))
     .filter((hit) => Number.isFinite(hit.score))
     .sort((a, b) => a.score - b.score)
     .map((hit) => hit.item);
@@ -94,6 +103,9 @@ export default function Directory({ mode }: { mode: Item["mode"] }) {
             >
               <ArrowUpRight className="float-right" size={17} />
               {item.key}
+              {item.fullName && (
+                <span className="full-name">{item.fullName}</span>
+              )}
               {people && (
                 <div className="tags">
                   {item.tags.map((t) => (
@@ -127,6 +139,9 @@ export default function Directory({ mode }: { mode: Item["mode"] }) {
           {selected && (
             <>
               <h3>{selected.key}</h3>
+              {selected.fullName && (
+                <div className="full-name">{selected.fullName}</div>
+              )}
               <div className="tags">
                 {selected.tags.map((t) => (
                   <span key={t}>{t}</span>
