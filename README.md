@@ -21,7 +21,7 @@ npm run build
 npm start
 ```
 
-The test command checks the book structure, 661 numbered footnotes, study entry types, paragraph references and TypeScript. The build creates a prerendered root page. The reader uses the URL fragment for navigation and loads the book in the browser for local search. It renders up to 32 paragraphs at once. Use Continue reading at the end of a group. Bookmarks and reader preferences stay in local storage on the current browser and origin.
+The test command checks the book structure, 661 numbered footnotes, study entry types, paragraph references and TypeScript. The build prerenders Chapter I and generates a static JSON response for each section under `/sections/[id]`. The reader uses the URL fragment for navigation and caches sections in memory as they are requested. Footnotes, map code and glossary drafts load on demand. Opening Search starts a Web Worker that loads and indexes the full text locally. Searches reuse the worker until the page unloads. Browsers that block workers run the same search on the main thread. See [performance measurements and reproduction steps](PERFORMANCE.md). It renders up to 32 paragraphs at once. Use Continue reading at the end of a group. Bookmarks and reader preferences stay in local storage on the current browser and origin.
 
 ## Write your study material
 
@@ -85,7 +85,7 @@ Use **Needs review** to prioritize editorial checks. Some passages only give a f
 
 ## Project map and checks
 
-app/layout.tsx loads fonts and metadata. app/page.tsx manages navigation, settings, search, bookmarks and dialogs. app/passage.tsx renders annotated text and paragraph controls. app/catalog.ts matches people, terms and locations. app/directory.tsx renders all three indexes. app/style.css contains the responsive layout and color themes. After edits, check chapter navigation, drawer switching, Escape, a footnote, a saved paragraph after reload, and a search result beyond paragraph 32 on a narrow and wide screen.
+app/layout.tsx loads fonts and metadata. app/page.tsx supplies chapter metadata and the opening text. app/reader.tsx manages navigation, settings, bookmarks and dialogs. app/use-sections.ts loads missing text. app/search-panel.tsx coordinates requests to app/search.worker.ts. app/passage.tsx renders annotated text and paragraph controls. app/catalog.ts matches people, terms and locations. app/directory.tsx renders all three indexes. app/style.css contains the responsive layout and color themes. After edits, check chapter navigation, drawer switching, Escape, a footnote, a saved paragraph after reload, and a search result beyond paragraph 32 on a narrow and wide screen.
 
 ## GitHub and Vercel
 

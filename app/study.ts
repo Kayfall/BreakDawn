@@ -1,16 +1,12 @@
-import book from "../content/book.json";
 import { writing, type Mode } from "./catalog";
 export { fold } from "./catalog";
-export { book };
 export const roman =
   " I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII XIX XX XXI XXII XXIII XXIV XXV XXVI".split(
     " ",
   );
-export function entry(mode: Mode, key: string) {
+export function entry(mode: Mode, key: string, notes?: string[]) {
   if (mode === "Footnote")
-    return book[32].paragraphs
-      .find((p) => p.startsWith(key))
-      ?.slice(key.length);
+    return notes?.find((p) => p.startsWith(key))?.slice(key.length);
   return writing(mode, key);
 }
 const frontMatter = new Set([

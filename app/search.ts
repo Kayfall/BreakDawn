@@ -36,6 +36,7 @@ export function matcher(query: string) {
   const limit =
     simple.length < 4 || simple.length > 48 ? 0 : simple.length < 7 ? 1 : 2;
   const wordCount = needle.split(" ").length;
+  const distances = new Map<string, boolean>();
   return (text: string) => {
     if (!simple) return;
     const at = text.indexOf(needle);
@@ -58,8 +59,12 @@ export function matcher(query: string) {
           j - i >= wordCount
         )
           continue;
-        if (near(simple, candidate, limit))
-          close = { at: offset, length, score: 2 };
+        let similar = distances.get(candidate);
+        if (similar === undefined) {
+          similar = near(simple, candidate, limit);
+          distances.set(candidate, similar);
+        }
+        if (similar) close = { at: offset, length, score: 2 };
       }
       offset += words[i].length + 1;
     }
@@ -79,23 +84,41 @@ type Book = { paragraphs: string[] }[];
 type Row = { id: string; text: string };
 const indexes = new WeakMap<Book, Row[]>();
 export function searchBook(book: Book, query: string) {
-  if (!query.trim()) return [];
-  const index =
-    indexes.get(book) ??
-    book.flatMap((chapter, c) =>
-      chapter.paragraphs.map((p, i) => ({
-        id: c + "-" + (i + 1),
-        text: normalize(p),
-      })),
-    );
-  indexes.set(book, index);
-  const match = matcher(query);
+  const needle = normalize(query);
+  if (!needle) return [];
+  const index = searchIndex(book);
   const hits = [];
+  // Results are ranked first by score, then by source order. When 100
+  // literal matches exist, no fuzzy candidate can displace one.
+  for (const { id, text } of index) {
+    const at = text.indexOf(needle);
+    if (at < 0) continue;
+    hits.push({ id, at, length: needle.length, score: 0 });
+    if (hits.length === 100) return hits;
+  }
+  if (needle.replaceAll(" ", "").length < 4) return hits;
+  const match = matcher(query);
+  const close = [];
   for (const { id, text } of index) {
     const hit = match(text);
-    if (hit) hits.push({ id, ...hit });
+    if (hit?.score === 1) hits.push({ id, ...hit });
+    else if (hit?.score === 2 && close.length < 100) close.push({ id, ...hit });
+    if (hits.length === 100) break;
   }
-  return hits.sort((a, b) => a.score - b.score).slice(0, 100);
+  return hits.concat(close).slice(0, 100);
+}
+
+export function searchIndex(book: Book) {
+  const cached = indexes.get(book);
+  if (cached) return cached;
+  const index = book.flatMap((chapter, c) =>
+    chapter.paragraphs.map((p, i) => ({
+      id: c + "-" + (i + 1),
+      text: normalize(p),
+    })),
+  );
+  indexes.set(book, index);
+  return index;
 }
 // Translate normalized offsets back to the original spelling for the excerpt.
 export function excerpt(text: string, at: number, length: number) {

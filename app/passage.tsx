@@ -1,5 +1,5 @@
 import { indexes } from "./index-links";
-import { memo } from "react";
+import { memo, useMemo } from "react";
 import { ListTree, Bookmark } from "lucide-react";
 import { hasBreakdown } from "./study";
 import { annotate, type Detail } from "./catalog";
@@ -34,45 +34,49 @@ export default memo(function Passage({
         </button>
       </div>
       <p className={first ? "initial" : ""}>
-        {annotate(text, id).map(({ text: label, detail }, i) => {
-          const display =
-            first && i === 0
-              ? label.replace(
-                  /^[A-Z]+\b/,
-                  (w) => w[0] + w.slice(1).toLowerCase(),
-                )
-              : label;
-          if (!detail) return display;
-          if (detail.mode === "Footnote")
-            return (
-              <sup key={i}>
-                <button onClick={() => open(detail)}>
-                  {label.slice(1, -1)}
-                </button>
-              </sup>
-            );
-          return (
-            <span
-              key={i}
-              role="button"
-              tabIndex={0}
-              onKeyDown={(e) => {
-                if (e.key === "Enter" || e.key === " ") {
-                  e.preventDefault();
-                  open(detail);
-                }
-              }}
-              className={
-                detail.mode === "Breakdown"
-                  ? undefined
-                  : indexes[detail.mode].style
-              }
-              onClick={() => open(detail)}
-            >
-              {display}
-            </span>
-          );
-        })}
+        {useMemo(
+          () =>
+            annotate(text, id).map(({ text: label, detail }, i) => {
+              const display =
+                first && i === 0
+                  ? label.replace(
+                      /^[A-Z]+\b/,
+                      (w) => w[0] + w.slice(1).toLowerCase(),
+                    )
+                  : label;
+              if (!detail) return display;
+              if (detail.mode === "Footnote")
+                return (
+                  <sup key={i}>
+                    <button onClick={() => open(detail)}>
+                      {label.slice(1, -1)}
+                    </button>
+                  </sup>
+                );
+              return (
+                <span
+                  key={i}
+                  role="button"
+                  tabIndex={0}
+                  onKeyDown={(e) => {
+                    if (e.key === "Enter" || e.key === " ") {
+                      e.preventDefault();
+                      open(detail);
+                    }
+                  }}
+                  className={
+                    detail.mode === "Breakdown"
+                      ? undefined
+                      : indexes[detail.mode].style
+                  }
+                  onClick={() => open(detail)}
+                >
+                  {display}
+                </span>
+              );
+            }),
+          [text, id, first, open],
+        )}
       </p>
       {hasBreakdown(id, text) && (
         <button

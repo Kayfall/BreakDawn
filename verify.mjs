@@ -109,6 +109,19 @@ for (const [query, label] of [
   assert.equal(text.slice(from, to), label);
   assert(Number.isFinite(rankLabels(query)([label])));
 }
+const ranked = [
+  { paragraphs: ["Tabirz", "Tab riz", ...Array(101).fill("Tabríz")] },
+];
+assert.deepEqual(
+  searchBook(ranked, "tabriz").map(({ id }) => id),
+  Array.from({ length: 100 }, (_, i) => "0-" + (i + 3)),
+);
+assert.deepEqual(
+  searchBook([{ paragraphs: ["Tabirz", "Tab riz", "Tabríz"] }], "tabriz").map(
+    ({ score }) => score,
+  ),
+  [0, 1, 2],
+);
 console.log("Checked tolerant search, ranking and highlights.");
 
 import contexts from "./content/contexts.json" with { type: "json" };
