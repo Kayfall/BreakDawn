@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import book from "./content/book.json" with { type: "json" };
+import guide from "./content/episodes.json" with { type: "json" };
 import study from "./content/study.json" with { type: "json" };
 
 assert.equal(book.length, 33);
@@ -7,6 +8,24 @@ for (const section of book) {
   assert(section.title && section.paragraphs.length);
   for (const text of section.paragraphs) assert(text.trim());
 }
+assert.deepEqual(
+  guide.parts.map((p) => p.chapters.length),
+  [2, 7, 9, 6, 2],
+);
+const chapters = guide.parts.flatMap((p) => p.chapters);
+assert.equal(chapters.flatMap((c) => c.episodes).length, 151);
+chapters.forEach(({ chapter, episodes }, index) => {
+  assert.equal(chapter, index + 1);
+  assert.equal(episodes[0].start, 1);
+  episodes.forEach(({ start, title }, i) => {
+    assert(
+      title.trim() && book[chapter].paragraphs[start - 1],
+      "Invalid episode in chapter " + chapter,
+    );
+    assert(!i || start > episodes[i - 1].start);
+  });
+});
+console.log("Checked the five parts and 151 episode boundaries.");
 const notes = book[32].paragraphs;
 assert.equal(notes.length, 661);
 notes.forEach((note, i) => assert(note.startsWith(`[${i + 1}]`)));
