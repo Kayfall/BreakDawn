@@ -1,0 +1,769 @@
+{
+  "parts": [
+    {
+      "number": "I",
+      "title": "Preparation for the Revelation",
+      "chapters": [
+        {
+          "chapter": 1,
+          "episodes": [
+            {
+              "start": 1,
+              "title": "Shaykh Aḥmad's mission"
+            },
+            {
+              "start": 3,
+              "title": "The prophetic significance of Shíráz"
+            },
+            {
+              "start": 4,
+              "title": "The teachings in Yazd and the promise passed between disciples"
+            },
+            {
+              "start": 11,
+              "title": "The pilgrimage and royal invitation"
+            },
+            {
+              "start": 13,
+              "title": "Opposition, Siyyid Káẓim and the passing of Shaykh Aḥmad"
+            }
+          ]
+        },
+        {
+          "chapter": 2,
+          "episodes": [
+            {
+              "start": 1,
+              "title": "Siyyid Káẓim carries the mission forward"
+            },
+            {
+              "start": 5,
+              "title": "Hints of the Promised One"
+            },
+            {
+              "start": 6,
+              "title": "The remarkable story of Shaykh Ḥasan-i-Zunúzí"
+            },
+            {
+              "start": 20,
+              "title": "Opposition and the trials of Karbilá"
+            },
+            {
+              "start": 21,
+              "title": "The testimony of Shaykh Abú-Turáb"
+            },
+            {
+              "start": 23,
+              "title": "The final instructions, the Arab shepherd and the passing of Siyyid Káẓim"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": "II",
+      "title": "The Declaration and the Spread of the Faith",
+      "chapters": [
+        {
+          "chapter": 3,
+          "episodes": [
+            {
+              "start": 1,
+              "title": "Mullá Ḥusayn's search for the Promised One"
+            },
+            {
+              "start": 10,
+              "title": "The Declaration of the Báb"
+            },
+            {
+              "start": 21,
+              "title": "The recognition of the Báb by Mullá ‘Alíy-i-Basṭámí and the other seekers"
+            },
+            {
+              "start": 27,
+              "title": "Quddús recognizes the Báb"
+            },
+            {
+              "start": 30,
+              "title": "The childhood and early life of the Báb"
+            },
+            {
+              "start": 36,
+              "title": "The Letters of the Living and Ṭáhirih"
+            },
+            {
+              "start": 41,
+              "title": "Mullá Ḥusayn's commission"
+            },
+            {
+              "start": 43,
+              "title": "‘Abdu’l-Vahháb and the trials of Mullá ‘Alíy-i-Basṭámí"
+            },
+            {
+              "start": 48,
+              "title": "The Báb's farewell address to the Letters of the Living"
+            }
+          ]
+        },
+        {
+          "chapter": 4,
+          "episodes": [
+            {
+              "start": 1,
+              "title": "Teaching the Faith in Iṣfahán"
+            },
+            {
+              "start": 6,
+              "title": "Encounters in Káshán and Qum"
+            },
+            {
+              "start": 8,
+              "title": "The message of the Báb reaches Bahá’u’lláh"
+            }
+          ]
+        },
+        {
+          "chapter": 5,
+          "episodes": [
+            {
+              "start": 1,
+              "title": "Mírzá Buzurg and the early life of Bahá’u’lláh"
+            },
+            {
+              "start": 2,
+              "title": "Bahá’u’lláh's first visit to Núr"
+            },
+            {
+              "start": 5,
+              "title": "Bahá’u’lláh spreads the message of the Báb"
+            },
+            {
+              "start": 13,
+              "title": "The Vazír's dream and Bahá’u’lláh's relationship with Ḥájí Mírzá Áqásí"
+            }
+          ]
+        },
+        {
+          "chapter": 6,
+          "episodes": [
+            {
+              "start": 1,
+              "title": "Instructions to the Letters of the Living"
+            },
+            {
+              "start": 3,
+              "title": "The first believers of Khurásán"
+            },
+            {
+              "start": 5,
+              "title": "Mullá Ḥusayn's letter to the Báb"
+            }
+          ]
+        },
+        {
+          "chapter": 7,
+          "episodes": [
+            {
+              "start": 1,
+              "title": "The voyage to the holy land"
+            },
+            {
+              "start": 5,
+              "title": "The journey to Mecca"
+            },
+            {
+              "start": 7,
+              "title": "The Báb's pilgrimage and declaration"
+            },
+            {
+              "start": 8,
+              "title": "The encounter with Mírzá Muḥíṭ"
+            },
+            {
+              "start": 15,
+              "title": "The Sharif of Mecca and the visit to Medina"
+            }
+          ]
+        },
+        {
+          "chapter": 8,
+          "episodes": [
+            {
+              "start": 1,
+              "title": "The farewell to Quddús and his mission"
+            },
+            {
+              "start": 3,
+              "title": "Quddús and Mullá Ṣádiq in Shíráz"
+            },
+            {
+              "start": 8,
+              "title": "The Báb's return to Shíráz"
+            },
+            {
+              "start": 14,
+              "title": "The new believers of Shíráz"
+            },
+            {
+              "start": 20,
+              "title": "The message to Karbilá and the believers' pilgrimage"
+            },
+            {
+              "start": 27,
+              "title": "The testimony of Mullá ‘Abdu’l-Karím"
+            }
+          ]
+        },
+        {
+          "chapter": 9,
+          "episodes": [
+            {
+              "start": 1,
+              "title": "Mullá Ḥusayn returns to Khurásán"
+            },
+            {
+              "start": 3,
+              "title": "The recognition of the Báb by Vaḥíd"
+            },
+            {
+              "start": 17,
+              "title": "The conversion of Ḥujjat of Zanján"
+            },
+            {
+              "start": 20,
+              "title": "The travels and teaching efforts of Quddús"
+            },
+            {
+              "start": 26,
+              "title": "Mullá Ṣádiq's mission in Yazd"
+            },
+            {
+              "start": 36,
+              "title": "The trials and testimonies of the believers"
+            },
+            {
+              "start": 45,
+              "title": "The second Naw-Rúz and the family of the Báb"
+            },
+            {
+              "start": 49,
+              "title": "The persecution and departure of the Báb from Shíráz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": "III",
+      "title": "Imprisonment and the Unfolding Revelation",
+      "chapters": [
+        {
+          "chapter": 10,
+          "episodes": [
+            {
+              "start": 1,
+              "title": "The welcome extended to the Báb"
+            },
+            {
+              "start": 6,
+              "title": "The fears of Ḥájí Mírzá Áqásí and the devotion of Manúchihr Khán"
+            },
+            {
+              "start": 9,
+              "title": "The Báb's encounters with the people of Iṣfahán"
+            },
+            {
+              "start": 11,
+              "title": "Religious opposition and the governor's protection"
+            },
+            {
+              "start": 13,
+              "title": "The passing of Manúchihr Khán and the departure of the Báb"
+            }
+          ]
+        },
+        {
+          "chapter": 11,
+          "episodes": [
+            {
+              "start": 1,
+              "title": "The dream of Ḥájí Mírzá Jání"
+            },
+            {
+              "start": 3,
+              "title": "The Báb's stay in the home of Ḥájí Mírzá Jání"
+            }
+          ]
+        },
+        {
+          "chapter": 12,
+          "episodes": [
+            {
+              "start": 1,
+              "title": "The journey through Qum and Qumrúd"
+            },
+            {
+              "start": 3,
+              "title": "The stay in Kulayn"
+            },
+            {
+              "start": 8,
+              "title": "The arrival in Tabríz"
+            }
+          ]
+        },
+        {
+          "chapter": 13,
+          "episodes": [
+            {
+              "start": 1,
+              "title": "The imprisonment of the Báb and the people of Máh-Kú"
+            },
+            {
+              "start": 4,
+              "title": "Shaykh Ḥasan-i-Zunúzí and the transformation of ‘Alí Khán"
+            },
+            {
+              "start": 8,
+              "title": "The Persian Bayán and the life of the Báb in prison"
+            },
+            {
+              "start": 12,
+              "title": "The dream of the Báb and the affairs of the Persian government"
+            },
+            {
+              "start": 14,
+              "title": "Mullá Ḥusayn's pilgrimage to Máh-Kú"
+            },
+            {
+              "start": 20,
+              "title": "The Báb's parting counsel and transfer to Chihríq"
+            }
+          ]
+        },
+        {
+          "chapter": 14,
+          "episodes": [
+            {
+              "start": 1,
+              "title": "Mullá Ḥusayn journeys to Ṭihrán"
+            },
+            {
+              "start": 3,
+              "title": "The reunion of Mullá Ḥusayn and Quddús"
+            },
+            {
+              "start": 6,
+              "title": "The circumstances of the Cause and the counsel of Quddús"
+            },
+            {
+              "start": 9,
+              "title": "The interview with the Sa‘ídu’l-‘Ulamá’"
+            }
+          ]
+        },
+        {
+          "chapter": 15,
+          "episodes": [
+            {
+              "start": 1,
+              "title": "Ṭáhirih's recognition of the Báb and teaching in Karbilá"
+            },
+            {
+              "start": 6,
+              "title": "Ṭáhirih's journey from Karbilá to Qazvín"
+            },
+            {
+              "start": 9,
+              "title": "Family opposition and the crisis in Qazvín"
+            },
+            {
+              "start": 16,
+              "title": "Ṭáhirih's confinement and Bahá’u’lláh's intervention"
+            },
+            {
+              "start": 20,
+              "title": "The martyrs of Qazvín"
+            },
+            {
+              "start": 27,
+              "title": "Bahá’u’lláh secures Ṭáhirih's release"
+            },
+            {
+              "start": 31,
+              "title": "Ṭáhirih's departure for Khurásán"
+            }
+          ]
+        },
+        {
+          "chapter": 16,
+          "episodes": [
+            {
+              "start": 1,
+              "title": "Preparations for the conference"
+            },
+            {
+              "start": 3,
+              "title": "The disturbances in Mashhad and the journey of Quddús"
+            },
+            {
+              "start": 13,
+              "title": "The Conference of Badasht and the new Dispensation"
+            },
+            {
+              "start": 25,
+              "title": "The incident in Níyálá and its aftermath"
+            }
+          ]
+        },
+        {
+          "chapter": 17,
+          "episodes": [
+            {
+              "start": 1,
+              "title": "The influence of the Báb upon the people of Chihríq"
+            },
+            {
+              "start": 5,
+              "title": "The stories of Mírzá Muḥammad-‘Alí and Mírzá Asadu’lláh"
+            },
+            {
+              "start": 10,
+              "title": "The dervish from India"
+            },
+            {
+              "start": 11,
+              "title": "The farewell to the believers"
+            }
+          ]
+        },
+        {
+          "chapter": 18,
+          "episodes": [
+            {
+              "start": 1,
+              "title": "The Báb's visit to Urúmíyyih"
+            },
+            {
+              "start": 5,
+              "title": "The Báb's arrival at Tabríz"
+            },
+            {
+              "start": 8,
+              "title": "The examination before the religious authorities"
+            },
+            {
+              "start": 13,
+              "title": "The mistreatment of the Báb and His return to Chihríq"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": "IV",
+      "title": "The Age of Heroism and Martyrdom",
+      "chapters": [
+        {
+          "chapter": 19,
+          "episodes": [
+            {
+              "start": 1,
+              "title": "Mullá Ḥusayn's mission and the political circumstances of Persia"
+            },
+            {
+              "start": 7,
+              "title": "Religious hostility and the crisis in Bárfurúsh"
+            },
+            {
+              "start": 13,
+              "title": "Eyewitness testimonies and the plight of the believers"
+            },
+            {
+              "start": 32,
+              "title": "The shrine of Shaykh Ṭabarsí and its guardian's dream"
+            },
+            {
+              "start": 39,
+              "title": "Bahá’u’lláh's visit and the liberation of Quddús"
+            },
+            {
+              "start": 45,
+              "title": "The reunion of Quddús and the companions"
+            },
+            {
+              "start": 56,
+              "title": "The appeal to the Sháh and growing persecution"
+            },
+            {
+              "start": 70,
+              "title": "The trials of Quddús and Bahá’u’lláh's efforts to assist the believers"
+            }
+          ]
+        },
+        {
+          "chapter": 20,
+          "episodes": [
+            {
+              "start": 1,
+              "title": "The final days and martyrdom of Mullá Ḥusayn"
+            },
+            {
+              "start": 9,
+              "title": "The guidance of Quddús and the ordeal of the companions"
+            },
+            {
+              "start": 17,
+              "title": "Hardship and spiritual steadfastness"
+            },
+            {
+              "start": 25,
+              "title": "The declaration of Quddús and the search for peace"
+            },
+            {
+              "start": 32,
+              "title": "The promise of safety and its betrayal"
+            },
+            {
+              "start": 42,
+              "title": "The fates of the surviving companions"
+            },
+            {
+              "start": 51,
+              "title": "The martyrdom of Quddús"
+            },
+            {
+              "start": 55,
+              "title": "Memorial register of the martyrs"
+            }
+          ]
+        },
+        {
+          "chapter": 21,
+          "episodes": [
+            {
+              "start": 1,
+              "title": "The Báb's response to the tragedy of Ṭabarsí"
+            },
+            {
+              "start": 4,
+              "title": "Sayyáḥ and his meeting with Bahá’u’lláh"
+            },
+            {
+              "start": 9,
+              "title": "Nabíl's early life and recognition of the Báb"
+            },
+            {
+              "start": 28,
+              "title": "The imprisonment and steadfastness of the believers"
+            },
+            {
+              "start": 30,
+              "title": "Ḥájí Mírzá Siyyid ‘Alí — the uncle of the Báb"
+            },
+            {
+              "start": 34,
+              "title": "The story of Mírzá Qurbán-‘Alí"
+            },
+            {
+              "start": 41,
+              "title": "The stories of Ḥájí Mullá Ismá‘íl and Siyyid Ḥusayn"
+            },
+            {
+              "start": 45,
+              "title": "The remaining three martyrs"
+            },
+            {
+              "start": 50,
+              "title": "Bahá’u’lláh's recollections and the burial of the martyrs"
+            }
+          ]
+        },
+        {
+          "chapter": 22,
+          "episodes": [
+            {
+              "start": 1,
+              "title": "Vaḥíd's mission and the celebration of Naw-Rúz"
+            },
+            {
+              "start": 3,
+              "title": "Vaḥíd's declaration and the opposition in Yazd"
+            },
+            {
+              "start": 19,
+              "title": "Vaḥíd's family and his departure for Nayríz"
+            },
+            {
+              "start": 29,
+              "title": "Vaḥíd's appeal to the people of Nayríz"
+            },
+            {
+              "start": 33,
+              "title": "The trials of the believers and efforts at reconciliation"
+            },
+            {
+              "start": 75,
+              "title": "The promise of peace and its betrayal"
+            },
+            {
+              "start": 86,
+              "title": "The martyrdom of Vaḥíd and the fate of his companions"
+            }
+          ]
+        },
+        {
+          "chapter": 23,
+          "episodes": [
+            {
+              "start": 1,
+              "title": "The government's decision and the Báb's final arrangements"
+            },
+            {
+              "start": 8,
+              "title": "The Báb and His devoted companion, Anís"
+            },
+            {
+              "start": 13,
+              "title": "The death warrants and Sám Khán's request"
+            },
+            {
+              "start": 19,
+              "title": "The martyrdom of the Báb"
+            },
+            {
+              "start": 26,
+              "title": "The preservation of the sacred remains of the Báb"
+            },
+            {
+              "start": 30,
+              "title": "The aftermath and significance of His martyrdom"
+            }
+          ]
+        },
+        {
+          "chapter": 24,
+          "episodes": [
+            {
+              "start": 1,
+              "title": "The early life of Ḥujjat"
+            },
+            {
+              "start": 4,
+              "title": "Ḥujjat's recognition of the Báb and the ensuing opposition"
+            },
+            {
+              "start": 15,
+              "title": "The Báb's visit to Zanján and Ḥujjat's ordeal in Ṭihrán"
+            },
+            {
+              "start": 28,
+              "title": "The origins of the Zanján upheaval"
+            },
+            {
+              "start": 41,
+              "title": "Ḥujjat's exhortations and the suffering of the believers"
+            },
+            {
+              "start": 47,
+              "title": "The heroism of Zaynab"
+            },
+            {
+              "start": 53,
+              "title": "Prayers, petitions and the news of the Báb's martyrdom"
+            },
+            {
+              "start": 67,
+              "title": "Muḥsin, the wedding and the sacrifices of families"
+            },
+            {
+              "start": 73,
+              "title": "The heroism of Umm-i-Ashraf and the women of Zanján"
+            },
+            {
+              "start": 76,
+              "title": "Deception and the guidance of Ḥujjat"
+            },
+            {
+              "start": 96,
+              "title": "Ḥujjat's family, final days and passing"
+            },
+            {
+              "start": 102,
+              "title": "The fate of the survivors and Nabíl's sources"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": "V",
+      "title": "The Emergence of the Revelation of Bahá’u’lláh",
+      "chapters": [
+        {
+          "chapter": 25,
+          "episodes": [
+            {
+              "start": 1,
+              "title": "Bahá’u’lláh's recollections of His journey"
+            },
+            {
+              "start": 12,
+              "title": "Nabíl's meeting with Bahá’u’lláh"
+            },
+            {
+              "start": 15,
+              "title": "The story of Siyyid Baṣír-i-Hindí"
+            },
+            {
+              "start": 19,
+              "title": "Bahá’u’lláh's mission in Karbilá"
+            }
+          ]
+        },
+        {
+          "chapter": 26,
+          "episodes": [
+            {
+              "start": 1,
+              "title": "The death of the Amír-Niẓám and Bahá’u’lláh's return to Ṭihrán"
+            },
+            {
+              "start": 5,
+              "title": "Bahá’u’lláh's meeting with ‘Aẓím and the assassination crisis"
+            },
+            {
+              "start": 17,
+              "title": "Bahá’u’lláh's imprisonment and the persecution of the Bábís"
+            },
+            {
+              "start": 22,
+              "title": "The story and martyrdom of Ḥájí Sulaymán Khán"
+            },
+            {
+              "start": 34,
+              "title": "The martyrdom of Ṭáhirih"
+            },
+            {
+              "start": 43,
+              "title": "Siyyid Ḥusayn and Bahá’u’lláh's experiences in the Síyáh-Chál"
+            },
+            {
+              "start": 51,
+              "title": "The accusations against Bahá’u’lláh and their collapse"
+            },
+            {
+              "start": 59,
+              "title": "The plundering of Bahá’u’lláh's possessions and the wider persecution"
+            },
+            {
+              "start": 75,
+              "title": "Bahá’u’lláh's release and exile to Baghdád"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "epilogue": "From Darkness to a New Dawn"
+}

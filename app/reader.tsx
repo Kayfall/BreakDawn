@@ -1,6 +1,8 @@
 "use client";
+import Contents, { readingGuide, epilogue } from "./contents";
 import { LocationMap, TermEntry } from "./study-panels";
 import {
+  Fragment,
   useLayoutEffect,
   useEffect,
   useState,
@@ -31,6 +33,9 @@ import { roman, entry } from "./study";
 
 type Panel =
   "Search" | "Bookmarks" | "Reading settings" | "Contents" | Detail | null;
+function scrollToPassage(el: HTMLElement) {
+  (document.getElementById("episode-" + el.id) ?? el).scrollIntoView();
+}
 function Logo() {
   return (
     <svg
@@ -124,7 +129,7 @@ export default function Reader({
     const frame = requestAnimationFrame(() => {
       const el = document.getElementById(chapter + "-" + target);
       if (el) {
-        el.scrollIntoView();
+        scrollToPassage(el);
         el.classList.add("selected");
       } else window.scrollTo(0, 0);
     });
@@ -152,8 +157,13 @@ export default function Reader({
     return () => window.removeEventListener("hashchange", navigate);
   }, []);
   useEffect(() => {
-    if (panel) dialog.current?.showModal();
-    else dialog.current?.close();
+    if (panel) {
+      dialog.current?.showModal();
+      if (panel === "Contents")
+        dialog.current
+          ?.querySelector('[aria-current="page"]')
+          ?.scrollIntoView({ block: "nearest" });
+    } else dialog.current?.close();
   }, [panel]);
   const save = useCallback(
     (id: string) =>
@@ -171,24 +181,14 @@ export default function Reader({
   const go = (id: string) => {
     show(null);
     if (location.hash === "#" + id) {
-      if (id.includes("-")) document.getElementById(id)?.scrollIntoView();
-      else window.scrollTo(0, 0);
+      if (id.includes("-")) {
+        const el = document.getElementById(id);
+        if (el) scrollToPassage(el);
+      } else window.scrollTo(0, 0);
     } else location.hash = id;
   };
-  const contents = (
-    <nav aria-label="Table of contents">
-      {book.map(({ title }, i) => (
-        <button
-          key={i}
-          onClick={() => go(String(i))}
-          aria-current={chapter === i ? "page" : undefined}
-        >
-          <span>{roman[i] || "·"}</span>
-          {title}
-        </button>
-      ))}
-    </nav>
-  );
+  const contents = <Contents book={book} chapter={chapter} go={go} />;
+  const { part, episodes } = readingGuide(chapter);
 
   return (
     <div data-theme={theme} className={hidden ? "collapsed" : ""}>
@@ -257,7 +257,7 @@ export default function Reader({
           <div className="inner">
             <small>
               {roman[chapter]
-                ? "Chapter " + roman[chapter]
+                ? "Part " + part?.number + " · Chapter " + roman[chapter]
                 : "The Dawn-Breakers"}
               <i />
             </small>
@@ -267,6 +267,8 @@ export default function Reader({
                   The Mission of
                   <br /> Shaykh Aḥmad-i-Aḥsá’í
                 </>
+              ) : chapter === 27 ? (
+                epilogue
               ) : (
                 current.title
               )}
@@ -308,17 +310,31 @@ export default function Reader({
           {paragraphs?.slice(offset, offset + limit).map((p, local) => {
             const i = offset + local;
             const id = chapter + "-" + (i + 1);
+            const episode =
+              episodes?.findLastIndex((e) => e.start <= i + 1) ?? -1;
+            const currentEpisode = episodes?.[episode];
             return (
-              <Passage
-                key={id}
-                id={id}
-                text={p}
-                first={i === 0 && !!roman[chapter]}
-                open={open}
-                save={save}
-                saved={marks.includes(id)}
-                active={analysis === id}
-              />
+              <Fragment key={id}>
+                {currentEpisode &&
+                  (currentEpisode.start === i + 1 || local === 0) && (
+                    <h2 id={"episode-" + id} className="episode-heading">
+                      <small>
+                        Episode {chapter}.{episode + 1}
+                        {currentEpisode.start !== i + 1 && " · continued"}
+                      </small>
+                      {currentEpisode.title}
+                    </h2>
+                  )}
+                <Passage
+                  id={id}
+                  text={p}
+                  first={i === 0 && !!roman[chapter]}
+                  open={open}
+                  save={save}
+                  saved={marks.includes(id)}
+                  active={analysis === id}
+                />
+              </Fragment>
             );
           })}
           {offset + limit < current.count ? (
@@ -384,18 +400,6 @@ export default function Reader({
         {panel && (
           <div className="drawer">
             <div className="flex justify-between items-center">
-              {panel !== "Contents" && (
-                <button
-                  className="drawer-contents"
-                  aria-label="Open table of contents"
-                  onClick={() => {
-                    dialog.current?.scrollTo(0, 0);
-                    show("Contents");
-                  }}
-                >
-                  <PanelLeftOpen size={20} />
-                </button>
-              )}
               <h2 id="panelTitle">
                 {typeof panel === "string"
                   ? panel

@@ -23,6 +23,12 @@ npm start
 
 The test command checks the book structure, 661 numbered footnotes, study entry types, paragraph references and TypeScript. The build prerenders Chapter I and generates a static JSON response for each section under `/sections/[id]`. The reader uses the URL fragment for navigation and caches sections in memory as they are requested. Footnotes, map code and glossary drafts load on demand. Opening Search starts a Web Worker that loads and indexes the full text locally. Searches reuse the worker until the page unloads. Browsers that block workers run the same search on the main thread. See [performance measurements and reproduction steps](PERFORMANCE.md). It renders up to 32 paragraphs at once. Use Continue reading at the end of a group. Bookmarks and reader preferences stay in local storage on the current browser and origin.
 
+## Parts and episodes
+
+The main Contents menu groups 26 chapters into five parts. Select a chapter title to read from its start, or use the chevron to browse its episodes. Each episode opens at the first paragraph in its range. A continued heading identifies the current episode when a 32-paragraph group starts midway through it. The epilogue is a single reading. The introduction and reference sections remain individually accessible.
+
+Edit [content/episodes.json](content/episodes.json) to adjust the guide. Each `start` is a one-based paragraph number in the local chapter. The range ends just before the next start or at the end of the chapter. The supplied Anís index numbers were matched by passage text, since they differ from local paragraph numbers. Keep the first start at 1 and the remaining starts strictly increasing. Episode headings are separate from the book text, so search, bookmarks and annotations retain their paragraph IDs.
+
 ## Write your study material
 
 Edit [content/study.json](content/study.json). Leave the source text in [content/book.json](content/book.json) separate. Term definitions use the glossary drafts below unless you supply your own writing. Other missing entries display WIP. For example, the following fields can replace the four empty objects in the study file.
