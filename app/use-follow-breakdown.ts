@@ -34,7 +34,7 @@ function readingAnchor(
 
 export function useFollowBreakdown(
   chapter: number,
-  offset: number,
+  target: { paragraph: number },
   select: (id: string) => void,
 ) {
   const readerRef = useRef<HTMLElement>(null);
@@ -140,6 +140,6 @@ export function useFollowBreakdown(
       window.removeEventListener("scroll", schedule);
       reader.removeEventListener("scroll", schedule);
     };
-  }, [chapter, offset, select]);
+  }, [chapter, target, select]);
   return readerRef;
 }

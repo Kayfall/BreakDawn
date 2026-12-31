@@ -639,6 +639,7 @@ main.split {
     height: calc(100dvh - var(--bottom, 37dvh) - var(--bar));
     overflow: auto;
   }
+  .split .episode-heading,
   .split .passage {
     scroll-margin-top: 15px;
   }

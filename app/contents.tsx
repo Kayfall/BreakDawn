@@ -17,10 +17,12 @@ export default function Contents({
   book,
   chapter,
   go,
+  onEpisode,
 }: {
   book: { title: string }[];
   chapter: number;
   go: (id: string) => void;
+  onEpisode: (chapter: number, paragraph: number) => void;
 }) {
   const [expanded, expand] = useState<number | null>(chapter);
   const nav = useRef<HTMLElement>(null);
@@ -79,7 +81,7 @@ export default function Contents({
               {expanded === i && (
                 <div className="episode-list">
                   {episodes.map(({ start, title }, n) => (
-                    <button key={start} onClick={() => go(i + "-" + start)}>
+                    <button key={start} onClick={() => onEpisode(i, start)}>
                       <span>
                         {i}.{n + 1}
                       </span>
