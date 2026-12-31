@@ -34,7 +34,15 @@ import { roman, entry } from "./study";
 type Panel =
   "Search" | "Bookmarks" | "Reading settings" | "Contents" | Detail | null;
 function scrollToPassage(el: HTMLElement) {
-  (document.getElementById("episode-" + el.id) ?? el).scrollIntoView();
+  const heading = document.getElementById("episode-" + el.id);
+  (heading ?? el).scrollIntoView();
+  // In a short split reader a long heading can fill the entire reading area.
+  if (heading) {
+    const bottom =
+      el.closest("main")?.getBoundingClientRect().bottom ?? innerHeight;
+    if (el.getBoundingClientRect().top + 48 > Math.min(bottom, innerHeight))
+      el.scrollIntoView();
+  }
 }
 function Logo() {
   return (
@@ -116,28 +124,33 @@ export default function Reader({
       ? directory.find((item) => item.key === panel.key)
       : undefined;
 
-  const [target, setTarget] = useState(0);
+  const [target, setTarget] = useState({ paragraph: 0, episode: false });
   const limit = 32;
-  const offset = Math.floor(Math.max(0, target - 1) / limit) * limit;
-  const readerRef = useFollowBreakdown(
-    paragraphs ? chapter : -1,
-    offset,
-    setAnalysis,
-  );
-  useEffect(() => {
+  const offset = Math.floor(Math.max(0, target.paragraph - 1) / limit) * limit;
+  // Position the reader before the scroll follower records its new anchor.
+  // Each click gets a fresh target, even when the URL is already correct.
+  useLayoutEffect(() => {
     if (!paragraphs) return;
-    const frame = requestAnimationFrame(() => {
-      const el = document.getElementById(chapter + "-" + target);
+    const el = document.getElementById(chapter + "-" + target.paragraph);
+    const position = () => {
       if (el) {
         scrollToPassage(el);
         el.classList.add("selected");
       } else window.scrollTo(0, 0);
-    });
+    };
+    let frame: number | undefined;
+    if (target.episode) position();
+    else frame = requestAnimationFrame(position);
     return () => {
-      cancelAnimationFrame(frame);
-      document.querySelector(".selected")?.classList.remove("selected");
+      if (frame !== undefined) cancelAnimationFrame(frame);
+      el?.classList.remove("selected");
     };
   }, [chapter, target, paragraphs]);
+  const readerRef = useFollowBreakdown(
+    paragraphs ? chapter : -1,
+    target,
+    setAnalysis,
+  );
   useEffect(() => {
     const navigate = () => {
       const [c, p] = location.hash.slice(1).split("-").map(Number);
@@ -145,7 +158,10 @@ export default function Reader({
       setAnalysis("");
       setChapter(index);
       show(null);
-      setTarget(p > 0 && p <= book[index].count ? p : 0);
+      setTarget({
+        paragraph: p > 0 && p <= book[index].count ? p : 0,
+        episode: false,
+      });
     };
     navigate();
     window.addEventListener("hashchange", navigate);
@@ -187,7 +203,19 @@ export default function Reader({
       } else window.scrollTo(0, 0);
     } else location.hash = id;
   };
-  const contents = <Contents book={book} chapter={chapter} go={go} />;
+  function goToEpisode(nextChapter: number, paragraph: number) {
+    const id = nextChapter + "-" + paragraph;
+    // Avoid the native hash jump and the general hashchange handler, which
+    // closes Breakdown. Keep the normal paragraph URL for sharing and Back.
+    if (location.hash !== "#" + id) history.pushState(null, "", "#" + id);
+    show(null);
+    setChapter(nextChapter);
+    setTarget({ paragraph, episode: true });
+    setAnalysis((current) => (current ? id : ""));
+  }
+  const contents = (
+    <Contents book={book} chapter={chapter} go={go} onEpisode={goToEpisode} />
+  );
   const { part, episodes } = readingGuide(chapter);
 
   return (

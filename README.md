@@ -25,7 +25,9 @@ The test command checks the book structure, 661 numbered footnotes, study entry 
 
 ## Parts and episodes
 
-The main Contents menu groups 26 chapters into five parts. Select a chapter title to read from its start, or use the chevron to browse its episodes. Each episode opens at the first paragraph in its range. A continued heading identifies the current episode when a 32-paragraph group starts midway through it. The epilogue is a single reading. The introduction and reference sections remain individually accessible.
+The main Contents menu groups 26 chapters into five parts. Select a chapter title to read from its start, or use the chevron to browse its episodes. Each episode opens at the first paragraph in its range. If Breakdown is open, it follows the jump to that paragraph and stays open. Selecting the same episode again returns to its start. A continued heading identifies the current episode when a 32-paragraph group starts midway through it. The epilogue is a single reading. The introduction and reference sections remain individually accessible.
+
+To test episode jumps with the production server running, use the Python Playwright and Chromium setup in [PERFORMANCE.md](PERFORMANCE.md) and run `python scripts/episode-navigation.py http://localhost:3000`.
 
 Edit [content/episodes.json](content/episodes.json) to adjust the guide. Each `start` is a one-based paragraph number in the local chapter. The range ends just before the next start or at the end of the chapter. The supplied Anís index numbers were matched by passage text, since they differ from local paragraph numbers. Keep the first start at 1 and the remaining starts strictly increasing. Episode headings are separate from the book text, so search, bookmarks and annotations retain their paragraph IDs.
 
