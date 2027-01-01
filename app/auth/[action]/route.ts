@@ -1,5 +1,5 @@
 import { createServerClient } from "@supabase/ssr";
-import { createClient } from "@supabase/supabase-js";
+import { createClient, type AuthError } from "@supabase/supabase-js";
 import { cookies } from "next/headers";
 import { NextRequest } from "next/server";
 
@@ -67,9 +67,27 @@ export async function GET(request: NextRequest, context: Context) {
   });
 }
 
+// Supabase may return 400 when a persisted refresh token is no longer valid.
+// Network failures and service errors must never invalidate a usable session.
+function endedSession(error: AuthError) {
+  return (
+    error.name === "AuthSessionMissingError" ||
+    error.status === 401 ||
+    error.status === 403 ||
+    [
+      "refresh_token_not_found",
+      "refresh_token_already_used",
+      "session_expired",
+      "session_not_found",
+      "bad_jwt",
+      "user_not_found",
+    ].includes(error.code ?? "")
+  );
+}
+
 export async function POST(request: NextRequest, context: Context) {
   if (
-    request.headers.get("origin") !== site(request) ||
+    request.headers.get("origin") !== request.nextUrl.origin ||
     request.headers.get("content-type") !== "application/json"
   )
     return json({}, 403);
@@ -96,13 +114,13 @@ export async function POST(request: NextRequest, context: Context) {
       data: { user },
       error,
     } = await auth.getUser();
-    if (
-      error &&
-      error.name !== "AuthSessionMissingError" &&
-      error.status !== 401 &&
-      error.status !== 403
-    )
-      return json({}, 502);
+    if (error) {
+      if (!endedSession(error)) return json({}, 502);
+      return json(
+        { expired: error.name !== "AuthSessionMissingError" },
+        action === "status" ? 200 : 401,
+      );
+    }
     if (!user || user.is_anonymous || user.app_metadata.provider !== "google")
       return json({}, action === "status" ? 200 : 401);
 
