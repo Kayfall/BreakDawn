@@ -17,6 +17,7 @@ deleted = []
 age = 0
 reject_refresh = False
 refreshes = []
+items = {}
 
 
 def encode(value):
@@ -31,7 +32,28 @@ class MockAuth(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(json.dumps(data).encode())
 
+    def study(self):
+        if not self.path.startswith("/rest/v1/reader_items"):
+            return False
+        assert self.headers["apikey"] == "test-public"
+        assert self.headers["Authorization"].startswith("Bearer ey")
+        if self.command == "POST":
+            rows = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
+            for row in rows:
+                assert row["owner"] == user["id"]
+                items[row["key"]] = row["value"]
+        else:
+            query = parse_qs(urlsplit(self.path).query)
+            assert query["owner"] == ["eq." + user["id"]]
+            if self.command == "DELETE":
+                for key in query["key"][0][4:-1].split(","):
+                    items.pop(key, None)
+        self.reply([dict(key=k, value=v) for k, v in items.items()])
+        return True
+
     def do_GET(self):
+        if self.study():
+            return
         if self.path.startswith("/auth/v1/authorize?"):
             query = parse_qs(urlsplit(self.path).query)
             assert query["provider"] == ["google"] and query["code_challenge"]
@@ -44,6 +66,8 @@ class MockAuth(BaseHTTPRequestHandler):
             self.reply(user)
 
     def do_POST(self):
+        if self.study():
+            return
         if self.path.startswith("/auth/v1/logout"):
             return self.reply({})
         assert self.path.startswith("/auth/v1/token")
@@ -61,6 +85,8 @@ class MockAuth(BaseHTTPRequestHandler):
         self.reply(dict(user=user, access_token=token, refresh_token="fake", expires_in=3600, token_type="bearer"))
 
     def do_DELETE(self):
+        if self.study():
+            return
         assert self.path == "/auth/v1/admin/users/" + user["id"]
         assert self.headers["apikey"] == "test-private"
         deleted.append(user["id"])
@@ -82,6 +108,12 @@ with ThreadingHTTPServer(("127.0.0.1", 54329), MockAuth) as server, sync_playwri
     assert delete("https://example.org", user["id"]) == 403
     assert delete(site, user["id"]) == 401
     page.goto(site + "/#2-4", wait_until="networkidle")
+    page.locator('[id="2-8"]').evaluate("e=>e.scrollIntoView()")
+    page.wait_for_timeout(600)
+    page.goto("about:blank")
+    page.goto(site,wait_until="networkidle")
+    expect(page.locator('[id="2-8"]')).to_be_in_viewport()
+    assert not page.locator(".complete").count()
     click("Account")
     age = 600
     click("Continue with Google")
@@ -117,15 +149,71 @@ with ThreadingHTTPServer(("127.0.0.1", 54329), MockAuth) as server, sync_playwri
     reject_refresh = True
     reopen_expired()
     expect(page.get_by_role("button", name="Continue with Google")).to_be_visible()
-    expect(page.get_by_text("Your session ended", exact=False)).to_be_visible()
+    assert not page.locator(".complete").count()
     assert len(refreshes) == 2
     assert not any(c["name"].endswith("auth-token") for c in page.context.cookies())
     reject_refresh = False
     click("Continue with Google")
     expect(page.get_by_text(user["email"])).to_be_visible()
+    expect(page.locator("dialog .sync")).to_have_text("Synced")
+    click("Close")
+    page.locator("dialog").wait_for(state="hidden")
+    page.goto(site + "/#2-4",wait_until="networkidle")
+    click("Bookmark paragraph 4")
+    page.locator(".complete").first.click()
+    page.locator('[id="2-4"] p').evaluate("""p=>{
+        const r=document.createRange();
+        r.selectNodeContents(p);r.setEnd(p.firstChild,3);
+        const s=getSelection();s.removeAllRanges();s.addRange(r)
+    }""")
+    click("Notes and highlights for paragraph 4")
+    page.get_by_label("Private note").fill("Private reflection")
+    click("Save note")
+    click("Mint")
+    expect(page.locator("dialog .sync")).to_have_text("Synced")
+    assert items["note:2-4"]=="Private reflection" and items["bookmark:2-4"]=="1"
+    assert any(k.startswith("episode:2-") for k in items)
+    assert items["highlight:2-4:0:3"]=="Mint"
+    click("Close")
+    page.locator("dialog").wait_for(state="hidden")
+    page.locator('[id="2-8"]').evaluate("e=>e.scrollIntoView()")
+    page.wait_for_timeout(600)
+    page.goto("about:blank")
+    page.wait_for_timeout(600)
+    assert items["position"].startswith("2-8:"),items["position"]
+    # Fresh browser storage on another device with the same authenticated session.
+    other = browser.new_context(storage_state={"cookies":page.context.cookies(),"origins":[]})
+    second=other.new_page()
+    second.goto(site,wait_until="networkidle")
+    expect(second.locator('[id="2-8"]')).to_be_in_viewport()
+    expect(second.locator('[id="2-4"] mark').first).to_be_attached()
+    expect(second.get_by_label("Bookmark paragraph 4",exact=True)).to_have_attribute("aria-pressed","true")
+    second.get_by_role("button",name="My study",exact=True).first.click()
+    second.get_by_role("button",name="Notes",exact=True).click()
+    expect(second.get_by_text("Private reflection",exact=False)).to_be_visible()
+    second.get_by_role("button",name="Highlights",exact=True).click()
+    expect(second.locator("dialog mark").first).to_have_text(second.locator('[id="2-4"] p').text_content()[:3])
+    second.get_by_role("button",name="Progress",exact=True).click()
+    second.locator("dialog summary").first.click()
+    second.locator("details[open]").get_by_text("Mark chapter complete",exact=True).click()
+    expect(second.get_by_text("1 of 26 chapters")).to_be_visible()
+    expect(second.locator("dialog .sync")).to_have_text("Synced")
+    other.close()
+    page.goto(site,wait_until="networkidle")
+    click("Account")
+    response=page.request.post(site+"/auth/study",headers={"Origin":site},data={"owner":"other","changes":[{"key":"note:2-4","value":"bad"}]})
+    assert response.status==409
     assert delete(site, "other") == 409
     assert delete(site, user["id"]) == 403
     assert not deleted
+    toggle = page.get_by_label("Sync my reading position")
+    toggle.uncheck()
+    expect(page.locator("dialog .sync")).to_have_text("Synced")
+    assert "position" not in items and items["sync"] == "off"
+    assert page.evaluate("id => localStorage.getItem('place:' + id)", user["id"])
+    toggle.check()
+    expect(page.locator("dialog .sync")).to_have_text("Synced")
+    assert "position" in items and "sync" not in items
     click("Sign out")
     expect(page.get_by_text("Signed out on this device.")).to_be_visible()
     assert delete(site, user["id"]) == 401

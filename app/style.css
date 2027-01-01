@@ -1045,3 +1045,37 @@ nav .episode-toggle {
   .brand small { display: none; }
   .tools { gap: 9px; }
 }
+
+.study-tools {
+  display: grid;
+  gap: 16px;
+  line-height: 1.55;
+  margin-block: 18px;
+  font-size: 15px;
+}
+.study-tools h3 { margin: 0; }
+.study-tools h4, .study-tools summary { font-weight: 550; }
+.study-tools details { padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.study-tools summary { cursor: pointer; font: 500 17px/1.5 var(--serif); }
+.study-tools label { display: flex; align-items: baseline; gap: 10px; }
+.study-tools input[type="checkbox"] { width: 16px; height: 16px; flex: none; margin: 0; accent-color: var(--green); }
+.study-tools details > :is(label, button) { margin-top: 14px; }
+.study-tools progress { width: 100%; height: 9px; accent-color: var(--green); }
+.study-tools textarea {
+  width: 100%; border: 1px solid var(--line); padding: 12px;
+  border-radius: 8px; background: var(--side); font: 400 17px/1.6 var(--serif);
+}
+.study-tools .chip { justify-self: start; font-size: 13px; }
+.study-tools small,.sync { font-size: 13px; color: var(--muted); }
+.study-tools blockquote, .saved-highlight { max-height: 200px; overflow: auto; }
+.study-tools .hit { max-height: 180px; overflow: auto; white-space: pre-wrap; }
+.sync { margin-bottom: 10px; }
+.sync-warning { position:fixed; bottom:12px; right:12px; z-index:5; background:var(--side); padding:10px; border:1px solid var(--gold); border-radius:8px; }
+.complete { display: block; margin-top: 10px; font: 500 13px/1.5 "Inter Variable", sans-serif; color: var(--green); }
+.complete[aria-pressed=true],.actions [data-noted=true] { background: var(--active); border-radius: 4px; }
+.swatch { padding: 7px 11px; border-radius: 7px; font-size:14px; }
+[data-color="Amber"] { --paint: #ffcf4b; }
+[data-color="Mint"] { --paint: #78d8ae; }
+[data-color="Rose"] { --paint: #fb95a5; }
+mark[data-color], .swatch { background: color-mix(in srgb, var(--paint) 42%, transparent); color: inherit; }
+[data-theme="Night"] :is(mark[data-color],.swatch) { background:color-mix(in srgb,var(--paint) 22%,transparent); }

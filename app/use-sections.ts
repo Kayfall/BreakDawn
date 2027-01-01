@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 
 const requests = new Map<number, Promise<string[]>>();
-function load(id: number) {
+export function load(id: number) {
   let request = requests.get(id);
   if (!request) {
     request = fetch("/sections/" + id)

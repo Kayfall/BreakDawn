@@ -1,3 +1,4 @@
+import { storage } from "../../reader-storage";
 import { createServerClient } from "@supabase/ssr";
 import { createClient, type AuthError } from "@supabase/supabase-js";
 import { cookies } from "next/headers";
@@ -39,7 +40,7 @@ async function session(request: NextRequest) {
           jar.set(name, value, options);
       },
     },
-  }).auth;
+  });
 }
 
 type Context = { params: Promise<{ action: string }> };
@@ -49,7 +50,7 @@ export async function GET(request: NextRequest, context: Context) {
   const code = request.nextUrl.searchParams.get("code");
   let success = false;
   try {
-    const auth = await session(request);
+    const auth = (await session(request))?.auth;
     if (auth && code) {
       const { data, error } = await auth.exchangeCodeForSession(code);
       success = !error && data.user?.app_metadata.provider === "google";
@@ -93,8 +94,9 @@ export async function POST(request: NextRequest, context: Context) {
     return json({}, 403);
   const { action } = await context.params;
   try {
-    const auth = await session(request);
-    if (!auth) return json({ unavailable: true }, 503);
+    const db = await session(request);
+    const auth = db?.auth;
+    if (!auth || !db) return json({ unavailable: true }, 503);
     if (action === "login") {
       const { data, error } = await auth.signInWithOAuth({
         provider: "google",
@@ -109,7 +111,8 @@ export async function POST(request: NextRequest, context: Context) {
       const { error } = await auth.signOut({ scope: "local" });
       return json({}, error ? 502 : 200);
     }
-    if (action !== "status" && action !== "delete") return json({}, 404);
+    if (action !== "study" && action !== "status" && action !== "delete")
+      return json({}, 404);
     const {
       data: { user },
       error,
@@ -127,6 +130,10 @@ export async function POST(request: NextRequest, context: Context) {
     if (action === "status") return json({ id: user.id, email: user.email });
     // A second tab could have switched accounts since the prompt opened.
     const body = await request.json();
+    if (action === "study") {
+      const result = await storage(db, user.id, body);
+      return json(result, result.error ?? 200);
+    }
     if (body.confirm !== user.id) return json({}, 409);
     const { data } = await auth.getClaims();
     const recent = data?.claims.amr?.some(
