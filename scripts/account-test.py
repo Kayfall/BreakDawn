@@ -12,7 +12,7 @@ from playwright.sync_api import sync_playwright, expect
 
 site = "http://localhost:3055"
 user = dict(id="bbe176bf-181b-4d3a-ad99-222222222222", email="reader@example.org",
-            app_metadata={"provider": "google"})
+            app_metadata={"provider": "google"}, user_metadata={"full_name": "Robin Reader"})
 deleted = []
 age = 0
 reject_refresh = False
@@ -84,6 +84,13 @@ class MockAuth(BaseHTTPRequestHandler):
         token = encode(dict(alg="HS256")) + "." + encode(claims) + ".ZmFrZQ"
         self.reply(dict(user=user, access_token=token, refresh_token="fake", expires_in=3600, token_type="bearer"))
 
+    def do_PUT(self):
+        assert self.path == "/auth/v1/user"
+        assert self.headers["Authorization"].startswith("Bearer ey")
+        body = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
+        user["user_metadata"].update(body["data"])
+        self.reply(user)
+
     def do_DELETE(self):
         if self.study():
             return
@@ -118,6 +125,11 @@ with ThreadingHTTPServer(("127.0.0.1", 54329), MockAuth) as server, sync_playwri
     age = 600
     click("Continue with Google")
     expect(page.get_by_text(user["email"])).to_be_visible()
+    expect(page.get_by_text("Robin Reader", exact=True)).to_be_visible()
+    click("Edit display name")
+    page.get_by_label("Display name", exact=True).fill("Robin James")
+    click("Save name")
+    expect(page.get_by_text("Robin James", exact=True)).to_be_visible()
     assert "#2-" in page.url
     assert any(c["httpOnly"] and c["name"].endswith("auth-token") for c in page.context.cookies())
     def reopen_expired():
@@ -136,6 +148,7 @@ with ThreadingHTTPServer(("127.0.0.1", 54329), MockAuth) as server, sync_playwri
 
     reopen_expired()
     expect(page.get_by_text(user["email"])).to_be_visible()
+    expect(page.get_by_text("Robin James", exact=True)).to_be_visible()
     assert len(refreshes) == 1
     # A temporary outage must leave the session intact for retry.
     click("Close")
@@ -160,7 +173,14 @@ with ThreadingHTTPServer(("127.0.0.1", 54329), MockAuth) as server, sync_playwri
     page.locator("dialog").wait_for(state="hidden")
     page.goto(site + "/#2-4",wait_until="networkidle")
     click("Bookmark paragraph 4")
-    page.locator(".complete").first.click()
+    assert page.locator(".episode-heading .complete").count() == 0
+    finish = page.locator('[id="2-4"] + .episode-end .complete')
+    expect(finish).to_have_text("Mark episode 2.1 complete")
+    finish.click()
+    expect(finish).to_have_attribute("aria-pressed", "true")
+    finish.click()
+    expect(finish).to_have_attribute("aria-pressed", "false")
+    finish.click()
     page.locator('[id="2-4"]').evaluate("el => el.scrollIntoView()")
     page.locator('[id="2-4"] p').evaluate("""p=>{
         const r=document.createRange();
@@ -202,8 +222,11 @@ with ThreadingHTTPServer(("127.0.0.1", 54329), MockAuth) as server, sync_playwri
     expect(second.locator('[id="2-8"]')).to_be_in_viewport()
     expect(second.locator('[id="2-4"] mark').first).to_be_attached()
     expect(second.get_by_label("Bookmark paragraph 4",exact=True)).to_have_attribute("aria-pressed","true")
-    second.get_by_role("button",name="My study",exact=True).first.click()
-    second.get_by_role("button",name="Notes",exact=True).click()
+    second.get_by_role("button",name="Account",exact=True).click()
+    expect(second.get_by_text("Robin James",exact=True)).to_be_visible()
+    grid = second.locator(".profile-grid")
+    expect(grid.locator("button span")).to_have_text(["1/151","1","1","1"])
+    grid.locator("button").filter(has_text="Notes").click()
     expect(second.get_by_text("Private reflection",exact=False)).to_be_visible()
     second.get_by_role("button",name="Highlights",exact=True).click()
     expect(second.locator("dialog mark").first).to_have_text(second.locator('[id="2-4"] p').text_content()[:3])

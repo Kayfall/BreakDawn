@@ -4,7 +4,7 @@ import { useLibrary, remember } from "./use-library";
 import { usePosition } from "./use-position";
 import { episodeKey } from "./library";
 import { SelectionTools } from "./selection-tools";
-import { StudyDashboard } from "./study-tools";
+import { StudyDashboard, type StudyTab } from "./study-tools";
 import Account, { restoreAccountReturn } from "./account";
 import Contents, { readingGuide, epilogue } from "./contents";
 import { LocationMap, TermEntry } from "./study-panels";
@@ -19,6 +19,8 @@ import {
 } from "react";
 import {
   CircleUserRound,
+  CircleCheck,
+  Circle,
   Bookmark,
   Search,
   PanelLeftClose,
@@ -286,6 +288,7 @@ export default function Reader({
   useEffect(() => {
     if (panel) {
       dialog.current?.showModal();
+      dialog.current?.scrollTo(0, 0);
       if (panel === "Contents")
         dialog.current
           ?.querySelector('[aria-current="page"]')
@@ -330,8 +333,13 @@ export default function Reader({
     setTarget({ paragraph, episode: true });
     setAnalysis((current) => (current ? id : ""));
   }
+  const [studyTab, setStudyTab] = useState<StudyTab>("Progress");
+  function openStudy(tab: StudyTab) {
+    setStudyTab(tab);
+    show("My study");
+  }
   const myStudy = (
-    <button className="chip" onClick={() => show("My study")}>
+    <button className="chip" onClick={() => openStudy("Progress")}>
       My study
     </button>
   );
@@ -496,6 +504,13 @@ export default function Reader({
             const episode =
               episodes?.findLastIndex((e) => e.start <= i + 1) ?? -1;
             const currentEpisode = episodes?.[episode];
+            const lastParagraph =
+              (episodes?.[episode + 1]?.start ?? paragraphs.length + 1) - 1;
+            const completion =
+              owner && currentEpisode && i + 1 === lastParagraph
+                ? episodeKey(chapter, currentEpisode.start)
+                : "";
+            const done = !!items[completion];
             return (
               <Fragment key={id}>
                 {currentEpisode &&
@@ -506,25 +521,6 @@ export default function Reader({
                         {currentEpisode.start !== i + 1 && " · continued"}
                       </small>
                       {currentEpisode.title}
-                      {owner && (
-                        <button
-                          className="complete"
-                          aria-pressed={
-                            !!items[episodeKey(chapter, currentEpisode.start)]
-                          }
-                          onClick={() => {
-                            const key = episodeKey(
-                              chapter,
-                              currentEpisode.start,
-                            );
-                            edit([{ key, value: items[key] ? null : "1" }]);
-                          }}
-                        >
-                          {items[episodeKey(chapter, currentEpisode.start)]
-                            ? "✓ Completed"
-                            : "Mark complete"}
-                        </button>
-                      )}
                     </h2>
                   )}
                 <Passage
@@ -537,6 +533,29 @@ export default function Reader({
                   saved={marks.includes(id)}
                   active={analysis === id}
                 />
+                {completion && (
+                  <div className="episode-end">
+                    <button
+                      className="complete"
+                      aria-pressed={done}
+                      onClick={() =>
+                        edit([{ key: completion, value: done ? null : "1" }])
+                      }
+                    >
+                      {done ? <CircleCheck size={19} /> : <Circle size={19} />}
+                      {done ? (
+                        <>
+                          Episode {chapter}.{episode + 1} complete{" "}
+                          <span>Undo</span>
+                        </>
+                      ) : (
+                        <>
+                          Mark episode {chapter}.{episode + 1} complete
+                        </>
+                      )}
+                    </button>
+                  </div>
+                )}
               </Fragment>
             );
           })}
@@ -603,7 +622,15 @@ export default function Reader({
         {panel && (
           <div className="drawer">
             <div className="flex justify-between items-center">
-              <h2 id="panelTitle">
+              <h2 id="panelTitle" className="flex items-center gap-2">
+                {owner && panel === "My study" && (
+                  <button
+                    aria-label="Back to account"
+                    onClick={() => show("Account")}
+                  >
+                    <ChevronLeft size={19} />
+                  </button>
+                )}
                 {typeof panel === "string"
                   ? panel
                   : (index?.heading ?? panel.mode)}
@@ -631,6 +658,7 @@ export default function Reader({
             )}
             {panel === "My study" && owner && (
               <StudyDashboard
+                initialTab={studyTab}
                 library={library}
                 book={book}
                 go={go}
@@ -638,35 +666,13 @@ export default function Reader({
               />
             )}
             {panel === "Account" && (
-              <>
-                {owner && (
-                  <div className="study-tools">
-                    {myStudy}
-                    <label>
-                      <input
-                        type="checkbox"
-                        checked={items.sync !== "off"}
-                        onChange={(e) => {
-                          edit([
-                            {
-                              key: "sync",
-                              value: e.target.checked ? null : "off",
-                            },
-                          ]);
-                          if (!e.target.checked)
-                            edit([{ key: "position", value: null }]);
-                        }}
-                      />
-                      Sync my reading position
-                    </label>
-                    <small>
-                      Select text in a paragraph to highlight it or save a
-                      private note.
-                    </small>
-                  </div>
-                )}
-                <Account failed={loginFailed} />
-              </>
+              <Account
+                failed={loginFailed}
+                library={library}
+                openStudy={openStudy}
+                openBookmarks={() => show("Bookmarks")}
+                openSearch={() => show("Search")}
+              />
             )}
             {panel === "Contents" && (
               <>
