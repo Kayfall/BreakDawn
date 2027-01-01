@@ -21,6 +21,20 @@ export function restoreAccountReturn() {
   return result;
 }
 
+// Closing the drawer should not abort a refresh after its token has rotated.
+// Share an in-flight status check across rapid closes and reopens.
+let checking: Promise<Response> | undefined;
+function readStatus() {
+  checking ??= fetch("/auth/status", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: "{}",
+  }).finally(() => {
+    checking = undefined;
+  });
+  return checking.then((response) => response.clone());
+}
+
 export default function Account({ failed }: { failed: boolean }) {
   const [member, setMember] = useState<Member | null>(null);
   const [pending, setPending] = useState(true);
@@ -36,15 +50,19 @@ export default function Account({ failed }: { failed: boolean }) {
     setPending(true);
     if (action !== "status" || retry) setMessage("");
     try {
-      const response = await fetch("/auth/" + action, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          confirm: action === "delete" ? member?.id : undefined,
-        }),
-        signal,
-      });
+      const response =
+        action === "status"
+          ? await readStatus()
+          : await fetch("/auth/" + action, {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                confirm: action === "delete" ? member?.id : undefined,
+              }),
+              signal,
+            });
       const data = await response.json();
+      if (signal?.aborted) return;
       if (data.unavailable) {
         setUnavailable(true);
         setMessage(
@@ -80,15 +98,20 @@ export default function Account({ failed }: { failed: boolean }) {
         location.assign(data.url);
         return;
       }
+      if (data.expired)
+        setMessage("Your session ended. Sign in again to continue.");
       setMember(data.id ? data : null);
       if (action === "logout") setMessage("Signed out on this device.");
       if (action === "delete")
         setMessage("Your Break Dawn account was deleted.");
     } catch {
       if (signal?.aborted) return;
+      if (action === "status") setMember(null);
       setRetry(true);
       setMessage(
-        "Couldn’t complete the request. Check your account status and try again.",
+        action === "status"
+          ? "Couldn’t reach the account service. Check your connection and try again."
+          : "Couldn’t complete the request. Check your account status and try again.",
       );
     } finally {
       if (!signal?.aborted) setPending(false);
@@ -109,9 +132,16 @@ export default function Account({ failed }: { failed: boolean }) {
       {!pending &&
         !unavailable &&
         (retry ? (
-          <button className="chip" onClick={() => run("status")}>
-            Check account status
-          </button>
+          <>
+            <button className="chip" onClick={() => run("status")}>
+              Check account status
+            </button>
+            {!member && (
+              <button className="chip" onClick={() => run("login")}>
+                Continue with Google
+              </button>
+            )}
+          </>
         ) : !member || verify ? (
           <>
             {!member && (

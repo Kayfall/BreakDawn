@@ -15,6 +15,8 @@ user = dict(id="bbe176bf-181b-4d3a-ad99-222222222222", email="reader@example.org
             app_metadata={"provider": "google"})
 deleted = []
 age = 0
+reject_refresh = False
+refreshes = []
 
 
 def encode(value):
@@ -22,8 +24,9 @@ def encode(value):
 
 
 class MockAuth(BaseHTTPRequestHandler):
-    def reply(self, data):
-        self.send_response(200)
+    def reply(self, data, status=200):
+        self.send_response(status)
+        self.send_header("X-Supabase-Api-Version", "2024-01-01")
         self.send_header("Content-Type", "application/json")
         self.end_headers()
         self.wfile.write(json.dumps(data).encode())
@@ -44,7 +47,14 @@ class MockAuth(BaseHTTPRequestHandler):
         if self.path.startswith("/auth/v1/logout"):
             return self.reply({})
         assert self.path.startswith("/auth/v1/token")
-        assert json.loads(self.rfile.read(int(self.headers["Content-Length"])))["code_verifier"]
+        body = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
+        if "grant_type=refresh_token" in self.path:
+            assert body["refresh_token"] == "fake"
+            refreshes.append(True)
+            if reject_refresh:
+                return self.reply(dict(code="refresh_token_not_found", message="Invalid refresh token"), 400)
+        else:
+            assert body["code_verifier"]
         now = int(time.time())
         claims = dict(sub=user["id"], exp=now+3600, amr=[dict(method="oauth", timestamp=now-age)])
         token = encode(dict(alg="HS256")) + "." + encode(claims) + ".ZmFrZQ"
@@ -78,6 +88,41 @@ with ThreadingHTTPServer(("127.0.0.1", 54329), MockAuth) as server, sync_playwri
     expect(page.get_by_text(user["email"])).to_be_visible()
     assert "#2-" in page.url
     assert any(c["httpOnly"] and c["name"].endswith("auth-token") for c in page.context.cookies())
+    def reopen_expired():
+        global page
+        state = page.context.storage_state()
+        page.context.close()
+        cookie = next(c for c in state["cookies"] if c["name"].endswith("auth-token"))
+        assert cookie["expires"] > time.time()
+        session = json.loads(base64.urlsafe_b64decode(cookie["value"].removeprefix("base64-") + "==="))
+        session["expires_at"] = int(time.time()) - 60
+        cookie["value"] = "base64-" + encode(session)
+        page = browser.new_context(storage_state=state).new_page()
+        page.set_default_timeout(7000)
+        page.goto(site, wait_until="networkidle")
+        click("Account")
+
+    reopen_expired()
+    expect(page.get_by_text(user["email"])).to_be_visible()
+    assert len(refreshes) == 1
+    # A temporary outage must leave the session intact for retry.
+    click("Close")
+    page.locator("dialog").wait_for(state="hidden")
+    page.route("**/auth/status", lambda route: route.fulfill(status=502, json={}), times=1)
+    click("Account")
+    expect(page.get_by_text("Couldn’t reach", exact=False)).to_be_visible()
+    click("Check account status")
+    expect(page.get_by_text(user["email"])).to_be_visible()
+
+    reject_refresh = True
+    reopen_expired()
+    expect(page.get_by_role("button", name="Continue with Google")).to_be_visible()
+    expect(page.get_by_text("Your session ended", exact=False)).to_be_visible()
+    assert len(refreshes) == 2
+    assert not any(c["name"].endswith("auth-token") for c in page.context.cookies())
+    reject_refresh = False
+    click("Continue with Google")
+    expect(page.get_by_text(user["email"])).to_be_visible()
     assert delete(site, "other") == 409
     assert delete(site, user["id"]) == 403
     assert not deleted
