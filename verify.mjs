@@ -144,6 +144,36 @@ assert.deepEqual(
 console.log("Checked tolerant search, ranking and highlights.");
 
 import contexts from "./content/contexts.json" with { type: "json" };
+for (const [id, label, term] of [
+  ["21-2", "amanuensis", "amanuensis"],
+  ["21-2", "effusions", "effusion"],
+  ["1-3", "extolled", "extol"],
+  ["3-2", "Muharram", "Muḥarram"],
+  ["21-9", "Safar", "Ṣafar"],
+  ["22-29", "Rajab", "Rajab"],
+  ["1-3", "repaired to", "repaired to"],
+]) {
+  const [section, n] = id.split("-").map(Number);
+  const match = annotate(book[section].paragraphs[n - 1], id).find(
+    (part) => part.text === label,
+  );
+  assert.deepEqual(
+    match?.detail,
+    { mode: "Definition", key: term },
+    id + " " + label,
+  );
+}
+for (const id of ["22-86", "32-508", "32-647"]) {
+  const [section, n] = id.split("-").map(Number);
+  assert(
+    !annotate(book[section].paragraphs[n - 1], id).some(
+      ({ detail }) =>
+        detail?.mode === "Definition" &&
+        ["Ṣafar", "Sha’bán", "Rajab"].includes(detail.key),
+    ),
+    id,
+  );
+}
 const profiles = new Set(
   directory.filter((x) => x.mode === "Profile").map((x) => x.key),
 );

@@ -65,7 +65,7 @@ The locations use the supplied map, geographic context from the book, Anís and 
 
 ## Reviewing the glossary
 
-[content/glossary.json](content/glossary.json) contains original study drafts for all 125 Terms entries. Each uses the exact catalogue key and includes a contextual definition, two illustrative sentences, equivalents, related vocabulary and reader paragraph IDs. The example sentences are newly written and are not quotations. Equivalents include alternate spellings and translations when a title has no synonym. Review these editorial glosses before treating them as authoritative.
+[content/glossary.json](content/glossary.json) contains original study drafts for all 285 Terms entries. Each uses the exact catalogue key and includes a contextual definition, two illustrative sentences, equivalents, related vocabulary and reader paragraph IDs. The examples illustrate usage. Look up a form such as *extolled* or *effusions* to find the entry for *extol* or *effusion*. The catalogue uses aliases to share one definition across multiple forms. Equivalents include alternate spellings and translations when a title has no synonym. Review these editorial glosses before treating them as authoritative.
 
 Edit a draft directly to retain its layout, or add a non-WIP plain-text definition to [content/study.json](content/study.json) to replace the whole entry in both drawers. Removing the override restores the draft. Update passage IDs if the book is resegmented. Run `npm test` after edits.
 

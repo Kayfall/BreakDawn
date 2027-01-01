@@ -6855,6 +6855,632 @@
     },
     "Khasá’il-i-Sab‘ih": {
       "aliases": []
+    },
+    "amanuensis": {
+      "aliases": [
+        "amanuenses"
+      ]
+    },
+    "effusion": {
+      "aliases": [
+        "effusions"
+      ]
+    },
+    "extol": {
+      "aliases": [
+        "extolled",
+        "extolling",
+        "extols"
+      ]
+    },
+    "Muḥarram": {
+      "aliases": []
+    },
+    "Ṣafar": {
+      "aliases": []
+    },
+    "Rajab": {
+      "aliases": []
+    },
+    "Shavvál": {
+      "aliases": [
+        "Shawwal"
+      ]
+    },
+    "Dhi’l-Ḥijjih": {
+      "aliases": [
+        "Dhu’l-Hijjah",
+        "Dhu al-Hijjah"
+      ]
+    },
+    "intelligence": {
+      "aliases": []
+    },
+    "lamentation": {
+      "aliases": [
+        "lamentations"
+      ]
+    },
+    "unremitting": {
+      "aliases": []
+    },
+    "zeal": {
+      "aliases": []
+    },
+    "beset": {
+      "aliases": []
+    },
+    "abominable": {
+      "aliases": []
+    },
+    "bade": {
+      "aliases": [
+        "bid",
+        "bidden"
+      ]
+    },
+    "behoves": {
+      "aliases": [
+        "behooves"
+      ]
+    },
+    "beseech": {
+      "aliases": [
+        "besought",
+        "beseeched",
+        "beseeching"
+      ]
+    },
+    "ere": {
+      "aliases": []
+    },
+    "hath": {
+      "aliases": []
+    },
+    "hast": {
+      "aliases": []
+    },
+    "dost": {
+      "aliases": []
+    },
+    "thou": {
+      "aliases": []
+    },
+    "thee": {
+      "aliases": []
+    },
+    "thy": {
+      "aliases": []
+    },
+    "thine": {
+      "aliases": []
+    },
+    "ye": {
+      "aliases": []
+    },
+    "shalt": {
+      "aliases": []
+    },
+    "wilt": {
+      "aliases": []
+    },
+    "canst": {
+      "aliases": []
+    },
+    "wouldst": {
+      "aliases": []
+    },
+    "shouldst": {
+      "aliases": []
+    },
+    "unto": {
+      "aliases": []
+    },
+    "verily": {
+      "aliases": []
+    },
+    "whence": {
+      "aliases": []
+    },
+    "thence": {
+      "aliases": []
+    },
+    "thither": {
+      "aliases": []
+    },
+    "whither": {
+      "aliases": []
+    },
+    "hither": {
+      "aliases": []
+    },
+    "henceforth": {
+      "aliases": []
+    },
+    "whereupon": {
+      "aliases": []
+    },
+    "thereupon": {
+      "aliases": []
+    },
+    "wherefore": {
+      "aliases": []
+    },
+    "wherein": {
+      "aliases": []
+    },
+    "therein": {
+      "aliases": []
+    },
+    "whereby": {
+      "aliases": []
+    },
+    "thereof": {
+      "aliases": []
+    },
+    "forthwith": {
+      "aliases": []
+    },
+    "hitherto": {
+      "aliases": []
+    },
+    "nigh": {
+      "aliases": []
+    },
+    "nay": {
+      "aliases": []
+    },
+    "lest": {
+      "aliases": []
+    },
+    "aught": {
+      "aliases": []
+    },
+    "naught": {
+      "aliases": []
+    },
+    "wrought": {
+      "aliases": []
+    },
+    "tarry": {
+      "aliases": [
+        "tarried",
+        "tarrying"
+      ]
+    },
+    "tidings": {
+      "aliases": []
+    },
+    "hearken": {
+      "aliases": [
+        "hearkened"
+      ]
+    },
+    "behold": {
+      "aliases": [
+        "beheld"
+      ]
+    },
+    "betook": {
+      "aliases": []
+    },
+    "asunder": {
+      "aliases": []
+    },
+    "befall": {
+      "aliases": [
+        "befell",
+        "befallen"
+      ]
+    },
+    "slay": {
+      "aliases": [
+        "slew",
+        "slain",
+        "slaying"
+      ]
+    },
+    "smote": {
+      "aliases": [
+        "smitten",
+        "smite"
+      ]
+    },
+    "sore": {
+      "aliases": []
+    },
+    "vouchsafe": {
+      "aliases": [
+        "vouchsafed"
+      ]
+    },
+    "adjure": {
+      "aliases": [
+        "adjured"
+      ]
+    },
+    "entreat": {
+      "aliases": [
+        "entreated",
+        "entreating"
+      ]
+    },
+    "entreaty": {
+      "aliases": [
+        "entreaties"
+      ]
+    },
+    "enjoined": {
+      "aliases": [
+        "enjoining"
+      ]
+    },
+    "exhort": {
+      "aliases": [
+        "exhorted",
+        "exhorting"
+      ]
+    },
+    "exhortation": {
+      "aliases": [
+        "exhortations"
+      ]
+    },
+    "remonstrate": {
+      "aliases": [
+        "remonstrated",
+        "remonstrating"
+      ]
+    },
+    "acquiesce": {
+      "aliases": [
+        "acquiesced",
+        "acquiescing"
+      ]
+    },
+    "recant": {
+      "aliases": [
+        "recanted",
+        "recanting"
+      ]
+    },
+    "renounce": {
+      "aliases": [
+        "renounced",
+        "renouncing"
+      ]
+    },
+    "abrogate": {
+      "aliases": [
+        "abrogated",
+        "abrogating"
+      ]
+    },
+    "injunction": {
+      "aliases": [
+        "injunctions"
+      ]
+    },
+    "edict": {
+      "aliases": [
+        "edicts"
+      ]
+    },
+    "epistle": {
+      "aliases": [
+        "epistles"
+      ]
+    },
+    "treatise": {
+      "aliases": [
+        "treatises"
+      ]
+    },
+    "scribe": {
+      "aliases": [
+        "scribes"
+      ]
+    },
+    "transcribe": {
+      "aliases": [
+        "transcribed",
+        "transcribing"
+      ]
+    },
+    "peruse": {
+      "aliases": [
+        "perused",
+        "perusing"
+      ]
+    },
+    "perusal": {
+      "aliases": []
+    },
+    "expound": {
+      "aliases": [
+        "expounded",
+        "expounding"
+      ]
+    },
+    "exegesis": {
+      "aliases": []
+    },
+    "jurisprudence": {
+      "aliases": []
+    },
+    "divines": {
+      "aliases": []
+    },
+    "dervish": {
+      "aliases": [
+        "dervishes"
+      ]
+    },
+    "piety": {
+      "aliases": []
+    },
+    "impiety": {
+      "aliases": []
+    },
+    "heresy": {
+      "aliases": [
+        "heresies"
+      ]
+    },
+    "blasphemy": {
+      "aliases": []
+    },
+    "malediction": {
+      "aliases": [
+        "maledictions"
+      ]
+    },
+    "eulogy": {
+      "aliases": [
+        "eulogies"
+      ]
+    },
+    "supplication": {
+      "aliases": [
+        "supplications"
+      ]
+    },
+    "obeisance": {
+      "aliases": []
+    },
+    "prostrate": {
+      "aliases": [
+        "prostrated",
+        "prostrating"
+      ]
+    },
+    "veneration": {
+      "aliases": []
+    },
+    "sojourn": {
+      "aliases": [
+        "sojourned",
+        "sojourning",
+        "sojourns"
+      ]
+    },
+    "wayfarer": {
+      "aliases": [
+        "wayfarers"
+      ]
+    },
+    "steed": {
+      "aliases": [
+        "steeds"
+      ]
+    },
+    "mien": {
+      "aliases": []
+    },
+    "countenance": {
+      "aliases": []
+    },
+    "garb": {
+      "aliases": []
+    },
+    "brethren": {
+      "aliases": []
+    },
+    "kindred": {
+      "aliases": []
+    },
+    "progeny": {
+      "aliases": []
+    },
+    "litter": {
+      "aliases": []
+    },
+    "repast": {
+      "aliases": []
+    },
+    "sepulchre": {
+      "aliases": [
+        "sepulchres",
+        "sepulcher"
+      ]
+    },
+    "interred": {
+      "aliases": []
+    },
+    "retinue": {
+      "aliases": [
+        "retinues"
+      ]
+    },
+    "emissary": {
+      "aliases": [
+        "emissaries"
+      ]
+    },
+    "standard": {
+      "aliases": [
+        "standards"
+      ]
+    },
+    "standard-bearer": {
+      "aliases": [
+        "standard-bearers"
+      ]
+    },
+    "gaoler": {
+      "aliases": [
+        "gaolers",
+        "jailer"
+      ]
+    },
+    "fetters": {
+      "aliases": [
+        "fettered"
+      ]
+    },
+    "bastinado": {
+      "aliases": []
+    },
+    "chastisement": {
+      "aliases": []
+    },
+    "garrison": {
+      "aliases": [
+        "garrisons"
+      ]
+    },
+    "musket": {
+      "aliases": [
+        "muskets"
+      ]
+    },
+    "fortitude": {
+      "aliases": []
+    },
+    "intrepidity": {
+      "aliases": []
+    },
+    "temerity": {
+      "aliases": []
+    },
+    "fealty": {
+      "aliases": []
+    },
+    "magnanimity": {
+      "aliases": []
+    },
+    "forbearance": {
+      "aliases": []
+    },
+    "ardour": {
+      "aliases": [
+        "ardor"
+      ]
+    },
+    "fervour": {
+      "aliases": [
+        "fervor"
+      ]
+    },
+    "exultation": {
+      "aliases": []
+    },
+    "vehemence": {
+      "aliases": []
+    },
+    "consternation": {
+      "aliases": []
+    },
+    "tumult": {
+      "aliases": []
+    },
+    "calumny": {
+      "aliases": [
+        "calumnies"
+      ]
+    },
+    "dissimulation": {
+      "aliases": []
+    },
+    "machinations": {
+      "aliases": []
+    },
+    "opprobrium": {
+      "aliases": []
+    },
+    "ignominy": {
+      "aliases": []
+    },
+    "contumely": {
+      "aliases": []
+    },
+    "tribulation": {
+      "aliases": [
+        "tribulations"
+      ]
+    },
+    "bereft": {
+      "aliases": []
+    },
+    "solace": {
+      "aliases": []
+    },
+    "grievous": {
+      "aliases": []
+    },
+    "effulgence": {
+      "aliases": []
+    },
+    "resplendent": {
+      "aliases": []
+    },
+    "ineffable": {
+      "aliases": []
+    },
+    "inscrutable": {
+      "aliases": []
+    },
+    "harbinger": {
+      "aliases": []
+    },
+    "purport": {
+      "aliases": []
+    },
+    "unwonted": {
+      "aliases": []
+    },
+    "haply": {
+      "aliases": []
+    },
+    "perchance": {
+      "aliases": []
+    },
+    "fain": {
+      "aliases": []
+    },
+    "hapless": {
+      "aliases": []
+    },
+    "repaired to": {
+      "aliases": [
+        "repair to",
+        "repairing to"
+      ]
+    },
+    "repudiate": {
+      "aliases": [
+        "repudiated",
+        "repudiates"
+      ]
+    },
+    "deference": {
+      "aliases": []
+    },
+    "ascendancy": {
+      "aliases": []
+    },
+    "to-morrow": {
+      "aliases": []
     }
   },
   "locations": {
