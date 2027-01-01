@@ -14,7 +14,6 @@ type Anchor = {
   id: string;
   start: number;
   end: number;
-  quote: string;
   range: Range;
   linked?: HTMLElement | null;
   notes?: string[];
@@ -38,7 +37,6 @@ function selection(): Anchor | undefined {
     id: root.parentElement!.id,
     start,
     end: start + quote.length,
-    quote,
     range,
   };
 }
@@ -110,7 +108,6 @@ export function SelectionTools({ library }: { library: Library }) {
         id,
         start,
         end,
-        quote: text.slice(start, end),
         range,
         notes,
         linked,
@@ -138,8 +135,28 @@ export function SelectionTools({ library }: { library: Library }) {
     if (!anchor) return;
     const popup = box.current!;
     const viewport = window.visualViewport;
+    // A saved note can span multiple marks across links and other annotations.
+    const marks =
+      editing &&
+      document
+        .getElementById(anchor.id)
+        ?.querySelectorAll(
+          'p mark[data-annotation~="' + CSS.escape(editing) + '"]',
+        );
+    const range = anchor.range.cloneRange();
+    if (marks && marks.length) {
+      range.setStartBefore(marks[0]);
+      range.setEndAfter(marks[marks.length - 1]);
+    } else if (editing && editing.split(":").length === 2) {
+      const paragraph = document.getElementById(anchor.id)?.querySelector("p");
+      if (paragraph) range.selectNodeContents(paragraph);
+    }
+    if (editing && CSS.highlights) {
+      CSS.highlights.set("note-selection", new Highlight(range));
+      window.getSelection()?.removeAllRanges();
+    }
     function place() {
-      const rect = anchor!.range.getBoundingClientRect();
+      const rect = range.getBoundingClientRect();
       const top =
         Math.max(
           document.querySelector("header")!.getBoundingClientRect().bottom,
@@ -151,6 +168,14 @@ export function SelectionTools({ library }: { library: Library }) {
       const width = (viewport?.width ?? innerWidth) - 16;
       popup.style.maxWidth = width + "px";
       popup.style.maxHeight = Math.max(80, bottom - top) + "px";
+      if (editing) {
+        const space = Math.max(rect.top - top, bottom - rect.bottom) - 12;
+        popup.style.setProperty(
+          "--note-height",
+          Math.min(300, Math.max(154, space), Math.max(154, bottom - top - 2)) +
+            "px",
+        );
+      }
       const h = popup.offsetHeight,
         w = popup.offsetWidth;
       const x = Math.max(
@@ -177,6 +202,7 @@ export function SelectionTools({ library }: { library: Library }) {
     viewport?.addEventListener("resize", place);
     viewport?.addEventListener("scroll", place);
     return () => {
+      if (editing) CSS.highlights?.delete("note-selection");
       window.removeEventListener("scroll", place, true);
       window.removeEventListener("resize", place);
       viewport?.removeEventListener("resize", place);
@@ -191,14 +217,6 @@ export function SelectionTools({ library }: { library: Library }) {
     (h) => h.start < end && h.end > start,
   );
   const notes = anchor.notes?.length ? anchor.notes : ["note:" + suffix];
-  const [, , a, b] = editing.split(":");
-  const quote =
-    editing && a
-      ? document
-          .getElementById(id)
-          ?.querySelector("p")
-          ?.textContent.slice(+a, +b)
-      : anchor.quote;
   return (
     <div
       ref={box}
@@ -225,11 +243,30 @@ export function SelectionTools({ library }: { library: Library }) {
         >
           <div>
             <strong>Private note</strong>
-            <button type="button" aria-label="Close note" onClick={close}>
+            {items[editing] && (
+              <button
+                type="button"
+                aria-label="Delete note"
+                onClick={() => {
+                  edit([{ key: editing, value: null }]);
+                  close();
+                }}
+              >
+                <Trash2 size={17} />
+              </button>
+            )}
+            <button type="submit" title="Save note" aria-label="Save note">
+              <Check size={20} />
+            </button>
+            <button
+              type="button"
+              aria-label="Close note"
+              title="Close note"
+              onClick={close}
+            >
               <X size={18} />
             </button>
           </div>
-          <q>{quote}</q>
           <textarea
             name="note"
             aria-label="Private note"
@@ -243,23 +280,6 @@ export function SelectionTools({ library }: { library: Library }) {
                 e.currentTarget.form?.requestSubmit();
             }}
           />
-          <div>
-            {items[editing] && (
-              <button
-                type="button"
-                aria-label="Delete note"
-                onClick={() => {
-                  edit([{ key: editing, value: null }]);
-                  close();
-                }}
-              >
-                <Trash2 size={17} />
-              </button>
-            )}
-            <button className="chip" type="submit">
-              Save note
-            </button>
-          </div>
         </form>
       ) : (
         <div className="selection-bar">
