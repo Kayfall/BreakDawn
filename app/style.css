@@ -1029,3 +1029,19 @@ nav .episode-toggle {
   text-wrap: pretty;
   scroll-margin-top: calc(var(--bar) + 18px);
 }
+
+.account {
+  display: grid;
+  justify-items: start;
+  gap: 1.25rem;
+  line-height: 1.6;
+}
+.account h3 { margin: 0; }
+.account .chip { justify-self: start; font-size: 14px; }
+.account .danger { color: #a33223; }
+[data-theme="Night"] .account .danger { color: #ffafa4; }
+.account [role="status"]:empty { display: none; }
+@media (max-width: 380px) {
+  .brand small { display: none; }
+  .tools { gap: 9px; }
+}
