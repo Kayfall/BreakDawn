@@ -53,19 +53,22 @@ function Excerpt({
     </span>
   ));
 }
+export type StudyTab = "Progress" | "Notes" | "Highlights";
 export function StudyDashboard({
+  initialTab,
   library,
   go,
   book,
   guest,
 }: {
+  initialTab: StudyTab;
   library: Library;
   go: (id: string) => void;
   book: { title: string; count: number }[];
   guest: string[];
 }) {
   const { items, edit, refresh } = library;
-  const [tab, choose] = useState("Progress");
+  const [tab, choose] = useState<string>(initialTab);
   const completed = episodeKeys.filter((k) => items[k]).length;
   const finished = chapters.filter((c) =>
     c.episodes.every((e) => items[episodeKey(c.chapter, e.start)]),

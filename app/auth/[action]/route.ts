@@ -111,7 +111,12 @@ export async function POST(request: NextRequest, context: Context) {
       const { error } = await auth.signOut({ scope: "local" });
       return json({}, error ? 502 : 200);
     }
-    if (action !== "study" && action !== "status" && action !== "delete")
+    if (
+      action !== "profile" &&
+      action !== "study" &&
+      action !== "status" &&
+      action !== "delete"
+    )
       return json({}, 404);
     const {
       data: { user },
@@ -127,9 +132,46 @@ export async function POST(request: NextRequest, context: Context) {
     if (!user || user.is_anonymous || user.app_metadata.provider !== "google")
       return json({}, action === "status" ? 200 : 401);
 
-    if (action === "status") return json({ id: user.id, email: user.email });
+    if (action === "status") {
+      // Google identity data is for display only. Authorization uses the verified user above.
+      const google = user.identities?.find(
+        (i) => i.provider === "google",
+      )?.identity_data;
+      const metadata = user.user_metadata ?? {};
+      const name =
+        [
+          metadata.break_dawn_name,
+          google?.name,
+          metadata.full_name,
+          metadata.name,
+          user.email?.split("@")[0],
+        ].find((value) => typeof value === "string" && value.trim()) ||
+        "Reader";
+      const photo = google?.picture ?? metadata.avatar_url;
+      const avatar =
+        typeof photo === "string" &&
+        /^https:\/\/lh[0-9]+\.googleusercontent\.com\//.test(photo)
+          ? photo
+          : undefined;
+      return json({
+        id: user.id,
+        email: user.email,
+        name: name.trim().slice(0, 80),
+        avatar,
+      });
+    }
     // A second tab could have switched accounts since the prompt opened.
     const body = await request.json();
+    if (action === "profile") {
+      if (body?.owner !== user.id) return json({}, 409);
+      const name = typeof body.name === "string" ? body.name.trim() : "";
+      if (!name || name.length > 80 || /[\x00-\x1f\x7f]/.test(name))
+        return json({}, 400);
+      const { error } = await auth.updateUser({
+        data: { break_dawn_name: name },
+      });
+      return error ? json({}, 502) : json({ name });
+    }
     if (action === "study") {
       const result = await storage(db, user.id, body);
       return json(result, result.error ?? 200);
