@@ -20,18 +20,18 @@ export type Item = {
   indexEntries?: { heading: string; page: number }[];
 };
 export const directory: Item[] = [
-  ...Object.entries(catalog.people).map(([key, value]) => ({
+  ...Object.entries(catalog.people).map<Item>(([key, value]) => ({
     key,
     mode: "Profile" as const,
     ...value,
   })),
-  ...Object.entries(catalog.terms).map(([key, value]) => ({
+  ...Object.entries(catalog.terms).map<Item>(([key, value]) => ({
     key,
     mode: "Definition" as const,
     tags: [],
     ...value,
   })),
-  ...Object.entries(catalog.locations).map(([key, value]) => ({
+  ...Object.entries(catalog.locations).map<Item>(([key, value]) => ({
     key,
     mode: "Location" as const,
     tags: [],
@@ -92,8 +92,21 @@ export function searchableNames(item: Item) {
     ...(item.mode === "Profile" ? (searchNames.get(item.key) ?? []) : []),
   ];
 }
+// These passages use month names for people, not calendar dates.
+const personalNames: Record<string, string[]> = {
+  "22-86": ["Ṣafar", "Sha’bán"],
+  "32-508": ["Ṣafar", "Sha’bán"],
+  "32-647": ["Rajab"],
+};
 export function annotate(text: string, id = ""): Part[] {
   const parts = matchText(text, id);
+  const names = personalNames[id];
+  if (names) {
+    for (const part of parts) {
+      if (part.detail?.mode === "Definition" && names.includes(part.detail.key))
+        delete part.detail;
+    }
+  }
   const section = rules[id.split("-")[0]];
   const paragraph = rules[id];
   if (!section && !paragraph) return parts;

@@ -1806,5 +1806,2366 @@
       "8-3"
     ],
     "anis": "8.3"
+  },
+  "amanuensis": {
+    "definition": "A person who writes down another person’s words as they are spoken, or makes copies of a manuscript. Here the Báb’s amanuensis recorded words He dictated.",
+    "examples": [
+      "The amanuensis dipped his pen in ink as the speaker began.",
+      "Two amanuenses compared their copies of the letter."
+    ],
+    "equivalents": "scribe, secretary, copyist",
+    "related": "dictation, manuscript, transcription",
+    "passages": [
+      "21-2",
+      "2-8",
+      "23-5"
+    ],
+    "webster": "amanuensis",
+    "dictionary": {
+      "paragraph": 136,
+      "url": "https://anis.oceanlibrary.com/doc/a-basic-bahai-dictionary-wendi-momen-general-956281#k=ORLfcOE19nB"
+    },
+    "anis": "21.2"
+  },
+  "effusion": {
+    "definition": "A spontaneous outpouring of feeling in speech or writing. In Chapter XXI, the “effusions of His sorrow” are the words in which the Báb expressed His grief.",
+    "examples": [
+      "Her letter ended in an effusion of gratitude.",
+      "The listener tried to record the poet’s effusions of grief."
+    ],
+    "equivalents": "outpouring, heartfelt expression",
+    "related": "lamentation, emotion, spontaneous speech",
+    "passages": [
+      "21-2",
+      "32-95"
+    ],
+    "webster": "effusion",
+    "anis": "21.2"
+  },
+  "extol": {
+    "definition": "To praise someone or something very highly. In Chapter I, Shaykh Aḥmad extolled Shíráz, speaking with admiration of the city.",
+    "examples": [
+      "The visitors extolled the kindness of their hosts.",
+      "She wrote to extol the courage of her teacher."
+    ],
+    "equivalents": "praise highly, celebrate, commend",
+    "related": "admiration, eulogy",
+    "passages": [
+      "1-3",
+      "1-14",
+      "2-2"
+    ],
+    "webster": "extol"
+  },
+  "Muḥarram": {
+    "definition": "The first month of the Islamic lunar year. For many Shí’ah Muslims its opening days are a time of mourning for Imám Ḥusayn, whose martyrdom at Karbilá is commemorated on the tenth day, ‘Áshúrá.",
+    "examples": [
+      "The letter bears a date in Muḥarram, the first month of the year.",
+      "The tenth of Muḥarram is known as ‘Áshúrá."
+    ],
+    "equivalents": "Muharram, first month of the Hijri calendar",
+    "related": "A.H., ‘Áshúrá, Karbilá, Imám Ḥusayn",
+    "passages": [
+      "3-2",
+      "1-6",
+      "21-3"
+    ],
+    "dictionary": {
+      "paragraph": 1176,
+      "url": "https://anis.oceanlibrary.com/doc/a-basic-bahai-dictionary-wendi-momen-general-956281#k=vHMP8_rzu_v"
+    }
+  },
+  "Ṣafar": {
+    "definition": "The second month of the Islamic lunar year. In a date, it follows Muḥarram. Ṣafar can also be a personal name.",
+    "examples": [
+      "Nabíl gives his birthday as the eighteenth of Ṣafar.",
+      "The journey began in Muḥarram and ended in Ṣafar."
+    ],
+    "equivalents": "Safar, second Hijri month",
+    "related": "Muḥarram, Rabí’u’l-Avval",
+    "passages": [
+      "21-9",
+      "0-42"
+    ]
+  },
+  "Rajab": {
+    "definition": "The seventh month of the Islamic lunar year and one of the four months traditionally regarded as sacred in Islam.",
+    "examples": [
+      "The account dates the arrival to the fifteenth of Rajab.",
+      "A letter written late in Rajab reached its destination in Sha‘bán."
+    ],
+    "equivalents": "seventh Hijri month",
+    "related": "Sha‘bán, lunar calendar",
+    "passages": [
+      "22-29",
+      "6-6",
+      "6-7"
+    ]
+  },
+  "Shavvál": {
+    "definition": "The tenth month of the Islamic lunar year. Its first day marks the end of the fast of Ramaḍán and the festival of ‘Ídu’l-Fiṭr.",
+    "examples": [
+      "The travellers left at the end of Shavvál.",
+      "The new moon marked the beginning of Shavvál."
+    ],
+    "equivalents": "Shawwal, tenth Hijri month",
+    "related": "Ramaḍán, ‘Ídu’l-Fiṭr",
+    "passages": [
+      "19-6",
+      "25-22",
+      "26-6"
+    ]
+  },
+  "Dhi’l-Ḥijjih": {
+    "definition": "The twelfth and final month of the Islamic lunar year. The annual pilgrimage to Mecca takes place during this month.",
+    "examples": [
+      "The pilgrims reached Mecca early in Dhi’l-Ḥijjih.",
+      "Muḥarram follows Dhi’l-Ḥijjih and begins a new year."
+    ],
+    "equivalents": "Dhu al-Hijjah, twelfth Hijri month",
+    "related": "Ḥajj, Mecca, pilgrimage",
+    "passages": [
+      "2-18",
+      "7-8",
+      "32-46"
+    ]
+  },
+  "intelligence": {
+    "definition": "In the expression “receipt of intelligence,” news or information brought to someone. In other contexts it can mean the ability to understand.",
+    "examples": [
+      "A messenger brought intelligence of the siege.",
+      "The unexpected intelligence silenced the gathering."
+    ],
+    "equivalents": "news, report, information",
+    "related": "messenger, dispatch",
+    "passages": [
+      "21-2",
+      "24-2",
+      "8-21"
+    ],
+    "webster": "intelligence",
+    "anis": "21.2"
+  },
+  "lamentation": {
+    "definition": "Words, cries or songs that express deep grief, especially after a death.",
+    "examples": [
+      "A lamentation rose from the crowd.",
+      "The mourners’ lamentations could be heard outside."
+    ],
+    "equivalents": "cry of grief, mourning, lament",
+    "related": "elegy, bereavement",
+    "passages": [
+      "3-35",
+      "3-44",
+      "9-52"
+    ],
+    "webster": "lamentation",
+    "anis": "21.2"
+  },
+  "unremitting": {
+    "definition": "Continuing without a pause or a lessening of effort. “Unremitting zeal” describes enthusiasm that never slackens.",
+    "examples": [
+      "The task required unremitting care.",
+      "They worked with unremitting patience."
+    ],
+    "equivalents": "unceasing, constant, sustained",
+    "related": "zeal, perseverance",
+    "passages": [
+      "3-2",
+      "12-7",
+      "21-1"
+    ],
+    "webster": "unremitting"
+  },
+  "zeal": {
+    "definition": "Strong enthusiasm that drives a person to work for a belief or cause.",
+    "examples": [
+      "She devoted herself to teaching with great zeal.",
+      "His zeal for learning kept him reading late into the night."
+    ],
+    "equivalents": "fervour, eagerness, ardour",
+    "related": "devotion, dedication",
+    "passages": [
+      "1-1",
+      "2-25",
+      "8-23"
+    ],
+    "webster": "zeal"
+  },
+  "beset": {
+    "definition": "To trouble or press upon someone from several sides. Difficulties that beset a path make progress hard.",
+    "examples": [
+      "Doubts beset the young traveller.",
+      "The road was beset with dangers."
+    ],
+    "equivalents": "plague, surround, trouble",
+    "related": "obstacle, adversity",
+    "passages": [
+      "1-1",
+      "2-11",
+      "2-23"
+    ],
+    "webster": "beset"
+  },
+  "abominable": {
+    "definition": "So cruel or offensive that it arouses disgust and strong moral condemnation.",
+    "examples": [
+      "Witnesses protested against the abominable treatment of the prisoners.",
+      "The judge called the act abominable."
+    ],
+    "equivalents": "detestable, hateful, appalling",
+    "related": "abhorrence, cruelty",
+    "passages": [
+      "8-12",
+      "21-1",
+      "22-90"
+    ],
+    "webster": "abominable"
+  },
+  "bade": {
+    "definition": "Bade is the past tense of bid. A person who bade someone leave told or asked them to go. To bid farewell is to say goodbye.",
+    "examples": [
+      "The host bade us enter.",
+      "Having bidden his friends farewell, he departed."
+    ],
+    "equivalents": "told, directed, asked",
+    "related": "command, invitation, farewell",
+    "passages": [
+      "21-2",
+      "1-13",
+      "1-1"
+    ],
+    "webster": "bid",
+    "anis": "21.2"
+  },
+  "behoves": {
+    "definition": "“It behoves you” means that it is your duty, or that it is fitting for you, to do something.",
+    "examples": [
+      "It behoves a witness to speak truthfully.",
+      "It behoves us to hear both accounts."
+    ],
+    "equivalents": "it is fitting, it is incumbent upon",
+    "related": "duty, obligation",
+    "passages": [
+      "3-13",
+      "3-47",
+      "3-48"
+    ],
+    "webster": "behoove"
+  },
+  "beseech": {
+    "definition": "To ask for something urgently and earnestly. Besought is an older past tense.",
+    "examples": [
+      "The families besought the governor to spare the prisoners.",
+      "I beseech you to reconsider."
+    ],
+    "equivalents": "beg, implore, plead with",
+    "related": "entreaty, supplication",
+    "passages": [
+      "1-16",
+      "1-18",
+      "2-2"
+    ],
+    "webster": "beseech"
+  },
+  "ere": {
+    "definition": "Before a time or event. “Ere long” means soon.",
+    "examples": [
+      "They reached the gate ere nightfall.",
+      "Ere long a reply arrived."
+    ],
+    "equivalents": "before, sooner than",
+    "related": "ere long, prior to",
+    "passages": [
+      "1-3",
+      "1-6",
+      "1-8"
+    ],
+    "webster": "ere"
+  },
+  "hath": {
+    "definition": "An older form of “has,” used with he, she, it or a singular subject.",
+    "examples": [
+      "The messenger hath returned.",
+      "The long night hath ended."
+    ],
+    "equivalents": "has",
+    "related": "have, archaic verb forms",
+    "passages": [
+      "1-8",
+      "2-7",
+      "3-14"
+    ],
+    "webster": "hath"
+  },
+  "hast": {
+    "definition": "An older form of “have” used with the singular pronoun thou.",
+    "examples": [
+      "Thou hast kept thy promise.",
+      "Hast thou heard the news?"
+    ],
+    "equivalents": "have",
+    "related": "thou, hath",
+    "passages": [
+      "3-22",
+      "8-36",
+      "18-17"
+    ]
+  },
+  "dost": {
+    "definition": "An older form of “do” used with thou, often in a question.",
+    "examples": [
+      "Dost thou remember the road?",
+      "Why dost thou hesitate?"
+    ],
+    "equivalents": "do",
+    "related": "thou, question forms",
+    "passages": [
+      "22-87",
+      "32-467",
+      "32-636"
+    ]
+  },
+  "thou": {
+    "definition": "An older form of “you” addressing one person as the subject of a sentence. It occurs often in prayers and direct addresses.",
+    "examples": [
+      "Thou knowest the way.",
+      "Where hast thou been?"
+    ],
+    "equivalents": "you, singular",
+    "related": "thee, thy, thine",
+    "passages": [
+      "1-6",
+      "1-15",
+      "3-3"
+    ],
+    "webster": "thou"
+  },
+  "thee": {
+    "definition": "An older singular “you” used as the object of a verb or after a preposition.",
+    "examples": [
+      "I shall accompany thee.",
+      "This letter is for thee."
+    ],
+    "equivalents": "you, singular object",
+    "related": "thou, thy, thine",
+    "passages": [
+      "1-6",
+      "1-15",
+      "3-15"
+    ]
+  },
+  "thy": {
+    "definition": "An older way to say “your” when addressing one person.",
+    "examples": [
+      "Take up thy pen.",
+      "May thy journey be safe."
+    ],
+    "equivalents": "your",
+    "related": "thou, thine",
+    "passages": [
+      "1-6",
+      "1-15",
+      "3-11"
+    ],
+    "webster": "thy"
+  },
+  "thine": {
+    "definition": "An older form of “yours.” It also means “your,” especially before a vowel sound.",
+    "examples": [
+      "The choice is thine.",
+      "Open thine eyes."
+    ],
+    "equivalents": "yours, your",
+    "related": "thy, thee",
+    "passages": [
+      "1-6",
+      "3-22",
+      "3-32"
+    ],
+    "webster": "thine"
+  },
+  "ye": {
+    "definition": "An older form of “you,” usually addressing several people together.",
+    "examples": [
+      "Hear ye the message.",
+      "Where are ye going?"
+    ],
+    "equivalents": "you, you all",
+    "related": "thou, plural address",
+    "passages": [
+      "1-11",
+      "3-48",
+      "7-12"
+    ]
+  },
+  "shalt": {
+    "definition": "An older form of “shall” used with thou. It may express a command, promise or prediction.",
+    "examples": [
+      "Thou shalt keep thy word.",
+      "Tomorrow thou shalt see the city."
+    ],
+    "equivalents": "shall, will, must",
+    "related": "thou, command, promise",
+    "passages": [
+      "3-3",
+      "7-16",
+      "24-83"
+    ],
+    "webster": "shalt"
+  },
+  "wilt": {
+    "definition": "In an address to one person, an older form of “will” used with thou.",
+    "examples": [
+      "Wilt thou come with us?",
+      "Thou wilt find the letter on the table."
+    ],
+    "equivalents": "will, are willing to",
+    "related": "thou, willingness",
+    "passages": [
+      "3-22",
+      "8-30",
+      "8-36"
+    ],
+    "webster": "wilt"
+  },
+  "canst": {
+    "definition": "An older form of “can” used with thou.",
+    "examples": [
+      "Canst thou read this hand?",
+      "Thou canst see the tower from here."
+    ],
+    "equivalents": "can, are able to",
+    "related": "thou, ability",
+    "passages": [
+      "19-32",
+      "32-372"
+    ]
+  },
+  "wouldst": {
+    "definition": "An older form of “would” used with thou, sometimes expressing a wish.",
+    "examples": [
+      "Wouldst thou stay a little longer?",
+      "I knew thou wouldst return."
+    ],
+    "equivalents": "would, would like to",
+    "related": "thou, wish",
+    "passages": [
+      "1-6"
+    ]
+  },
+  "shouldst": {
+    "definition": "An older form of “should” used with thou.",
+    "examples": [
+      "Thou shouldst take care.",
+      "If thou shouldst meet him, give him this note."
+    ],
+    "equivalents": "should",
+    "related": "thou, duty, possibility",
+    "passages": [
+      "7-14",
+      "13-20",
+      "32-389"
+    ]
+  },
+  "unto": {
+    "definition": "An older form of “to” or “towards,” especially in solemn speech and scripture.",
+    "examples": [
+      "He spoke unto the people.",
+      "The gift was given unto them."
+    ],
+    "equivalents": "to, towards",
+    "related": "address, direction",
+    "passages": [
+      "1-3",
+      "1-6",
+      "1-15"
+    ],
+    "webster": "unto"
+  },
+  "verily": {
+    "definition": "A word that stresses the truth or certainty of what follows, especially in solemn declarations.",
+    "examples": [
+      "Verily, the hour has come.",
+      "Verily, the road is long."
+    ],
+    "equivalents": "truly, indeed, certainly",
+    "related": "assurance, affirmation",
+    "passages": [
+      "1-3",
+      "1-6",
+      "1-8"
+    ],
+    "webster": "verily"
+  },
+  "whence": {
+    "definition": "From what place, source or cause.",
+    "examples": [
+      "Whence came the news?",
+      "They returned to the village whence they had set out."
+    ],
+    "equivalents": "from where, from which",
+    "related": "whither, thence",
+    "passages": [
+      "3-19",
+      "7-4",
+      "9-58"
+    ],
+    "webster": "whence"
+  },
+  "thence": {
+    "definition": "From that place, time or source.",
+    "examples": [
+      "They travelled to Qum and thence to Ṭihrán.",
+      "The river flows thence into the valley."
+    ],
+    "equivalents": "from there, from that point",
+    "related": "whence, hence",
+    "passages": [
+      "3-41",
+      "3-50",
+      "8-1"
+    ],
+    "webster": "thence"
+  },
+  "thither": {
+    "definition": "Towards a place already mentioned.",
+    "examples": [
+      "The gate stood open and the crowd hurried thither.",
+      "A letter was sent thither."
+    ],
+    "equivalents": "to that place, there",
+    "related": "hither, whither",
+    "passages": [
+      "1-17",
+      "14-8",
+      "32-20"
+    ],
+    "webster": "thither"
+  },
+  "whither": {
+    "definition": "To what place or in what direction.",
+    "examples": [
+      "Whither are you bound?",
+      "No one knew whither the caravan had gone."
+    ],
+    "equivalents": "where to, to which place",
+    "related": "whence, thither",
+    "passages": [
+      "8-30",
+      "19-17",
+      "21-12"
+    ],
+    "webster": "whither"
+  },
+  "hither": {
+    "definition": "Towards the speaker or the place under discussion.",
+    "examples": [
+      "Come hither and listen.",
+      "What brought you hither?"
+    ],
+    "equivalents": "here, to this place",
+    "related": "thither, whither",
+    "passages": [
+      "3-23",
+      "3-50",
+      "18-9"
+    ],
+    "webster": "hither"
+  },
+  "henceforth": {
+    "definition": "From the time just mentioned onward.",
+    "examples": [
+      "Henceforth the room would serve as a school.",
+      "He resolved henceforth to travel on foot."
+    ],
+    "equivalents": "from now on, from then on",
+    "related": "thereafter, future",
+    "passages": [
+      "1-10",
+      "10-5",
+      "14-7"
+    ],
+    "webster": "henceforth"
+  },
+  "whereupon": {
+    "definition": "Immediately after which, often as a direct result of what just happened.",
+    "examples": [
+      "The bell rang, whereupon the gates opened.",
+      "She read the letter, whereupon she rose to leave."
+    ],
+    "equivalents": "at which point, immediately afterwards",
+    "related": "sequence, consequence",
+    "passages": [
+      "2-6",
+      "2-7",
+      "8-9"
+    ],
+    "webster": "whereupon"
+  },
+  "thereupon": {
+    "definition": "Immediately after that event or in response to it.",
+    "examples": [
+      "The guard heard the order and thereupon withdrew.",
+      "The council thereupon agreed to meet again."
+    ],
+    "equivalents": "then, at once, in consequence",
+    "related": "whereupon, response",
+    "passages": [
+      "2-1",
+      "2-2",
+      "3-13"
+    ],
+    "webster": "thereupon"
+  },
+  "wherefore": {
+    "definition": "For what reason, or as a result of which. In a question it asks why something happened.",
+    "examples": [
+      "Wherefore do you weep?",
+      "The road was closed, wherefore we turned back."
+    ],
+    "equivalents": "why, for which reason, therefore",
+    "related": "reason, consequence",
+    "passages": [
+      "22-77",
+      "32-532"
+    ],
+    "webster": "wherefore"
+  },
+  "wherein": {
+    "definition": "In which place, matter or respect.",
+    "examples": [
+      "They entered the room wherein the meeting was held.",
+      "Wherein lies the difference?"
+    ],
+    "equivalents": "in which, in what way",
+    "related": "therein, respect",
+    "passages": [
+      "1-19",
+      "2-3",
+      "7-15"
+    ],
+    "webster": "wherein"
+  },
+  "therein": {
+    "definition": "In the place, document or matter just mentioned.",
+    "examples": [
+      "He unfolded the letter and read the words therein.",
+      "Therein lay the difficulty."
+    ],
+    "equivalents": "in it, in that, there",
+    "related": "wherein, within",
+    "passages": [
+      "1-6",
+      "3-10",
+      "3-15"
+    ],
+    "webster": "therein"
+  },
+  "whereby": {
+    "definition": "By means of which. It introduces the way something is done.",
+    "examples": [
+      "They devised a signal whereby friends could recognise one another.",
+      "She described the means whereby the letter reached her."
+    ],
+    "equivalents": "by which, through which",
+    "related": "method, means",
+    "passages": [
+      "3-12",
+      "7-9",
+      "9-20"
+    ],
+    "webster": "whereby"
+  },
+  "thereof": {
+    "definition": "Of the thing just mentioned, often indicating that something belongs to it.",
+    "examples": [
+      "He described the building and the gates thereof.",
+      "The letter survives, but a portion thereof is missing."
+    ],
+    "equivalents": "of it, of that",
+    "related": "possession, reference",
+    "passages": [
+      "8-12",
+      "9-9",
+      "13-20"
+    ],
+    "webster": "thereof"
+  },
+  "forthwith": {
+    "definition": "Without waiting or delaying.",
+    "examples": [
+      "The messenger was ordered to leave forthwith.",
+      "She answered forthwith."
+    ],
+    "equivalents": "immediately, at once",
+    "related": "haste, urgency",
+    "passages": [
+      "1-4",
+      "2-2",
+      "2-5"
+    ],
+    "webster": "forthwith"
+  },
+  "hitherto": {
+    "definition": "Up to the time being spoken or written about.",
+    "examples": [
+      "The path had hitherto been unknown to us.",
+      "Hitherto no reply had arrived."
+    ],
+    "equivalents": "until then, up to now",
+    "related": "previously, so far",
+    "passages": [
+      "15-1",
+      "15-26",
+      "16-26"
+    ],
+    "webster": "hitherto"
+  },
+  "nigh": {
+    "definition": "Near in time or distance. It can also mean almost.",
+    "examples": [
+      "Night drew nigh.",
+      "The town was nigh at hand."
+    ],
+    "equivalents": "near, close, almost",
+    "related": "approach, proximity",
+    "passages": [
+      "1-18",
+      "3-29",
+      "7-16"
+    ],
+    "webster": "nigh"
+  },
+  "nay": {
+    "definition": "An emphatic “no.” It can also introduce a stronger or more exact way of saying something.",
+    "examples": [
+      "Nay, I cannot agree.",
+      "He waited for weeks, nay, for months."
+    ],
+    "equivalents": "no, indeed, more than that",
+    "related": "denial, emphasis",
+    "passages": [
+      "2-6",
+      "3-12",
+      "3-13"
+    ],
+    "webster": "nay"
+  },
+  "lest": {
+    "definition": "Introduces something a person fears or wants to prevent.",
+    "examples": [
+      "He spoke softly lest he wake the household.",
+      "She kept a copy lest the original be lost."
+    ],
+    "equivalents": "for fear that, to prevent",
+    "related": "caution, precaution",
+    "passages": [
+      "2-10",
+      "2-13",
+      "2-23"
+    ],
+    "webster": "lest"
+  },
+  "aught": {
+    "definition": "Anything at all.",
+    "examples": [
+      "Have you heard aught of the travellers?",
+      "He asked whether aught remained."
+    ],
+    "equivalents": "anything, anything whatever",
+    "related": "naught, any",
+    "passages": [
+      "32-389",
+      "0-76"
+    ],
+    "webster": "aught"
+  },
+  "naught": {
+    "definition": "Nothing. To bring something to naught is to make it come to nothing.",
+    "examples": [
+      "Naught remained of the camp.",
+      "The storm brought their plans to naught."
+    ],
+    "equivalents": "nothing, nothing at all",
+    "related": "aught, failure",
+    "passages": [
+      "1-15",
+      "2-22",
+      "3-48"
+    ],
+    "webster": "naught"
+  },
+  "wrought": {
+    "definition": "An older past form of work, often meaning caused, brought about or fashioned.",
+    "examples": [
+      "The news wrought a change in him.",
+      "The gate was wrought from iron."
+    ],
+    "equivalents": "produced, brought about, fashioned",
+    "related": "work, effect",
+    "passages": [
+      "14-8",
+      "15-25",
+      "23-37"
+    ],
+    "webster": "wrought"
+  },
+  "tarry": {
+    "definition": "To stay in a place for a time or delay leaving it.",
+    "examples": [
+      "The travellers tarried at the inn.",
+      "Do not tarry on the road."
+    ],
+    "equivalents": "linger, stay, delay",
+    "related": "sojourn, departure",
+    "passages": [
+      "1-4",
+      "1-11",
+      "3-2"
+    ],
+    "webster": "tarry"
+  },
+  "tidings": {
+    "definition": "News carried or reported to someone, often of an important event.",
+    "examples": [
+      "The riders brought glad tidings.",
+      "We waited for tidings of our companions."
+    ],
+    "equivalents": "news, word, reports",
+    "related": "messenger, intelligence",
+    "passages": [
+      "1-5",
+      "1-6",
+      "19-39"
+    ],
+    "webster": "tidings"
+  },
+  "hearken": {
+    "definition": "To listen carefully, often with the intention of following advice.",
+    "examples": [
+      "Hearken to the counsel of your friends.",
+      "The children hearkened to the storyteller."
+    ],
+    "equivalents": "listen, pay heed",
+    "related": "attention, counsel",
+    "passages": [
+      "2-2",
+      "21-39"
+    ],
+    "webster": "hearken"
+  },
+  "behold": {
+    "definition": "To look at or see something, often with wonder. As a command it draws attention to what follows.",
+    "examples": [
+      "At dawn they beheld the mountains.",
+      "Behold the change in the garden!"
+    ],
+    "equivalents": "see, look upon, look",
+    "related": "sight, wonder",
+    "passages": [
+      "1-3",
+      "1-6",
+      "1-11"
+    ],
+    "webster": "behold"
+  },
+  "betook": {
+    "definition": "An older past tense of betake. Someone who “betook himself” to a place went there, often to seek shelter or quiet.",
+    "examples": [
+      "He betook himself to the hills.",
+      "They betook themselves to a nearby inn."
+    ],
+    "equivalents": "went, made one’s way, withdrew",
+    "related": "departure, refuge",
+    "passages": [
+      "2-17",
+      "15-12",
+      "24-55"
+    ],
+    "webster": "betook"
+  },
+  "asunder": {
+    "definition": "Apart, especially when something is torn, split or pulled into pieces.",
+    "examples": [
+      "The storm tore the tent asunder.",
+      "The companions were driven asunder."
+    ],
+    "equivalents": "apart, into pieces",
+    "related": "separation, rupture",
+    "passages": [
+      "1-18",
+      "2-13",
+      "3-2"
+    ],
+    "webster": "asunder"
+  },
+  "befall": {
+    "definition": "To happen to someone, usually of something difficult or unexpected.",
+    "examples": [
+      "They feared what might befall their friends.",
+      "A great misfortune befell the family."
+    ],
+    "equivalents": "happen to, overtake",
+    "related": "misfortune, event",
+    "passages": [
+      "2-11",
+      "2-14",
+      "2-24"
+    ],
+    "webster": "befall"
+  },
+  "slay": {
+    "definition": "To kill, especially in a violent encounter. Slew is the past tense and slain the past participle.",
+    "examples": [
+      "The account says that a soldier slew the rider.",
+      "Many were slain in the battle."
+    ],
+    "equivalents": "kill, put to death",
+    "related": "violence, death",
+    "passages": [
+      "1-14",
+      "3-29",
+      "3-42"
+    ],
+    "webster": "slay"
+  },
+  "smote": {
+    "definition": "Smote is the past tense of smite, to strike a blow. Smitten can also describe being suddenly overcome by emotion or illness.",
+    "examples": [
+      "The rider smote the gate with his staff.",
+      "The listeners were smitten with grief."
+    ],
+    "equivalents": "struck, hit, overwhelmed",
+    "related": "smite, blow",
+    "passages": [
+      "2-23",
+      "9-52",
+      "15-12"
+    ],
+    "webster": "smite"
+  },
+  "sore": {
+    "definition": "Before an adjective such as “afraid” or “displeased,” this older adverb means very or deeply.",
+    "examples": [
+      "The travellers were sore afraid.",
+      "The delay left the governor sore displeased."
+    ],
+    "equivalents": "very, exceedingly, deeply",
+    "related": "intensity, emphasis",
+    "passages": [
+      "2-6",
+      "3-47",
+      "15-22"
+    ],
+    "webster": "sore"
+  },
+  "vouchsafe": {
+    "definition": "To grant something as a favour, often when the giver is held in great respect. To vouchsafe a reply is to agree to give one.",
+    "examples": [
+      "The ruler vouchsafed them an audience.",
+      "She would not vouchsafe an answer."
+    ],
+    "equivalents": "grant, graciously give, allow",
+    "related": "favour, permission",
+    "passages": [
+      "12-11",
+      "19-32",
+      "21-50"
+    ],
+    "webster": "vouchsafe"
+  },
+  "adjure": {
+    "definition": "To appeal to someone in the most solemn terms, often invoking something sacred or deeply valued.",
+    "examples": [
+      "I adjure you by our friendship to speak plainly.",
+      "They adjured the witness to tell the whole truth."
+    ],
+    "equivalents": "solemnly urge, implore, entreat",
+    "related": "oath, solemn appeal",
+    "passages": [
+      "3-21",
+      "8-8",
+      "9-54"
+    ],
+    "webster": "adjure"
+  },
+  "entreat": {
+    "definition": "To ask earnestly, often with a sense of urgency or distress.",
+    "examples": [
+      "She entreated the guards to let her pass.",
+      "I entreat you to stay until morning."
+    ],
+    "equivalents": "plead with, beg, beseech",
+    "related": "entreaty, appeal",
+    "passages": [
+      "2-14",
+      "3-21",
+      "3-34"
+    ],
+    "webster": "entreat"
+  },
+  "entreaty": {
+    "definition": "An earnest plea made in the hope of persuading someone.",
+    "examples": [
+      "The judge listened to the mother’s entreaty.",
+      "Despite their entreaties, he left alone."
+    ],
+    "equivalents": "plea, urgent request, appeal",
+    "related": "entreat, persuasion",
+    "passages": [
+      "5-7",
+      "8-8",
+      "13-14"
+    ],
+    "webster": "entreaty"
+  },
+  "enjoined": {
+    "definition": "Gave a firm instruction or imposed a duty. “Enjoining” means giving such an instruction. A person enjoined to keep silent was expressly told to do so.",
+    "examples": [
+      "The teacher enjoined patience upon his pupils.",
+      "The guard was enjoined to admit no one."
+    ],
+    "equivalents": "ordered, directed, required",
+    "related": "injunction, duty",
+    "passages": [
+      "2-5",
+      "2-10",
+      "3-42"
+    ],
+    "webster": "enjoin"
+  },
+  "exhort": {
+    "definition": "To urge someone strongly to act, often by appealing to their courage or sense of duty.",
+    "examples": [
+      "The speaker exhorted the listeners to stand firm.",
+      "The elders continued to exhort the two sides to make peace."
+    ],
+    "equivalents": "urge, encourage, appeal to",
+    "related": "exhortation, counsel",
+    "passages": [
+      "2-15",
+      "2-22",
+      "2-23"
+    ],
+    "webster": "exhort"
+  },
+  "exhortation": {
+    "definition": "An earnest appeal intended to move someone to action.",
+    "examples": [
+      "He ended his letter with an exhortation to be patient.",
+      "They remembered her exhortations to serve the poor."
+    ],
+    "equivalents": "appeal, encouragement, urging",
+    "related": "exhort, advice",
+    "passages": [
+      "3-2",
+      "9-28",
+      "20-37"
+    ],
+    "webster": "exhortation"
+  },
+  "remonstrate": {
+    "definition": "To object to someone’s conduct by giving reasons why it is wrong or unwise.",
+    "examples": [
+      "The villagers came to remonstrate with the governor.",
+      "She remonstrated against the unfair order."
+    ],
+    "equivalents": "protest, object, argue against",
+    "related": "objection, appeal",
+    "passages": [
+      "10-15",
+      "12-5",
+      "19-82"
+    ],
+    "webster": "remonstrate"
+  },
+  "acquiesce": {
+    "definition": "To accept a decision without further protest, even if one has doubts about it.",
+    "examples": [
+      "He reluctantly acquiesced in the decision.",
+      "The council refused to acquiesce in the demand."
+    ],
+    "equivalents": "consent, give in, accept quietly",
+    "related": "acquiescence, assent",
+    "passages": [
+      "21-21",
+      "21-31",
+      "24-91"
+    ],
+    "webster": "acquiesce"
+  },
+  "recant": {
+    "definition": "To take back a belief or statement publicly. In accounts of persecution, prisoners may be pressed to deny their faith.",
+    "examples": [
+      "The prisoner refused to recant.",
+      "The court asked whether he had recanted his earlier statement."
+    ],
+    "equivalents": "retract, take back, disavow",
+    "related": "recantation, renunciation",
+    "passages": [
+      "20-233",
+      "21-29",
+      "21-38"
+    ],
+    "webster": "recant"
+  },
+  "renounce": {
+    "definition": "To formally give up a claim, a possession or an allegiance. To renounce a faith is to declare that one no longer follows it.",
+    "examples": [
+      "She renounced her claim to the estate.",
+      "They were urged to renounce their beliefs."
+    ],
+    "equivalents": "give up, relinquish, forsake",
+    "related": "renunciation, allegiance",
+    "passages": [
+      "1-6",
+      "2-23",
+      "7-10"
+    ],
+    "webster": "renounce"
+  },
+  "abrogate": {
+    "definition": "To formally put an end to the authority of a law or established practice.",
+    "examples": [
+      "A later decree abrogated the former rule.",
+      "Only the assembly could abrogate the law."
+    ],
+    "equivalents": "repeal, annul, abolish",
+    "related": "law, decree",
+    "passages": [
+      "0-26"
+    ],
+    "webster": "abrogate"
+  },
+  "injunction": {
+    "definition": "A command or binding instruction. In this narrative it can come from a teacher or religious authority as well as a court.",
+    "examples": [
+      "She obeyed the injunction to keep the letter safe.",
+      "The disciples remembered their teacher’s injunctions."
+    ],
+    "equivalents": "command, directive, order",
+    "related": "enjoin, obligation",
+    "passages": [
+      "6-2",
+      "8-3",
+      "9-15"
+    ],
+    "webster": "injunction"
+  },
+  "edict": {
+    "definition": "A formal public order issued by a ruler or other authority.",
+    "examples": [
+      "The royal edict was read aloud in the square.",
+      "A second edict lifted the restriction."
+    ],
+    "equivalents": "decree, proclamation, official order",
+    "related": "authority, law",
+    "passages": [
+      "9-57",
+      "24-10",
+      "32-595"
+    ],
+    "webster": "edict"
+  },
+  "epistle": {
+    "definition": "A letter, especially a formal one offering instruction, counsel or religious teaching.",
+    "examples": [
+      "The epistle was addressed to a distant community.",
+      "A scribe gathered the epistles into one volume."
+    ],
+    "equivalents": "letter, formal message",
+    "related": "correspondence, Tablet",
+    "passages": [
+      "1-4",
+      "1-14",
+      "1-19"
+    ],
+    "webster": "epistle"
+  },
+  "treatise": {
+    "definition": "A written work that examines one subject carefully and systematically.",
+    "examples": [
+      "The scholar wrote a treatise on prayer.",
+      "His treatises circulated among the students."
+    ],
+    "equivalents": "study, scholarly work, monograph",
+    "related": "scholarship, exposition",
+    "passages": [
+      "3-12",
+      "3-13",
+      "3-46"
+    ],
+    "webster": "treatise"
+  },
+  "scribe": {
+    "definition": "A person who writes documents or copies texts by hand, often as a profession.",
+    "examples": [
+      "A scribe made a fair copy of the letter.",
+      "Two scribes compared the manuscripts."
+    ],
+    "equivalents": "copyist, writer, clerk",
+    "related": "amanuensis, manuscript",
+    "passages": [
+      "2-11",
+      "21-18",
+      "32-167"
+    ],
+    "webster": "scribe"
+  },
+  "transcribe": {
+    "definition": "To make a written copy of an existing text or of words spoken aloud.",
+    "examples": [
+      "The student transcribed the verses by hand.",
+      "She learned to transcribe a speaker’s words accurately."
+    ],
+    "equivalents": "copy out, write down, record",
+    "related": "scribe, dictation",
+    "passages": [
+      "2-8",
+      "8-39",
+      "9-1"
+    ],
+    "webster": "transcribe"
+  },
+  "peruse": {
+    "definition": "To read or examine a document, often carefully in older prose.",
+    "examples": [
+      "He paused to peruse the letter.",
+      "She perused the manuscript before replying."
+    ],
+    "equivalents": "read, examine, study",
+    "related": "perusal, scrutiny",
+    "passages": [
+      "2-22",
+      "9-19",
+      "9-30"
+    ],
+    "webster": "peruse"
+  },
+  "perusal": {
+    "definition": "The act of reading or examining a text. “For his perusal” means for him to read and consider.",
+    "examples": [
+      "The papers were left for her perusal.",
+      "A second perusal revealed a missing line."
+    ],
+    "equivalents": "reading, examination, review",
+    "related": "peruse, manuscript",
+    "passages": [
+      "7-15",
+      "24-60",
+      "32-386"
+    ],
+    "webster": "perusal"
+  },
+  "expound": {
+    "definition": "To explain the meaning of a teaching, text or argument in detail.",
+    "examples": [
+      "He expounded the meaning of the verse.",
+      "The students asked her to expound the passage."
+    ],
+    "equivalents": "explain, interpret, set out",
+    "related": "exposition, interpretation",
+    "passages": [
+      "1-2",
+      "1-19",
+      "2-2"
+    ],
+    "webster": "expound"
+  },
+  "exegesis": {
+    "definition": "A close explanation of a text, especially a passage of scripture.",
+    "examples": [
+      "The lecture offered an exegesis of a single verse.",
+      "In his exegesis the scholar compared two readings."
+    ],
+    "equivalents": "interpretation, textual explanation",
+    "related": "commentary, scripture",
+    "passages": [
+      "32-418"
+    ],
+    "webster": "exegesis"
+  },
+  "jurisprudence": {
+    "definition": "The study and interpretation of law. In a religious school this can include working out how sacred texts apply to practical questions.",
+    "examples": [
+      "The students studied jurisprudence alongside theology.",
+      "A teacher of jurisprudence explained the rules of inheritance."
+    ],
+    "equivalents": "legal scholarship, study of law",
+    "related": "jurist, Islamic law",
+    "passages": [
+      "8-28",
+      "32-67",
+      "32-544"
+    ],
+    "webster": "jurisprudence"
+  },
+  "divines": {
+    "definition": "As a plural noun, learned religious teachers or scholars. “The divines” refers to people who study and interpret religion.",
+    "examples": [
+      "Several divines gathered to discuss the letter.",
+      "The town’s divines differed over the meaning of the verse."
+    ],
+    "equivalents": "theologians, religious scholars",
+    "related": "‘Ulamá, clergy",
+    "passages": [
+      "1-2",
+      "3-48",
+      "4-4"
+    ],
+    "webster": "divine"
+  },
+  "dervish": {
+    "definition": "A member of a Sufi religious tradition, often associated with a simple life of spiritual discipline. Some travelled from place to place.",
+    "examples": [
+      "A travelling dervish rested beside the stream.",
+      "The dervishes gathered for prayer."
+    ],
+    "equivalents": "Sufi devotee, religious seeker",
+    "related": "Súfí, mysticism, simplicity",
+    "passages": [
+      "5-11",
+      "17-10",
+      "17-11"
+    ],
+    "webster": "dervish"
+  },
+  "piety": {
+    "definition": "Devotion to God expressed through worship or conduct.",
+    "examples": [
+      "Her neighbours knew her for her quiet piety.",
+      "He regarded care for the poor as an act of piety."
+    ],
+    "equivalents": "devoutness, reverence, religious devotion",
+    "related": "pious, worship",
+    "passages": [
+      "1-5",
+      "1-9",
+      "2-6"
+    ],
+    "webster": "piety"
+  },
+  "impiety": {
+    "definition": "A lack of respect for God or for what a community regards as sacred. In the narrative it can be an accusation made by opponents.",
+    "examples": [
+      "The council accused him of impiety.",
+      "His critics considered the remark an act of impiety."
+    ],
+    "equivalents": "irreverence, lack of reverence",
+    "related": "piety, blasphemy",
+    "passages": [
+      "32-103",
+      "32-337",
+      "32-499"
+    ],
+    "webster": "impiety"
+  },
+  "heresy": {
+    "definition": "A teaching judged by the authorities of a religious community to contradict its accepted beliefs. The word expresses the accuser’s judgment.",
+    "examples": [
+      "The new interpretation was condemned as heresy.",
+      "The scholar replied to the charge of heresy."
+    ],
+    "equivalents": "doctrinal dissent, alleged false teaching",
+    "related": "orthodoxy, heretic",
+    "passages": [
+      "4-2",
+      "8-3",
+      "8-6"
+    ],
+    "webster": "heresy"
+  },
+  "blasphemy": {
+    "definition": "Speech or conduct regarded as insulting to God or to something sacred. A charge of blasphemy records what the accuser believed.",
+    "examples": [
+      "The speaker faced a charge of blasphemy.",
+      "The judges debated whether the words amounted to blasphemy."
+    ],
+    "equivalents": "irreverence, insult to the sacred",
+    "related": "sacrilege, impiety",
+    "passages": [
+      "8-3",
+      "9-34",
+      "15-12"
+    ],
+    "webster": "blasphemy"
+  },
+  "malediction": {
+    "definition": "A spoken or written curse calling for harm to come to someone.",
+    "examples": [
+      "He answered the insult with a malediction.",
+      "The departing crowd shouted maledictions."
+    ],
+    "equivalents": "curse, imprecation",
+    "related": "condemnation, blessing as its opposite",
+    "passages": [
+      "7-15",
+      "19-24",
+      "20-32"
+    ],
+    "webster": "malediction"
+  },
+  "eulogy": {
+    "definition": "A speech or piece of writing praising someone, especially a person who has died.",
+    "examples": [
+      "She delivered a eulogy for her teacher.",
+      "The collection contains eulogies for the fallen."
+    ],
+    "equivalents": "tribute, speech of praise",
+    "related": "extol, remembrance",
+    "passages": [
+      "3-28",
+      "3-35",
+      "20-56"
+    ],
+    "webster": "eulogy"
+  },
+  "supplication": {
+    "definition": "A humble, earnest request, especially a prayer for help.",
+    "examples": [
+      "He raised his hands in supplication.",
+      "Their supplications were prayers for peace."
+    ],
+    "equivalents": "plea, petition, earnest prayer",
+    "related": "supplicate, worship",
+    "passages": [
+      "8-36",
+      "32-254"
+    ],
+    "webster": "supplication"
+  },
+  "obeisance": {
+    "definition": "A gesture of respect or submission, often a deep bow.",
+    "examples": [
+      "The visitor bowed in obeisance.",
+      "The courtiers made obeisance before the ruler."
+    ],
+    "equivalents": "bow, gesture of respect, homage",
+    "related": "deference, reverence",
+    "passages": [
+      "32-532",
+      "0-51"
+    ],
+    "webster": "obeisance"
+  },
+  "prostrate": {
+    "definition": "Lying stretched out, usually face down. To prostrate oneself is to lower oneself to the ground in reverence or submission. Grief or illness can also leave someone powerless.",
+    "examples": [
+      "The worshipper lay prostrate in prayer.",
+      "She prostrated herself before the shrine."
+    ],
+    "equivalents": "face down, bow to the ground, overcome",
+    "related": "prostration, humility",
+    "passages": [
+      "1-6",
+      "9-19",
+      "15-13"
+    ],
+    "webster": "prostrate"
+  },
+  "veneration": {
+    "definition": "Deep respect for a person, place or object regarded as especially worthy or sacred.",
+    "examples": [
+      "The pupils spoke of their teacher with veneration.",
+      "The shrine became a place of veneration."
+    ],
+    "equivalents": "reverence, profound respect",
+    "related": "honour, devotion",
+    "passages": [
+      "2-7",
+      "19-48",
+      "32-10"
+    ],
+    "webster": "veneration"
+  },
+  "sojourn": {
+    "definition": "A temporary stay somewhere away from home. As a verb it means to live there for a time.",
+    "examples": [
+      "Their sojourn in the city lasted a month.",
+      "They sojourned in a village during the winter."
+    ],
+    "equivalents": "temporary stay, reside briefly",
+    "related": "traveller, lodging",
+    "passages": [
+      "1-16",
+      "1-17",
+      "6-5"
+    ],
+    "webster": "sojourn"
+  },
+  "wayfarer": {
+    "definition": "A person travelling from place to place, especially on foot.",
+    "examples": [
+      "A wayfarer stopped at the well.",
+      "Their door was open to weary wayfarers."
+    ],
+    "equivalents": "traveller, wanderer",
+    "related": "pilgrimage, journey",
+    "passages": [
+      "7-14",
+      "21-12"
+    ],
+    "webster": "wayfarer"
+  },
+  "steed": {
+    "definition": "A horse ridden by someone, especially in accounts of travel or battle.",
+    "examples": [
+      "The rider mounted his steed.",
+      "The steeds rested by the stream."
+    ],
+    "equivalents": "riding horse, mount",
+    "related": "rider, bridle",
+    "passages": [
+      "8-24",
+      "13-17",
+      "16-10"
+    ],
+    "webster": "steed"
+  },
+  "mien": {
+    "definition": "A person’s expression, posture and manner, especially as signs of character or mood.",
+    "examples": [
+      "Her calm mien reassured the visitors.",
+      "His stern mien softened as he listened."
+    ],
+    "equivalents": "bearing, manner, appearance",
+    "related": "countenance, demeanour",
+    "passages": [
+      "32-95"
+    ],
+    "webster": "mien"
+  },
+  "countenance": {
+    "definition": "Usually a person’s face or facial expression. As a verb, to countenance something means to allow or approve of it.",
+    "examples": [
+      "A smile lit his countenance.",
+      "She refused to countenance the mistreatment of a guest."
+    ],
+    "equivalents": "face, expression, tolerate, approve",
+    "related": "mien, appearance, permission",
+    "passages": [
+      "1-6",
+      "16-26",
+      "1-11"
+    ],
+    "webster": "countenance"
+  },
+  "garb": {
+    "definition": "Clothing, especially a style of dress associated with a particular occupation or way of life.",
+    "examples": [
+      "He wore the simple garb of a traveller.",
+      "She recognised the official by his garb."
+    ],
+    "equivalents": "clothing, dress, attire",
+    "related": "robe, costume",
+    "passages": [
+      "5-6",
+      "7-5",
+      "8-30"
+    ],
+    "webster": "garb"
+  },
+  "brethren": {
+    "definition": "An older plural of brother. It can refer to relatives or to people united by faith or a common cause.",
+    "examples": [
+      "The brothers set out to find their brethren.",
+      "He addressed his fellow believers as brethren."
+    ],
+    "equivalents": "brothers, companions, fellow believers",
+    "related": "kinship, fellowship",
+    "passages": [
+      "3-28",
+      "8-21",
+      "8-39"
+    ],
+    "webster": "brethren"
+  },
+  "kindred": {
+    "definition": "A person’s relatives as a group. As an adjective it describes people or things that share an origin or character.",
+    "examples": [
+      "He left his home and kindred.",
+      "The two friends were kindred spirits."
+    ],
+    "equivalents": "relatives, family, related",
+    "related": "kinship, ancestry",
+    "passages": [
+      "1-1",
+      "1-2",
+      "1-10"
+    ],
+    "webster": "kindred"
+  },
+  "progeny": {
+    "definition": "A person’s children or descendants, sometimes across several generations.",
+    "examples": [
+      "The estate passed to his progeny.",
+      "Her progeny kept the family papers."
+    ],
+    "equivalents": "offspring, descendants",
+    "related": "lineage, family",
+    "passages": [
+      "0-53"
+    ],
+    "webster": "progeny"
+  },
+  "litter": {
+    "definition": "A seat or bed carried on poles by people or supported by animals, used to transport a passenger.",
+    "examples": [
+      "The wounded man was carried home on a litter.",
+      "The attendants lifted the litter onto their shoulders."
+    ],
+    "equivalents": "carrying chair, portable bed",
+    "related": "howdah, transport",
+    "passages": [
+      "15-14",
+      "31-21"
+    ],
+    "webster": "litter"
+  },
+  "repast": {
+    "definition": "A meal, sometimes a very simple one.",
+    "examples": [
+      "Bread and cheese made up their evening repast.",
+      "The host invited them to share a repast."
+    ],
+    "equivalents": "meal, food",
+    "related": "hospitality, provisions",
+    "passages": [
+      "3-14",
+      "22-3"
+    ],
+    "webster": "repast"
+  },
+  "sepulchre": {
+    "definition": "A tomb or burial chamber.",
+    "examples": [
+      "They laid the remains in a sepulchre.",
+      "The path led to the family sepulchre."
+    ],
+    "equivalents": "tomb, burial place",
+    "related": "interment, grave",
+    "passages": [
+      "1-17",
+      "3-40",
+      "7-16"
+    ],
+    "webster": "sepulchre"
+  },
+  "interred": {
+    "definition": "Buried, especially in a grave or tomb.",
+    "examples": [
+      "The remains were interred before sunset.",
+      "His family asked where he had been interred."
+    ],
+    "equivalents": "buried, laid to rest",
+    "related": "burial, sepulchre",
+    "passages": [
+      "2-25",
+      "12-1",
+      "15-20"
+    ],
+    "webster": "inter"
+  },
+  "retinue": {
+    "definition": "A group of attendants who travel with or serve an important person.",
+    "examples": [
+      "The prince entered with his retinue.",
+      "A member of the governor’s retinue carried the letter."
+    ],
+    "equivalents": "attendants, entourage",
+    "related": "escort, court",
+    "passages": [
+      "32-615",
+      "0-18",
+      "0-61"
+    ],
+    "webster": "retinue"
+  },
+  "emissary": {
+    "definition": "Someone sent to convey a message or carry out a task on another person’s behalf.",
+    "examples": [
+      "An emissary arrived with terms of peace.",
+      "Both sides sent emissaries to the meeting."
+    ],
+    "equivalents": "envoy, representative, messenger",
+    "related": "diplomacy, negotiation",
+    "passages": [
+      "9-50",
+      "15-28",
+      "19-73"
+    ],
+    "webster": "emissary"
+  },
+  "standard": {
+    "definition": "In a march or battle, a flag carried as a rallying point. To gather under someone’s standard can also mean to join their cause. In comparisons a standard is a measure of quality.",
+    "examples": [
+      "The riders followed the black standard.",
+      "Many rallied to the standard of the new movement."
+    ],
+    "equivalents": "banner, flag, rallying symbol",
+    "related": "standard-bearer, allegiance",
+    "passages": [
+      "1-2",
+      "3-12",
+      "3-13"
+    ],
+    "webster": "standard"
+  },
+  "standard-bearer": {
+    "definition": "The person who carries a group’s banner. Figuratively, a prominent champion of a cause.",
+    "examples": [
+      "The standard-bearer rode at the head of the company.",
+      "She became a standard-bearer for education."
+    ],
+    "equivalents": "flag bearer, champion, leading advocate",
+    "related": "standard, leadership",
+    "passages": [
+      "8-1",
+      "20-62"
+    ]
+  },
+  "gaoler": {
+    "definition": "An older British spelling of jailer, a person responsible for guarding prisoners.",
+    "examples": [
+      "The gaoler unlocked the cell.",
+      "The visitors asked the gaoler for permission to enter."
+    ],
+    "equivalents": "jailer, prison keeper, guard",
+    "related": "gaol, captivity",
+    "passages": [
+      "22-40",
+      "26-43",
+      "26-46"
+    ],
+    "webster": "gaoler"
+  },
+  "fetters": {
+    "definition": "Chains or shackles used to restrain a prisoner, especially at the ankles. Figuratively, restrictions that prevent freedom of action.",
+    "examples": [
+      "The guard removed his fetters.",
+      "Fear fettered their movements."
+    ],
+    "equivalents": "shackles, chains, restraints",
+    "related": "captivity, confinement",
+    "passages": [
+      "16-20",
+      "16-23",
+      "21-9"
+    ],
+    "webster": "fetter"
+  },
+  "bastinado": {
+    "definition": "A punishment in which a person was beaten with a stick, typically on the soles of the feet.",
+    "examples": [
+      "The court ordered the bastinado.",
+      "The witness described how the prisoner suffered the bastinado."
+    ],
+    "equivalents": "beating with a stick, foot whipping",
+    "related": "punishment, corporal punishment",
+    "passages": [
+      "19-77",
+      "32-317",
+      "0-29"
+    ],
+    "webster": "bastinado"
+  },
+  "chastisement": {
+    "definition": "Punishment or a severe rebuke intended to correct someone. In some accounts here it means physical punishment.",
+    "examples": [
+      "The official threatened the prisoner with chastisement.",
+      "The pupil accepted his teacher’s verbal chastisement."
+    ],
+    "equivalents": "punishment, reprimand",
+    "related": "discipline, rebuke",
+    "passages": [
+      "3-44",
+      "3-45",
+      "8-8"
+    ],
+    "webster": "chastisement"
+  },
+  "garrison": {
+    "definition": "The troops stationed at a fort or town to defend it. The word can also refer to the post they occupy.",
+    "examples": [
+      "The garrison kept watch through the night.",
+      "Supplies reached the garrison before the siege."
+    ],
+    "equivalents": "defending troops, military post",
+    "related": "fortress, siege",
+    "passages": [
+      "20-24",
+      "32-359",
+      "32-388"
+    ],
+    "webster": "garrison"
+  },
+  "musket": {
+    "definition": "A long firearm of the kind carried by soldiers before modern rifles, typically loaded through the muzzle.",
+    "examples": [
+      "The guard rested his musket against the wall.",
+      "Smoke rose as the soldiers fired their muskets."
+    ],
+    "equivalents": "historical long gun",
+    "related": "infantry, firearm",
+    "passages": [
+      "19-11",
+      "19-13",
+      "24-47"
+    ],
+    "webster": "musket"
+  },
+  "fortitude": {
+    "definition": "The courage to endure pain, hardship or danger without giving up.",
+    "examples": [
+      "The prisoners showed fortitude throughout the winter.",
+      "Her fortitude sustained the family through years of hardship."
+    ],
+    "equivalents": "endurance, courage, resilience",
+    "related": "steadfastness, patience",
+    "passages": [
+      "5-1",
+      "8-6",
+      "8-7"
+    ],
+    "webster": "fortitude"
+  },
+  "intrepidity": {
+    "definition": "Fearlessness in the face of danger, especially when taking action.",
+    "examples": [
+      "The messenger crossed the exposed ground with intrepidity.",
+      "Her intrepidity surprised even the guards."
+    ],
+    "equivalents": "boldness, fearlessness, courage",
+    "related": "valour, daring",
+    "passages": [
+      "19-11",
+      "19-16",
+      "19-83"
+    ],
+    "webster": "intrepidity"
+  },
+  "temerity": {
+    "definition": "Boldness that the speaker considers rash or disrespectful.",
+    "examples": [
+      "The official was angry that anyone had the temerity to question him.",
+      "He later regretted his temerity in travelling alone."
+    ],
+    "equivalents": "audacity, rashness, presumption",
+    "related": "risk, insolence",
+    "passages": [
+      "9-20",
+      "9-40",
+      "19-7"
+    ],
+    "webster": "temerity"
+  },
+  "fealty": {
+    "definition": "Loyalty pledged to a leader or ruler, often expressed in a formal promise.",
+    "examples": [
+      "The chiefs swore fealty to the king.",
+      "He regarded his pledge of fealty as binding."
+    ],
+    "equivalents": "allegiance, loyalty, fidelity",
+    "related": "oath, service",
+    "passages": [
+      "7-10"
+    ],
+    "webster": "fealty"
+  },
+  "magnanimity": {
+    "definition": "Generosity of spirit, especially in forgiving someone or treating an opponent kindly.",
+    "examples": [
+      "She showed magnanimity by defending a former critic.",
+      "The defeated soldiers appealed to the victor’s magnanimity."
+    ],
+    "equivalents": "generosity, nobility of spirit, forgiveness",
+    "related": "mercy, forbearance",
+    "passages": [
+      "8-8",
+      "12-5",
+      "19-85"
+    ],
+    "webster": "magnanimity"
+  },
+  "forbearance": {
+    "definition": "Patient self-control, particularly when one has a reason to be angry or to punish someone.",
+    "examples": [
+      "He answered the insults with forbearance.",
+      "The children tested their teacher’s forbearance."
+    ],
+    "equivalents": "restraint, patience, tolerance",
+    "related": "self-control, mercy",
+    "passages": [
+      "8-23",
+      "9-16",
+      "9-20"
+    ],
+    "webster": "forbearance"
+  },
+  "ardour": {
+    "definition": "Intense warmth of feeling or enthusiasm for a purpose.",
+    "examples": [
+      "The students pursued their studies with ardour.",
+      "Even the long delay did not cool her ardour."
+    ],
+    "equivalents": "enthusiasm, passion, fervour",
+    "related": "zeal, devotion",
+    "passages": [
+      "2-7",
+      "4-9",
+      "8-17"
+    ],
+    "webster": "ardor"
+  },
+  "fervour": {
+    "definition": "Strong, deeply felt enthusiasm, often expressed in prayer or speech.",
+    "examples": [
+      "The speaker pleaded with great fervour.",
+      "They sang the verses with quiet fervour."
+    ],
+    "equivalents": "ardour, intensity, passion",
+    "related": "zeal, devotion",
+    "passages": [
+      "4-4",
+      "8-39",
+      "9-47"
+    ],
+    "webster": "fervor"
+  },
+  "exultation": {
+    "definition": "Great joy, often at a victory or the arrival of long-awaited news.",
+    "examples": [
+      "A cry of exultation greeted the returning travellers.",
+      "The letter filled her with exultation."
+    ],
+    "equivalents": "jubilation, delight, triumph",
+    "related": "rejoicing, happiness",
+    "passages": [
+      "4-11",
+      "5-9",
+      "8-7"
+    ],
+    "webster": "exultation"
+  },
+  "vehemence": {
+    "definition": "Great force of feeling, especially in someone’s speech or gestures.",
+    "examples": [
+      "The vehemence of the protest startled him.",
+      "She denied the charge with vehemence."
+    ],
+    "equivalents": "force, intensity, passion",
+    "related": "emphasis, strong feeling",
+    "passages": [
+      "4-1",
+      "8-26",
+      "14-9"
+    ],
+    "webster": "vehemence"
+  },
+  "consternation": {
+    "definition": "Sudden alarm and confusion caused by unexpected news or events.",
+    "examples": [
+      "The order caused consternation among the villagers.",
+      "They looked at one another in consternation."
+    ],
+    "equivalents": "dismay, alarm, bewilderment",
+    "related": "shock, uncertainty",
+    "passages": [
+      "1-16",
+      "2-17",
+      "2-18"
+    ],
+    "webster": "consternation"
+  },
+  "tumult": {
+    "definition": "Loud uproar or disorder, often in a crowd. It can also describe inner turmoil.",
+    "examples": [
+      "The speaker could barely be heard above the tumult.",
+      "The news threw the city into tumult."
+    ],
+    "equivalents": "uproar, commotion, turmoil",
+    "related": "unrest, disturbance",
+    "passages": [
+      "2-17",
+      "2-25",
+      "3-21"
+    ],
+    "webster": "tumult"
+  },
+  "calumny": {
+    "definition": "A false accusation intended to damage someone’s reputation.",
+    "examples": [
+      "The witnesses exposed the accusation as a calumny.",
+      "His opponents spread calumnies about him."
+    ],
+    "equivalents": "slander, malicious falsehood, defamation",
+    "related": "rumour, reputation",
+    "passages": [
+      "1-19",
+      "2-14",
+      "2-19"
+    ],
+    "webster": "calumny"
+  },
+  "dissimulation": {
+    "definition": "The deliberate concealment of one’s actual thoughts, motives or beliefs.",
+    "examples": [
+      "He hid his fear by careful dissimulation.",
+      "The letter accused the official of dissimulation."
+    ],
+    "equivalents": "concealment, pretence, dissembling",
+    "related": "secrecy, deception",
+    "passages": [
+      "15-6",
+      "0-58"
+    ],
+    "webster": "dissimulation"
+  },
+  "machinations": {
+    "definition": "Secret, calculated plans, usually intended to harm someone or gain an advantage.",
+    "examples": [
+      "The intercepted letter revealed their machinations.",
+      "She escaped the machinations of her rivals."
+    ],
+    "equivalents": "plots, schemes, intrigues",
+    "related": "conspiracy, deception",
+    "passages": [
+      "2-19",
+      "4-3",
+      "7-16"
+    ],
+    "webster": "machination"
+  },
+  "opprobrium": {
+    "definition": "Strong public condemnation or the disgrace it brings on a person.",
+    "examples": [
+      "The decision brought public opprobrium upon the minister.",
+      "He endured the opprobrium of his neighbours."
+    ],
+    "equivalents": "disgrace, condemnation, scorn",
+    "related": "reputation, shame",
+    "passages": [
+      "0-79"
+    ],
+    "webster": "opprobrium"
+  },
+  "ignominy": {
+    "definition": "Deep public shame, especially after humiliating treatment or defeat.",
+    "examples": [
+      "The defeat ended in ignominy.",
+      "The prisoner bore the ignominy in silence."
+    ],
+    "equivalents": "disgrace, humiliation, dishonour",
+    "related": "opprobrium, shame",
+    "passages": [
+      "27-2"
+    ],
+    "webster": "ignominy"
+  },
+  "contumely": {
+    "definition": "Insulting words or treatment that show contempt for someone.",
+    "examples": [
+      "The crowd greeted the visitors with contumely.",
+      "She bore the contumely without replying."
+    ],
+    "equivalents": "insult, scorn, contemptuous treatment",
+    "related": "humiliation, mockery",
+    "passages": [
+      "8-11"
+    ],
+    "webster": "contumely"
+  },
+  "tribulation": {
+    "definition": "A severe trial or a period of suffering.",
+    "examples": [
+      "The journey brought many tribulations.",
+      "Friends stood by the family in a time of tribulation."
+    ],
+    "equivalents": "hardship, suffering, ordeal",
+    "related": "adversity, affliction",
+    "passages": [
+      "3-21",
+      "8-1",
+      "26-26"
+    ],
+    "webster": "tribulation"
+  },
+  "bereft": {
+    "definition": "Deprived of something deeply valued or left without someone, often through loss or death.",
+    "examples": [
+      "The family was left bereft of support.",
+      "After his friend’s departure he felt bereft."
+    ],
+    "equivalents": "deprived, left without, desolate",
+    "related": "loss, bereavement",
+    "passages": [
+      "1-2",
+      "2-20",
+      "3-43"
+    ],
+    "webster": "bereft"
+  },
+  "solace": {
+    "definition": "Comfort that eases grief or distress. To solace someone is to give them that comfort.",
+    "examples": [
+      "She found solace in prayer.",
+      "A letter from home brought him solace."
+    ],
+    "equivalents": "comfort, consolation, relief",
+    "related": "grief, reassurance",
+    "passages": [
+      "1-20",
+      "3-39",
+      "12-4"
+    ],
+    "webster": "solace"
+  },
+  "grievous": {
+    "definition": "Causing great suffering or distress, or very serious in its consequences.",
+    "examples": [
+      "The news was a grievous blow.",
+      "A grievous error had put the travellers in danger."
+    ],
+    "equivalents": "severe, distressing, grave",
+    "related": "sorrow, hardship",
+    "passages": [
+      "1-16",
+      "2-2",
+      "2-24"
+    ],
+    "webster": "grievous"
+  },
+  "effulgence": {
+    "definition": "A brilliant light shining outward. In spiritual imagery it can describe a radiance that seems to come from a person’s face or presence.",
+    "examples": [
+      "The effulgence of the sun filled the valley.",
+      "The poet described the effulgence of the beloved’s face."
+    ],
+    "equivalents": "radiance, brilliance, splendour",
+    "related": "light, illumination",
+    "passages": [
+      "3-38",
+      "5-13",
+      "15-30"
+    ],
+    "webster": "effulgence"
+  },
+  "resplendent": {
+    "definition": "Shining brilliantly or strikingly beautiful in appearance.",
+    "examples": [
+      "The dome was resplendent in the morning sun.",
+      "The hall looked resplendent with lamps."
+    ],
+    "equivalents": "radiant, dazzling, splendid",
+    "related": "effulgence, brightness",
+    "passages": [
+      "1-11"
+    ],
+    "webster": "resplendent"
+  },
+  "ineffable": {
+    "definition": "So great or deeply felt that words cannot adequately express it.",
+    "examples": [
+      "An ineffable joy came over her.",
+      "He spoke of the ineffable beauty of the scene."
+    ],
+    "equivalents": "indescribable, beyond words",
+    "related": "wonder, awe",
+    "passages": [
+      "3-15",
+      "8-1",
+      "17-15"
+    ],
+    "webster": "ineffable"
+  },
+  "inscrutable": {
+    "definition": "Beyond a person’s ability to understand or discover by careful examination.",
+    "examples": [
+      "The reason for the decision remained inscrutable.",
+      "His expression was inscrutable."
+    ],
+    "equivalents": "unfathomable, mysterious, hard to read",
+    "related": "mystery, understanding",
+    "passages": [
+      "2-7",
+      "3-21",
+      "25-5"
+    ],
+    "webster": "inscrutable"
+  },
+  "harbinger": {
+    "definition": "A person, sign or event that announces or anticipates something still to come.",
+    "examples": [
+      "The first blossom was a harbinger of spring.",
+      "The writer saw the event as a harbinger of change."
+    ],
+    "equivalents": "herald, forerunner, sign",
+    "related": "anticipation, prediction",
+    "passages": [
+      "2-23",
+      "7-16"
+    ],
+    "webster": "harbinger"
+  },
+  "purport": {
+    "definition": "The main point or intended meaning of a statement or document.",
+    "examples": [
+      "He explained the purport of the letter.",
+      "One misplaced word altered the purport of the sentence."
+    ],
+    "equivalents": "meaning, gist, substance",
+    "related": "interpretation, intention",
+    "passages": [
+      "5-6",
+      "32-175"
+    ],
+    "webster": "purport"
+  },
+  "unwonted": {
+    "definition": "Unusual for a particular person or situation. Something unwonted falls outside ordinary experience.",
+    "examples": [
+      "An unwonted silence filled the market.",
+      "The guard spoke with unwonted kindness."
+    ],
+    "equivalents": "unusual, unaccustomed, unexpected",
+    "related": "custom, surprise",
+    "passages": [
+      "23-23"
+    ],
+    "webster": "unwonted"
+  },
+  "haply": {
+    "definition": "Perhaps, or by good fortune. In a phrase such as “that haply” it often conveys the hope that something may happen.",
+    "examples": [
+      "Haply we shall meet again.",
+      "They left a lamp burning that haply the traveller might see it."
+    ],
+    "equivalents": "perhaps, by chance, possibly",
+    "related": "hope, uncertainty",
+    "passages": [
+      "21-12",
+      "32-252"
+    ],
+    "webster": "haply"
+  },
+  "perchance": {
+    "definition": "An older way of saying that something may happen or be true.",
+    "examples": [
+      "Perchance the messenger will arrive tonight.",
+      "We may perchance find shelter here."
+    ],
+    "equivalents": "perhaps, possibly, by chance",
+    "related": "haply, possibility",
+    "passages": [
+      "3-41",
+      "9-9",
+      "0-2"
+    ],
+    "webster": "perchance"
+  },
+  "fain": {
+    "definition": "Willingly or gladly. “I would fain” means “I would very much like to.”",
+    "examples": [
+      "I would fain hear the rest of the story.",
+      "Fain would they remain a little longer."
+    ],
+    "equivalents": "gladly, willingly, eagerly",
+    "related": "wish, desire",
+    "passages": [
+      "2-1",
+      "12-6",
+      "15-27"
+    ],
+    "webster": "fain"
+  },
+  "hapless": {
+    "definition": "Unfortunate, especially when suffering through circumstances beyond one’s control.",
+    "examples": [
+      "The hapless traveller lost his way.",
+      "The hapless villagers bore the cost of the dispute."
+    ],
+    "equivalents": "unlucky, unfortunate, ill-fated",
+    "related": "misfortune, plight",
+    "passages": [
+      "24-34",
+      "0-18",
+      "0-61"
+    ],
+    "webster": "hapless"
+  },
+  "repaired to": {
+    "definition": "An older expression meaning went to a place, often for a particular purpose.",
+    "examples": [
+      "The visitors repaired to the courtyard.",
+      "After sunset they would repair to the mosque."
+    ],
+    "equivalents": "went to, made one’s way to, proceeded to",
+    "related": "journey, destination",
+    "passages": [
+      "1-3",
+      "8-12",
+      "8-29"
+    ],
+    "webster": "repair"
+  },
+  "repudiate": {
+    "definition": "To reject a claim, belief or association firmly and openly.",
+    "examples": [
+      "The witness repudiated the statement attributed to him.",
+      "She refused to repudiate her former companions."
+    ],
+    "equivalents": "reject, disown, disavow",
+    "related": "denial, repudiation",
+    "passages": [
+      "1-16",
+      "1-19",
+      "2-24"
+    ],
+    "webster": "repudiate"
+  },
+  "deference": {
+    "definition": "Respect shown by yielding to another person’s wishes or judgment.",
+    "examples": [
+      "In deference to their host, they waited outside.",
+      "The younger students listened with deference."
+    ],
+    "equivalents": "respect, regard, courteous submission",
+    "related": "courtesy, esteem",
+    "passages": [
+      "7-8",
+      "9-20",
+      "14-7"
+    ],
+    "webster": "deference"
+  },
+  "ascendancy": {
+    "definition": "A position of power or influence over other people.",
+    "examples": [
+      "The faction gradually gained ascendancy in the council.",
+      "Its ascendancy lasted only a few months."
+    ],
+    "equivalents": "dominance, influence, upper hand",
+    "related": "power, authority",
+    "passages": [
+      "1-2",
+      "2-19",
+      "3-21"
+    ],
+    "webster": "ascendancy"
+  },
+  "to-morrow": {
+    "definition": "An older spelling of “tomorrow,” the day after the one on which someone speaks.",
+    "examples": [
+      "We shall set out to-morrow.",
+      "The letter will arrive to-morrow morning."
+    ],
+    "equivalents": "tomorrow, the next day",
+    "related": "to-day, yesterday",
+    "passages": [
+      "3-20",
+      "3-27",
+      "11-2"
+    ]
   }
 }
