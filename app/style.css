@@ -1082,7 +1082,7 @@ mark[data-color] { background: color-mix(in srgb, var(--paint) 42%, transparent)
 .passage mark[data-annotation] { cursor: pointer; font-weight: inherit; color: inherit; }
 .passage mark[data-note] { border-bottom: 2px dotted var(--green); }
 .passage mark[data-note]:not([data-color]) { background: color-mix(in srgb,var(--green) 10%,transparent); }
-.note-quote,.note-editor q {
+.note-quote {
   display:block; color:var(--muted); font: 16px/1.45 var(--serif);
   max-height: 4.35em; overflow:auto; margin-block: 8px;
 }
@@ -1110,7 +1110,49 @@ mark[data-color] { background: color-mix(in srgb, var(--paint) 42%, transparent)
   color:#302b24; margin:0;
 }
 .selection-bar button:hover span {outline:2px solid var(--line);outline-offset:2px;}
-.note-editor {width:326px; max-width:100%; padding:16px; font-size:14px;}
-.note-editor > div {display:flex; align-items:center; justify-content:space-between;}
-.note-editor textarea {width:100%; padding:10px; margin-block:4px 10px; border-radius:9px; border:1px solid var(--line); background:var(--side); font-size:16px; resize:vertical; outline-color:var(--green);}
-.note-editor .chip {margin-left:auto;}
+::highlight(note-selection) {
+  background-color: #b4d7ff;
+  color: #172c45;
+}
+.note-editor {
+  width: 572px;
+  max-width: 100%;
+  height: var(--note-height, 300px);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px 16px 16px;
+}
+.note-editor > div {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.note-editor strong { margin-right: auto; }
+.note-editor button {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+}
+.note-editor button:hover { background: var(--active); }
+.note-editor button[type="submit"] {
+  color: var(--green);
+  background: color-mix(in srgb, var(--green) 10%, transparent);
+}
+.note-editor button[type="submit"]:hover {
+  background: var(--green);
+  color: var(--paper);
+}
+.note-editor textarea {
+  flex: 1;
+  min-height: 0;
+  padding: 12px;
+  border-radius: 9px;
+  border: 1px solid var(--line);
+  background: var(--side);
+  font: 16px/1.5 "Inter Variable", sans-serif;
+  resize: none;
+  outline-color: var(--green);
+}
