@@ -1,8 +1,7 @@
 import { ranges, type Items } from "./library";
-import { selectedText, type Selection } from "./study-tools";
 import { indexes } from "./index-links";
 import { memo, useMemo } from "react";
-import { ListTree, Bookmark, PencilLine } from "lucide-react";
+import { ListTree, Bookmark, StickyNote } from "lucide-react";
 import { hasBreakdown } from "./study";
 import { annotate, type Detail } from "./catalog";
 export default memo(function Passage({
@@ -11,8 +10,6 @@ export default memo(function Passage({
   first,
   saved,
   items,
-  signedIn,
-  study,
   active,
   open,
   save,
@@ -22,8 +19,6 @@ export default memo(function Passage({
   first: boolean;
   saved: boolean;
   items?: Items;
-  signedIn: boolean;
-  study: (s: Selection) => void;
   active: boolean;
   open: (d: Detail) => void;
   save: (id: string) => void;
@@ -40,21 +35,21 @@ export default memo(function Passage({
         >
           <Bookmark size={16} fill={saved ? "currentColor" : "none"} />
         </button>
-        {signedIn && (
+        {items?.["note:" + id] && (
           <button
-            title="Notes and highlights"
-            aria-label={"Notes and highlights for paragraph " + n}
-            data-noted={!!items?.["note:" + id]}
-            onMouseDown={(e) => e.preventDefault()}
-            onClick={() => study(selectedText(id))}
+            title="Edit paragraph note"
+            aria-label={"Edit note for paragraph " + n}
+            data-annotation={"note:" + id}
           >
-            <PencilLine size={16} />
+            <StickyNote size={16} />
           </button>
         )}
       </div>
       <p className={first ? "initial" : ""}>
         {useMemo(() => {
           const marks = items ? ranges(items, id) : [];
+          const notes = items ? ranges(items, id, "note") : [];
+          const annotations = [...marks, ...notes];
           let offset = 0;
           return annotate(text, id).map(({ text: label, detail }, i) => {
             const visible =
@@ -68,22 +63,41 @@ export default memo(function Passage({
               detail?.mode === "Footnote" ? label.slice(1, -1) : visible;
             const base = offset;
             offset += labelText.length;
-            const pieces = [];
-            let cursor = base;
-            for (const h of marks) {
-              const left = Math.max(cursor, h.start),
-                right = Math.min(offset, h.end);
-              if (left >= right) continue;
-              pieces.push(
-                labelText.slice(cursor - base, left - base),
-                <mark key={h.key} data-color={h.color}>
-                  {labelText.slice(left - base, right - base)}
-                </mark>,
-              );
-              cursor = right;
+            // Split at every boundary so overlapping notes and highlights
+            // can share text without duplicating any characters.
+            const edges = new Set([base, offset]);
+            for (const h of annotations) {
+              if (h.start > base && h.start < offset) edges.add(h.start);
+              if (h.end > base && h.end < offset) edges.add(h.end);
             }
-            const display = pieces.length
-              ? [...pieces, labelText.slice(cursor - base)]
+            const boundaries = [...edges].sort((a, b) => a - b);
+            const display = annotations.length
+              ? boundaries.slice(1).map((end, index) => {
+                  const start = boundaries[index];
+                  const piece = labelText.slice(start - base, end - base);
+                  const active = annotations.filter(
+                    (h) => h.start <= start && h.end >= end,
+                  );
+                  if (!active.length) return piece;
+                  const color = active.find((h) =>
+                    h.key.startsWith("highlight:"),
+                  )?.color;
+                  return (
+                    <mark
+                      key={start}
+                      data-annotation={active.map((h) => h.key).join(" ")}
+                      data-color={color}
+                      data-note={
+                        active.some((h) => h.key.startsWith("note:")) ||
+                        undefined
+                      }
+                      role={detail ? undefined : "button"}
+                      tabIndex={detail ? undefined : 0}
+                    >
+                      {piece}
+                    </mark>
+                  );
+                })
               : labelText;
             if (!detail) return display;
             if (detail.mode === "Footnote")

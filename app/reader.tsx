@@ -3,7 +3,8 @@
 import { useLibrary, remember } from "./use-library";
 import { usePosition } from "./use-position";
 import { episodeKey } from "./library";
-import { ParagraphTools, StudyDashboard, type Selection } from "./study-tools";
+import { SelectionTools } from "./selection-tools";
+import { StudyDashboard } from "./study-tools";
 import Account, { restoreAccountReturn } from "./account";
 import Contents, { readingGuide, epilogue } from "./contents";
 import { LocationMap, TermEntry } from "./study-panels";
@@ -41,7 +42,6 @@ import { roman, entry } from "./study";
 
 type Panel =
   | "My study"
-  | "Notes and highlights"
   | "Account"
   | "Search"
   | "Bookmarks"
@@ -94,11 +94,6 @@ export default function Reader({
     [guest, setMarks] = useState<string[]>([]),
     [size, resize] = useState(21),
     [theme, tint] = useState("Paper");
-  const [selection, select] = useState<Selection>();
-  const study = useCallback((value: Selection) => {
-    select(value);
-    show("Notes and highlights");
-  }, []);
   const [target, setTarget] = useState<{
     paragraph: number;
     episode: boolean;
@@ -357,6 +352,12 @@ export default function Reader({
       data-theme={items.theme || theme}
       className={hidden ? "collapsed" : ""}
     >
+      {owner && !panel && (
+        <SelectionTools
+          key={owner + ":" + chapter + ":" + offset}
+          library={library}
+        />
+      )}
       {library.error && !panel && (
         <button className="sync-warning" onClick={() => show("Account")}>
           Sync paused · Review
@@ -533,8 +534,6 @@ export default function Reader({
                   open={open}
                   save={save}
                   items={annotations[id]}
-                  signedIn={!!owner}
-                  study={study}
                   saved={marks.includes(id)}
                   active={analysis === id}
                 />
@@ -638,13 +637,6 @@ export default function Reader({
                 guest={guest}
               />
             )}
-            {panel === "Notes and highlights" && owner && selection && (
-              <ParagraphTools
-                key={owner + selection.id}
-                selection={selection}
-                library={library}
-              />
-            )}
             {panel === "Account" && (
               <>
                 {owner && (
@@ -668,8 +660,8 @@ export default function Reader({
                       Sync my reading position
                     </label>
                     <small>
-                      Select text and open the pencil beside its paragraph to
-                      highlight it or save a private note.
+                      Select text in a paragraph to highlight it or save a
+                      private note.
                     </small>
                   </div>
                 )}

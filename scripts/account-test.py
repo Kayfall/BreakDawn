@@ -161,21 +161,32 @@ with ThreadingHTTPServer(("127.0.0.1", 54329), MockAuth) as server, sync_playwri
     page.goto(site + "/#2-4",wait_until="networkidle")
     click("Bookmark paragraph 4")
     page.locator(".complete").first.click()
+    page.locator('[id="2-4"]').evaluate("el => el.scrollIntoView()")
     page.locator('[id="2-4"] p').evaluate("""p=>{
         const r=document.createRange();
         r.selectNodeContents(p);r.setEnd(p.firstChild,3);
         const s=getSelection();s.removeAllRanges();s.addRange(r)
     }""")
-    click("Notes and highlights for paragraph 4")
-    page.get_by_label("Private note").fill("Private reflection")
-    click("Save note")
+    popup = page.get_by_role("group", name="Selection tools")
+    expect(popup).to_be_visible()
+    box = popup.bounding_box()
+    assert 0 <= box["x"] and box["x"] + box["width"] <= page.viewport_size["width"]
     click("Mint")
-    expect(page.locator("dialog .sync")).to_have_text("Synced")
-    assert items["note:2-4"]=="Private reflection" and items["bookmark:2-4"]=="1"
+    marked = page.locator('[id="2-4"] mark').first
+    expect(marked).to_have_attribute("data-color","Mint")
+    marked.click()
+    click("Note")
+    expect(page.locator(".note-editor q")).to_have_text(marked.text_content())
+    page.get_by_role("textbox",name="Private note").fill("Private reflection")
+    click("Save note")
+    expect(marked).to_have_attribute("data-note","true")
+    marked.click()
+    click("Edit note")
+    expect(page.get_by_role("textbox",name="Private note")).to_have_value("Private reflection")
+    click("Close note")
+    assert items["note:2-4:0:3"]=="Private reflection" and items["bookmark:2-4"]=="1"
     assert any(k.startswith("episode:2-") for k in items)
     assert items["highlight:2-4:0:3"]=="Mint"
-    click("Close")
-    page.locator("dialog").wait_for(state="hidden")
     page.locator('[id="2-8"]').evaluate("e=>e.scrollIntoView()")
     page.wait_for_timeout(600)
     page.goto("about:blank")
