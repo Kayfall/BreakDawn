@@ -1,9 +1,15 @@
 "use client";
+
+import { useLibrary, remember } from "./use-library";
+import { usePosition } from "./use-position";
+import { episodeKey } from "./library";
+import { ParagraphTools, StudyDashboard, type Selection } from "./study-tools";
 import Account, { restoreAccountReturn } from "./account";
 import Contents, { readingGuide, epilogue } from "./contents";
 import { LocationMap, TermEntry } from "./study-panels";
 import {
   Fragment,
+  useMemo,
   useLayoutEffect,
   useEffect,
   useState,
@@ -34,6 +40,8 @@ import Passage from "./passage";
 import { roman, entry } from "./study";
 
 type Panel =
+  | "My study"
+  | "Notes and highlights"
   | "Account"
   | "Search"
   | "Bookmarks"
@@ -83,9 +91,62 @@ export default function Reader({
   const [chapter, setChapter] = useState(1),
     [hidden, hide] = useState(false),
     [requestedPanel, show] = useState<Panel>(null),
-    [marks, setMarks] = useState<string[]>([]),
+    [guest, setMarks] = useState<string[]>([]),
     [size, resize] = useState(21),
     [theme, tint] = useState("Paper");
+  const [selection, select] = useState<Selection>();
+  const study = useCallback((value: Selection) => {
+    select(value);
+    show("Notes and highlights");
+  }, []);
+  const [target, setTarget] = useState<{
+    paragraph: number;
+    episode: boolean;
+    resume?: number;
+  }>({ paragraph: 0, episode: false });
+  const restore = useRef(true);
+  const resume = useCallback(
+    (position: string) => {
+      if (!position || !restore.current) return;
+      const [id, fraction] = position.split(":");
+      const [c, p] = id.split("-").map(Number);
+      if (!book[c] || !Number.isInteger(p) || p < 1 || p > book[c].count)
+        return;
+      if (location.hash && location.hash !== "#" + id)
+        history.replaceState(history.state, "", "/#" + id);
+      setChapter(c);
+      setTarget({
+        paragraph: p,
+        episode: false,
+        resume: Number(fraction) || 0,
+      });
+    },
+    [book],
+  );
+  const library = useLibrary(resume);
+  const { owner, items, edit } = library;
+  const marks = useMemo(
+    () =>
+      owner
+        ? Object.keys(items)
+            .filter((k) => k.startsWith("bookmark:"))
+            .map((k) => k.split(":")[1])
+            .filter((id) => {
+              const [c, n] = id.split("-").map(Number);
+              return book[c] && n > 0 && n <= book[c].count;
+            })
+        : guest,
+    [owner, items, guest, book],
+  );
+  const annotations = useMemo(() => {
+    const result: Record<string, typeof items> = {};
+    for (const [key, value] of Object.entries(items)) {
+      const [kind, id] = key.split(":");
+      if (kind === "highlight" || kind === "note")
+        (result[id] ??= {})[key] = value;
+    }
+    return result;
+  }, [items]);
   const dialog = useRef<HTMLDialogElement>(null);
   const [loginFailed, setLoginFailed] = useState(false);
   const current = book[chapter];
@@ -133,7 +194,7 @@ export default function Reader({
       ? directory.find((item) => item.key === panel.key)
       : undefined;
 
-  const [target, setTarget] = useState({ paragraph: 0, episode: false });
+  usePosition(library, chapter, target, !!paragraphs);
   const limit = 32;
   const offset = Math.floor(Math.max(0, target.paragraph - 1) / limit) * limit;
   // Position the reader before the scroll follower records its new anchor.
@@ -143,7 +204,19 @@ export default function Reader({
     const el = document.getElementById(chapter + "-" + target.paragraph);
     const position = () => {
       if (el) {
-        scrollToPassage(el);
+        if (target.resume) {
+          const bar = document
+            .querySelector("header")!
+            .getBoundingClientRect().bottom;
+          const rect = el.getBoundingClientRect();
+          window.scrollBy(
+            0,
+            rect.top +
+              (rect.height * target.resume) / 1000 -
+              bar -
+              (innerHeight - bar) / 3,
+          );
+        } else scrollToPassage(el);
         el.classList.add("selected");
       } else window.scrollTo(0, 0);
     };
@@ -173,6 +246,20 @@ export default function Reader({
       });
     };
     const result = restoreAccountReturn();
+    const isReload =
+      (
+        performance.getEntriesByType(
+          "navigation",
+        )[0] as PerformanceNavigationTiming
+      )?.type === "reload";
+    restore.current = !!result || !location.hash || isReload;
+    const interacted = () => {
+      restore.current = false;
+    };
+    window.addEventListener("pointerdown", interacted);
+    window.addEventListener("wheel", interacted);
+    window.addEventListener("hashchange", interacted);
+    window.addEventListener("keydown", interacted);
     navigate();
     if (result) {
       setLoginFailed(result === "failed");
@@ -180,11 +267,26 @@ export default function Reader({
     }
     window.addEventListener("hashchange", navigate);
     try {
-      setMarks(JSON.parse(localStorage.marks || "[]"));
+      const saved: unknown = JSON.parse(localStorage.marks || "[]");
+      if (Array.isArray(saved))
+        setMarks(
+          saved.filter(
+            (id) =>
+              typeof id === "string" &&
+              /^\d+-\d+$/.test(id) &&
+              book[Number(id.split("-")[0])],
+          ),
+        );
       resize(Number(localStorage.size) || 21);
       tint(localStorage.theme || "Paper");
     } catch {}
-    return () => window.removeEventListener("hashchange", navigate);
+    return () => {
+      window.removeEventListener("pointerdown", interacted);
+      window.removeEventListener("wheel", interacted);
+      window.removeEventListener("hashchange", interacted);
+      window.removeEventListener("keydown", interacted);
+      window.removeEventListener("hashchange", navigate);
+    };
   }, []);
   useEffect(() => {
     if (panel) {
@@ -196,7 +298,12 @@ export default function Reader({
     } else dialog.current?.close();
   }, [panel]);
   const save = useCallback(
-    (id: string) =>
+    (id: string) => {
+      if (owner) {
+        const key = "bookmark:" + id;
+        edit([{ key, value: items[key] ? null : "1" }]);
+        return;
+      }
       setMarks((prev) => {
         const next = prev.includes(id)
           ? prev.filter((x) => x !== id)
@@ -205,8 +312,9 @@ export default function Reader({
           localStorage.marks = JSON.stringify(next);
         } catch {}
         return next;
-      }),
-    [],
+      });
+    },
+    [owner, items, edit],
   );
   const go = (id: string) => {
     show(null);
@@ -227,13 +335,33 @@ export default function Reader({
     setTarget({ paragraph, episode: true });
     setAnalysis((current) => (current ? id : ""));
   }
-  const contents = (
-    <Contents book={book} chapter={chapter} go={go} onEpisode={goToEpisode} />
+  const myStudy = (
+    <button className="chip" onClick={() => show("My study")}>
+      My study
+    </button>
   );
+  const contents = (
+    <Contents
+      items={items}
+      book={book}
+      chapter={chapter}
+      go={go}
+      onEpisode={goToEpisode}
+    />
+  );
+  const font = Number(items.size) || size;
   const { part, episodes } = readingGuide(chapter);
 
   return (
-    <div data-theme={theme} className={hidden ? "collapsed" : ""}>
+    <div
+      data-theme={items.theme || theme}
+      className={hidden ? "collapsed" : ""}
+    >
+      {library.error && !panel && (
+        <button className="sync-warning" onClick={() => show("Account")}>
+          Sync paused · Review
+        </button>
+      )}
       <header className="flex items-center justify-between">
         <div className="flex items-center gap-3">
           <button
@@ -298,6 +426,7 @@ export default function Reader({
             <List size={20} />
             Contents
           </h2>
+          {owner && myStudy}
         </div>
         {contents}
       </aside>
@@ -330,7 +459,7 @@ export default function Reader({
         </div>
         <article
           className="inner"
-          style={{ "--size": size + "px" } as React.CSSProperties}
+          style={{ "--size": font + "px" } as React.CSSProperties}
         >
           <div className="legend flex items-center gap-6">
             <IndexLinks />
@@ -376,6 +505,25 @@ export default function Reader({
                         {currentEpisode.start !== i + 1 && " · continued"}
                       </small>
                       {currentEpisode.title}
+                      {owner && (
+                        <button
+                          className="complete"
+                          aria-pressed={
+                            !!items[episodeKey(chapter, currentEpisode.start)]
+                          }
+                          onClick={() => {
+                            const key = episodeKey(
+                              chapter,
+                              currentEpisode.start,
+                            );
+                            edit([{ key, value: items[key] ? null : "1" }]);
+                          }}
+                        >
+                          {items[episodeKey(chapter, currentEpisode.start)]
+                            ? "✓ Completed"
+                            : "Mark complete"}
+                        </button>
+                      )}
                     </h2>
                   )}
                 <Passage
@@ -384,6 +532,9 @@ export default function Reader({
                   first={i === 0 && !!roman[chapter]}
                   open={open}
                   save={save}
+                  items={annotations[id]}
+                  signedIn={!!owner}
+                  study={study}
                   saved={marks.includes(id)}
                   active={analysis === id}
                 />
@@ -462,8 +613,75 @@ export default function Reader({
                 {panel === "Contents" ? <PanelLeftClose /> : <X />}
               </button>
             </div>
-            {panel === "Account" && <Account failed={loginFailed} />}
-            {panel === "Contents" && contents}
+            {library.error && (
+              <div role="alert">
+                {library.error}{" "}
+                <button className="chip" onClick={library.retry}>
+                  Retry sync
+                </button>
+              </div>
+            )}
+            {owner && (
+              <div className="sync" role="status">
+                {library.saving
+                  ? "Saving…"
+                  : library.error
+                    ? "Sync paused"
+                    : "Synced"}
+              </div>
+            )}
+            {panel === "My study" && owner && (
+              <StudyDashboard
+                library={library}
+                book={book}
+                go={go}
+                guest={guest}
+              />
+            )}
+            {panel === "Notes and highlights" && owner && selection && (
+              <ParagraphTools
+                key={owner + selection.id}
+                selection={selection}
+                library={library}
+              />
+            )}
+            {panel === "Account" && (
+              <>
+                {owner && (
+                  <div className="study-tools">
+                    {myStudy}
+                    <label>
+                      <input
+                        type="checkbox"
+                        checked={items.sync !== "off"}
+                        onChange={(e) => {
+                          edit([
+                            {
+                              key: "sync",
+                              value: e.target.checked ? null : "off",
+                            },
+                          ]);
+                          if (!e.target.checked)
+                            edit([{ key: "position", value: null }]);
+                        }}
+                      />
+                      Sync my reading position
+                    </label>
+                    <small>
+                      Select text and open the pencil beside its paragraph to
+                      highlight it or save a private note.
+                    </small>
+                  </div>
+                )}
+                <Account failed={loginFailed} />
+              </>
+            )}
+            {panel === "Contents" && (
+              <>
+                {owner && myStudy}
+                {contents}
+              </>
+            )}
             {panel === "Reading settings" && (
               <>
                 <h3>Text size</h3>
@@ -473,16 +691,20 @@ export default function Reader({
                       className="chip"
                       aria-label={d < 0 ? "Decrease" : "Increase"}
                       key={d}
-                      disabled={size + d < 16 || size + d > 30}
+                      disabled={font + d < 16 || font + d > 30}
                       onClick={() => {
-                        resize(size + d);
-                        localStorage.size = size + d;
+                        if (owner)
+                          edit([{ key: "size", value: String(font + d) }]);
+                        else {
+                          resize(font + d);
+                          remember("size", String(font + d));
+                        }
                       }}
                     >
                       {d < 0 ? <Minus /> : <Plus />}
                     </button>
                   ))}
-                  {size}px
+                  {font}px
                 </div>
                 <h3>Page color</h3>
                 <div className="flex gap-2">
@@ -490,10 +712,13 @@ export default function Reader({
                     <button
                       className="chip"
                       key={t}
-                      aria-pressed={theme === t}
+                      aria-pressed={(items.theme || theme) === t}
                       onClick={() => {
-                        tint(t);
-                        localStorage.theme = t;
+                        if (owner) edit([{ key: "theme", value: t }]);
+                        else {
+                          tint(t);
+                          remember("theme", t);
+                        }
                       }}
                     >
                       {t}
@@ -505,6 +730,7 @@ export default function Reader({
             {panel === "Search" && <SearchPanel book={book} go={go} />}
             {panel === "Bookmarks" && (
               <>
+                {owner && myStudy}
                 {!marks.length &&
                   "Use the bookmark beside a paragraph to save your place."}
                 {failed && loadError}

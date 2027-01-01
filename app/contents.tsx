@@ -1,3 +1,4 @@
+import { episodeKey, type Items } from "./library";
 import { useEffect, useRef, useState } from "react";
 import { ChevronDown } from "lucide-react";
 import guide from "../content/episodes.json";
@@ -15,10 +16,12 @@ export function readingGuide(chapter: number) {
 
 export default function Contents({
   book,
+  items,
   chapter,
   go,
   onEpisode,
 }: {
+  items: Items;
   book: { title: string }[];
   chapter: number;
   go: (id: string) => void;
@@ -32,6 +35,8 @@ export default function Contents({
     current?.scrollIntoView({ block: "nearest" });
   }, [chapter]);
   function link(i: number) {
+    const eps = readingGuide(i).episodes;
+    const complete = eps?.every((e) => items[episodeKey(i, e.start)]);
     return (
       <button
         key={i}
@@ -41,7 +46,7 @@ export default function Contents({
         }}
         aria-current={chapter === i ? "page" : undefined}
       >
-        <span>{roman[i] || "·"}</span>
+        <span>{complete ? "✓" : roman[i] || "·"}</span>
         {i === 27 ? epilogue : book[i].title}
       </button>
     );
@@ -83,7 +88,7 @@ export default function Contents({
                   {episodes.map(({ start, title }, n) => (
                     <button key={start} onClick={() => onEpisode(i, start)}>
                       <span>
-                        {i}.{n + 1}
+                        {items[episodeKey(i, start)] ? "✓" : i + "." + (n + 1)}
                       </span>
                       {title}
                     </button>

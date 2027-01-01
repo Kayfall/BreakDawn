@@ -24,7 +24,7 @@ export function restoreAccountReturn() {
 // Closing the drawer should not abort a refresh after its token has rotated.
 // Share an in-flight status check across rapid closes and reopens.
 let checking: Promise<Response> | undefined;
-function readStatus() {
+export function readStatus() {
   checking ??= fetch("/auth/status", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
@@ -98,8 +98,17 @@ export default function Account({ failed }: { failed: boolean }) {
         location.assign(data.url);
         return;
       }
+      if (action === "status" && !data.id)
+        window.dispatchEvent(new Event("reader-signout"));
       if (data.expired)
         setMessage("Your session ended. Sign in again to continue.");
+      if (action === "logout" || action === "delete") {
+        window.dispatchEvent(new Event("reader-signout"));
+        try {
+          localStorage.setItem("reader-signout", String(Date.now()));
+          if (member) localStorage.removeItem("place:" + member.id);
+        } catch {}
+      }
       setMember(data.id ? data : null);
       if (action === "logout") setMessage("Signed out on this device.");
       if (action === "delete")
@@ -184,8 +193,8 @@ export default function Account({ failed }: { failed: boolean }) {
           </>
         ))}
       <p className="text-sm text-[var(--muted)]">
-        Bookmarks and reading settings stay in this browser, even after
-        sign-out.
+        Guest bookmarks stay on this device. Signed-in study data is private to
+        your account and hidden after sign-out.
       </p>
     </div>
   );
