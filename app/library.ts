@@ -25,16 +25,16 @@ export function validItem({ key, value }: Change) {
   if (key === "sync") return value === null || value === "off";
   if (episodeKeys.includes(key) || /^bookmark:\d+-\d+$/.test(key))
     return value === null || value === "1";
-  if (/^note:\d+-\d+$/.test(key)) return true;
+  if (/^note:\d+-\d+(:\d+:\d+)?$/.test(key)) return true;
   return (
     /^highlight:\d+-\d+:\d+:\d+$/.test(key) &&
     (value === null || colors.some((c) => c === value))
   );
 }
 
-export function ranges(items: Items, id: string) {
+export function ranges(items: Items, id: string, kind = "highlight") {
   return Object.keys(items)
-    .filter((k) => k.startsWith("highlight:" + id + ":"))
+    .filter((k) => k.startsWith(kind + ":" + id + ":"))
     .map((key) => {
       const [, , start, end] = key.split(":");
       return { key, start: Number(start), end: Number(end), color: items[key] };

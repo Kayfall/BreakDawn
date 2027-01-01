@@ -1072,10 +1072,45 @@ nav .episode-toggle {
 .sync { margin-bottom: 10px; }
 .sync-warning { position:fixed; bottom:12px; right:12px; z-index:5; background:var(--side); padding:10px; border:1px solid var(--gold); border-radius:8px; }
 .complete { display: block; margin-top: 10px; font: 500 13px/1.5 "Inter Variable", sans-serif; color: var(--green); }
-.complete[aria-pressed=true],.actions [data-noted=true] { background: var(--active); border-radius: 4px; }
-.swatch { padding: 7px 11px; border-radius: 7px; font-size:14px; }
+.complete[aria-pressed=true] { background: var(--active); border-radius: 4px; }
 [data-color="Amber"] { --paint: #ffcf4b; }
 [data-color="Mint"] { --paint: #78d8ae; }
 [data-color="Rose"] { --paint: #fb95a5; }
-mark[data-color], .swatch { background: color-mix(in srgb, var(--paint) 42%, transparent); color: inherit; }
-[data-theme="Night"] :is(mark[data-color],.swatch) { background:color-mix(in srgb,var(--paint) 22%,transparent); }
+mark[data-color] { background: color-mix(in srgb, var(--paint) 42%, transparent); color: inherit; }
+[data-theme="Night"] mark[data-color] { background:color-mix(in srgb,var(--paint) 22%,transparent); }
+
+.passage mark[data-annotation] { cursor: pointer; font-weight: inherit; color: inherit; }
+.passage mark[data-note] { border-bottom: 2px dotted var(--green); }
+.passage mark[data-note]:not([data-color]) { background: color-mix(in srgb,var(--green) 10%,transparent); }
+.note-quote,.note-editor q {
+  display:block; color:var(--muted); font: 16px/1.45 var(--serif);
+  max-height: 4.35em; overflow:auto; margin-block: 8px;
+}
+.selection-popup {
+  position:fixed; z-index:20; border:1px solid var(--line); background:var(--paper);
+  border-radius:18px; box-shadow:0 10px 36px #20160624,0 2px 5px #20160609;
+  overflow:auto; overscroll-behavior:contain;
+}
+.selection-bar {
+  display:flex; align-items:center; padding:10px 4px; width:max-content;
+  text-align:center; font:500 13px/1.5 "Inter Variable",sans-serif;
+  color:var(--muted); user-select:none;
+}
+.selection-bar > * {padding-inline:12px;}
+.selection-bar > button {border-left:1px solid var(--line);}
+.selection-bar button span,.selection-bar .flex button {
+  display:grid; place-items:center; width:38px; height:38px; margin:0 auto 4px;
+}
+.selection-bar .flex button {border-radius:50%;}
+.selection-bar button span {
+  border-radius:50%; color:var(--ink); background:color-mix(in srgb,var(--ink) 6%,transparent);
+}
+.selection-bar [data-color] span {
+  width:25px; height:25px; background:var(--paint); box-shadow:inset 0 0 0 1.5px #30201829;
+  color:#302b24; margin:0;
+}
+.selection-bar button:hover span {outline:2px solid var(--line);outline-offset:2px;}
+.note-editor {width:326px; max-width:100%; padding:16px; font-size:14px;}
+.note-editor > div {display:flex; align-items:center; justify-content:space-between;}
+.note-editor textarea {width:100%; padding:10px; margin-block:4px 10px; border-radius:9px; border:1px solid var(--line); background:var(--side); font-size:16px; resize:vertical; outline-color:var(--green);}
+.note-editor .chip {margin-left:auto;}

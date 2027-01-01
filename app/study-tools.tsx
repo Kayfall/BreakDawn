@@ -1,145 +1,15 @@
 import { load } from "./use-sections";
 import { annotate } from "./catalog";
 import { useEffect, useState } from "react";
-import { chapters, colors, episodeKey, episodeKeys, ranges } from "./library";
+import { chapters, episodeKey, episodeKeys, ranges } from "./library";
 import type { Library } from "./use-library";
 
-export type Selection = {
-  id: string;
-  start: number;
-  end: number;
-  quote: string;
-};
-export function selectedText(id: string): Selection {
-  const root = document.getElementById(id)?.querySelector("p");
-  const selection = window.getSelection();
-  const range = selection?.rangeCount ? selection.getRangeAt(0) : null;
-  const blank = { id, start: 0, end: 0, quote: "" };
-  if (
-    !root ||
-    !range ||
-    range.collapsed ||
-    !root.contains(range.commonAncestorContainer)
-  )
-    return blank;
-  const before = range.cloneRange();
-  before.selectNodeContents(root);
-  before.setEnd(range.startContainer, range.startOffset);
-  const start = before.toString().length;
-  return {
-    id,
-    start,
-    end: start + range.toString().length,
-    quote: range.toString(),
-  };
-}
-
-export function ParagraphTools({
-  selection,
-  library,
-}: {
-  selection: Selection;
-  library: Library;
-}) {
-  const { items, edit } = library;
-  const { id, start, end, quote } = selection;
-  const key = "note:" + id;
-  const saved = items[key] ?? "";
-  const [edited, write] = useState<string | null>(null);
-  const draft = edited ?? saved;
-  const text =
-    document.getElementById(id)?.querySelector("p")?.textContent ?? "";
-  const highlights = ranges(items, id);
-  const from = quote ? start : 0,
-    to = quote ? end : text.length;
-  const overlapping = highlights.filter((h) => h.start < to && h.end > from);
-  function highlight(color: string) {
-    const key = "highlight:" + id + ":" + from + ":" + to;
-    edit([
-      { key, value: color },
-      ...overlapping
-        .filter((h) => h.key !== key)
-        .map((h) => ({ key: h.key, value: null })),
-    ]);
-  }
-  return (
-    <div className="study-tools">
-      <h3>Paragraph {id.split("-")[1]}</h3>
-      <label htmlFor="private-note">Private note</label>
-      <textarea
-        id="private-note"
-        rows={5}
-        maxLength={8000}
-        value={draft}
-        placeholder="Write a reflection…"
-        onChange={(e) => write(e.target.value)}
-      />
-      <div className="flex gap-3 items-center">
-        <button
-          className="chip"
-          disabled={draft === saved || !draft.trim()}
-          onClick={() => {
-            edit([{ key, value: draft }]);
-            write(null);
-          }}
-        >
-          Save note
-        </button>
-        {saved && (
-          <button
-            className="chip"
-            onClick={() => {
-              write(null);
-              edit([{ key, value: null }]);
-            }}
-          >
-            Delete note
-          </button>
-        )}
-      </div>
-      <h4>{quote ? "Highlight selection" : "Highlight paragraph"}</h4>
-      {quote ? (
-        <blockquote>{quote}</blockquote>
-      ) : (
-        <div>
-          Select text within this paragraph before opening the pencil to
-          highlight a shorter passage.
-        </div>
-      )}
-      <div className="flex flex-wrap gap-2">
-        {colors.map((color) => (
-          <button
-            key={color}
-            data-color={color}
-            className="swatch"
-            onClick={() => highlight(color)}
-          >
-            {color}
-          </button>
-        ))}
-      </div>
-      {!!overlapping.length && (
-        <small>Choosing a color replaces overlapping highlights.</small>
-      )}
-      {highlights.map((h) => (
-        <div className="saved-highlight" key={h.key}>
-          <mark data-color={h.color}>{text.slice(h.start, h.end)}</mark>{" "}
-          <button
-            className="chip"
-            onClick={() => edit([{ key: h.key, value: null }])}
-          >
-            Remove highlight
-          </button>
-        </div>
-      ))}
-    </div>
-  );
-}
-
-function HighlightExcerpt({
+function Excerpt({
+  note,
   id,
   items,
 }: {
+  note?: string;
   id: string;
   items: Library["items"];
 }) {
@@ -163,6 +33,17 @@ function HighlightExcerpt({
       live = false;
     };
   }, [id]);
+  if (note) {
+    const [, , start, end] = note.split(":");
+    return (
+      <>
+        {start && text && (
+          <q className="note-quote">{text.slice(+start, +end)}</q>
+        )}
+        {items[note]}
+      </>
+    );
+  }
   return ranges(items, id).map((h) => (
     <span className="block" key={h.key}>
       <mark data-color={h.color}>
@@ -193,7 +74,7 @@ export function StudyDashboard({
     new Set(
       Object.keys(items)
         .filter((k) => k.startsWith(tab === "Notes" ? "note:" : "highlight:"))
-        .map((k) => k.split(":")[1]),
+        .map((k) => (tab === "Notes" ? k.slice(5) : k.split(":")[1])),
     ),
   ).sort((a, b) => a.localeCompare(b, "en", { numeric: true }));
   const missing = guest.filter((id) => !items["bookmark:" + id]);
@@ -263,22 +144,21 @@ export function StudyDashboard({
       ) : (
         <>
           {!ids.length && (
-            <div>
-              Open the pencil beside a paragraph to add {tab.toLowerCase()}.
-            </div>
+            <div>Select text in a paragraph to add {tab.toLowerCase()}.</div>
           )}
-          {ids.map((id) => {
+          {ids.map((item) => {
+            const id = item.split(":")[0];
             const [c, p] = id.split("-").map(Number);
             return book[c] && p <= book[c].count ? (
-              <button key={id} className="hit" onClick={() => go(id)}>
+              <button key={item} className="hit" onClick={() => go(id)}>
                 <b>
                   {book[c].title} · ¶ {p}
                 </b>
-                {tab === "Notes" ? (
-                  items["note:" + id]
-                ) : (
-                  <HighlightExcerpt id={id} items={items} />
-                )}
+                <Excerpt
+                  id={id}
+                  items={items}
+                  note={tab === "Notes" ? "note:" + item : undefined}
+                />
               </button>
             ) : null;
           })}
