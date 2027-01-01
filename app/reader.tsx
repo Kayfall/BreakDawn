@@ -1,4 +1,5 @@
 "use client";
+import Account, { restoreAccountReturn } from "./account";
 import Contents, { readingGuide, epilogue } from "./contents";
 import { LocationMap, TermEntry } from "./study-panels";
 import {
@@ -10,6 +11,7 @@ import {
   useCallback,
 } from "react";
 import {
+  CircleUserRound,
   Bookmark,
   Search,
   PanelLeftClose,
@@ -32,7 +34,13 @@ import Passage from "./passage";
 import { roman, entry } from "./study";
 
 type Panel =
-  "Search" | "Bookmarks" | "Reading settings" | "Contents" | Detail | null;
+  | "Account"
+  | "Search"
+  | "Bookmarks"
+  | "Reading settings"
+  | "Contents"
+  | Detail
+  | null;
 function scrollToPassage(el: HTMLElement) {
   const heading = document.getElementById("episode-" + el.id);
   (heading ?? el).scrollIntoView();
@@ -79,6 +87,7 @@ export default function Reader({
     [size, resize] = useState(21),
     [theme, tint] = useState("Paper");
   const dialog = useRef<HTMLDialogElement>(null);
+  const [loginFailed, setLoginFailed] = useState(false);
   const current = book[chapter];
   const [analysis, setAnalysis] = useState("");
   const [panel, dialogExit] = useExit(requestedPanel);
@@ -163,7 +172,12 @@ export default function Reader({
         episode: false,
       });
     };
+    const result = restoreAccountReturn();
     navigate();
+    if (result) {
+      setLoginFailed(result === "failed");
+      show("Account");
+    }
     window.addEventListener("hashchange", navigate);
     try {
       setMarks(JSON.parse(localStorage.marks || "[]"));
@@ -258,6 +272,17 @@ export default function Reader({
           <button aria-label="Bookmarks" onClick={() => show("Bookmarks")}>
             <Bookmark />
             <span>Bookmarks</span>
+          </button>
+          <button
+            aria-label="Account"
+            aria-haspopup="dialog"
+            onClick={() => {
+              setLoginFailed(false);
+              show("Account");
+            }}
+          >
+            <CircleUserRound />
+            <span>Account</span>
           </button>
           <button
             aria-label="Reading settings"
@@ -437,6 +462,7 @@ export default function Reader({
                 {panel === "Contents" ? <PanelLeftClose /> : <X />}
               </button>
             </div>
+            {panel === "Account" && <Account failed={loginFailed} />}
             {panel === "Contents" && contents}
             {panel === "Reading settings" && (
               <>

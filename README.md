@@ -11,7 +11,7 @@ npm ci
 npm run dev
 ```
 
-Open http://localhost:3000. No credentials, external services or database are required. Fonts and the sunrise banner are served locally.
+Open http://localhost:3000. Guest reading requires no credentials or database. Fonts and the sunrise banner are served locally.
 
 For a production check, stop the development server and run
 
@@ -99,9 +99,29 @@ app/layout.tsx loads fonts and metadata. app/page.tsx supplies chapter metadata 
 
 1. Review the changes and publication rights before uploading. The source text is © Bahá’í International Community. The repository software license does not grant rights to redistribute the book.
 2. Commit the reviewed files on a feature branch, push to GitHub and merge through a pull request. Include package-lock.json for reproducible installs.
-3. In Vercel, choose Add New → Project, import the GitHub repository and select Next.js. Use the repository root, Node.js 24, npm ci and npm run build. Leave the output directory on the framework default. No environment variables are needed.
+3. In Vercel, choose Add New → Project, import the GitHub repository and select Next.js. Use the repository root, Node.js 24, npm ci and npm run build. Leave the output directory on the framework default. Guest reading needs no environment variables. For sign-in, see Google accounts below.
 4. Check the preview deployment with the tests above. Select the intended production branch in project settings and deploy it. Future pushes to that branch trigger production builds. Roll back from Deployments if needed.
 
 The reader requires no database, runtime API, scheduled tasks or paid add-ons. Check Vercel Hobby usage limits and non-commercial eligibility before publishing. Browser data does not transfer between preview and production domains.
 
 Keep any future secrets in .env.local and Vercel project environment variables, scoped separately for preview and production. Never commit credentials, put them in content files or expose them through NEXT_PUBLIC_ variables. All bundled study material is public.
+
+## Google accounts
+
+The Account drawer on the reader opens on demand. Signing in with Google creates a Supabase Auth user on the first visit. No public tables, migrations, SMTP service, custom domain or Turnstile widget are required. Reader preferences and bookmarks remain local and are shared by everyone using that browser profile. Signing out or deleting a Break Dawn account leaves them intact. On shared devices, clear site data as well.
+
+1. In Supabase Authentication, enable sign-ups and Google. Disable email, anonymous sign-ins, manual linking and other providers. Keep nonce checks enabled. Use the Google provider's exact callback URL ending in `/auth/v1/callback` as the authorized redirect URI on a Google **Web application** OAuth client. Store the Google client ID and secret in Supabase's Google provider settings.
+2. Set the Supabase Site URL to `https://break-dawn.vercel.app` and allow `https://break-dawn.vercel.app/auth/callback` as the app redirect. Removed email flows do not require additional redirects. Use only basic Google sign-in scopes. Add your tester in Google Auth Platform → Audience while in Testing.
+3. In Vercel Production configure `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` as Config. Set `SUPABASE_SECRET_KEY` as a server-only Secret for deletion. This key bypasses row level security. Never send it to clients or untrusted preview builds. The default Vercel origin is the production URL above. To change domains set `NEXT_PUBLIC_SITE_URL` to the exact HTTPS origin without a trailing slash and update both providers. Redeploy after configuration changes.
+4. For local OAuth use a separate test project and ignored `.env.local` with corresponding keys. Allow `http://localhost:3000/auth/callback` on that project. Keep production keys out of development. The browser returns to the same tab for the PKCE exchange. The server sets HTTP-only, SameSite=Lax cookies, secure on HTTPS. Only account requests read or refresh sessions. The reader remains static.
+5. Before public launch, review Google branding, privacy disclosures and terms. Test cancellation, login, account switching and sign-out with a test account. Deletion requires explicit confirmation and a Google OAuth sign-in within five minutes. Use only a disposable account for a real deletion check. This deletes the Supabase user and leaves the Google account intact. Enable row level security and test isolation before adding any synced user data.
+
+### Local browser test
+
+Use an unconfigured production build with no real credentials. With Python Playwright and Chromium installed as in PERFORMANCE.md, run the following after `npm run build`.
+
+```sh
+NEXT_PUBLIC_SUPABASE_URL=http://127.0.0.1:54329 NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=test-public SUPABASE_SECRET_KEY=test-private npm start -- -H 127.0.0.1 -p 3055
+```
+
+In another terminal run `python scripts/account-test.py`. The script starts a local Auth stand-in. It exercises the OAuth redirect, browser cookies, sign-out, deletion confirmation and checks rejection of cross-origin, unauthenticated, mismatched and stale deletion attempts. It does not validate live provider configuration.
